@@ -46,7 +46,7 @@ DATA_AVAILABILITY = {
               "to the association. The drug register is a public API and the "
               "fetcher names the endpoint; the authorised key is read from a file "
               "outside the repository.",
-    "paper4": "The marker measurement scripts, the cylinder and specular sweeps, "
+    "paper4_UAIS": "The marker measurement scripts, the cylinder and specular sweeps, "
               "the ingredient summariser and the allergen check are in the "
               "repository, together with the printable marker sheet. No "
               "photographs exist to release; every detection figure is synthetic "

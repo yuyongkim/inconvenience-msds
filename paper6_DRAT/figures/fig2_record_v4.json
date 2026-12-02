@@ -1,0 +1,79 @@
+{
+  "record": "data/label/examples/cosmetic_toner_v1.json",
+  "face_mm": [
+    35.0,
+    25.0
+  ],
+  "spec": "kr_mfds_cosmetics_2026",
+  "cells_per_line": 4,
+  "lines_per_face": 2,
+  "fields": [
+    {
+      "lang": "ko",
+      "text": "소라 토너",
+      "braille": "⠠⠥⠐⠣⠀⠓⠥⠉⠎",
+      "cells": 9,
+      "lines": [
+        "⠠⠥⠐⠣",
+        "⠓⠥⠉⠎"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "flags": []
+    },
+    {
+      "lang": "en",
+      "text": "Sora Toner",
+      "braille": "⠠⠎⠕⠗⠁⠀⠠⠞⠕⠝⠑⠗",
+      "cells": 12,
+      "lines": [
+        "⠠⠎⠕⠗",
+        "⠁",
+        "⠠⠞⠕⠝",
+        "⠑⠗"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "flags": [
+        "word_split:2",
+        "word_split:2",
+        "too_many_lines:4>2"
+      ]
+    },
+    {
+      "lang": "es",
+      "text": "Tónico Sora",
+      "braille": "⠨⠞⠬⠝⠊⠉⠕⠀⠨⠎⠕⠗⠁",
+      "cells": 13,
+      "lines": [
+        "⠨⠞⠬⠝",
+        "⠊⠉⠕",
+        "⠨⠎⠕⠗",
+        "⠁"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "flags": [
+        "word_split:2",
+        "word_split:2",
+        "too_many_lines:4>2"
+      ]
+    },
+    {
+      "lang": "ja",
+      "text": "ソラ 化粧水",
+      "braille": "⠺⠑⠀⠫⠈⠺⠒⠹⠃",
+      "cells": 9,
+      "lines": [
+        "⠺⠑",
+        "⠫⠈⠺⠒⠹⠃"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "flags": [
+        "kanji_reading_unverified:化粧水=けしょーすい",
+        "overflow:6>4"
+      ]
+    }
+  ]
+}

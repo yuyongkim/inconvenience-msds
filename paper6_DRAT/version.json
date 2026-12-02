@@ -1,0 +1,6 @@
+{
+  "note": "Single source for the paper version and the results file every Paper 6 script reads. v6 drops the unpublished self-citations (Paper 3, Paper 4) and the 'Paper 4' label in Fig. 1; it reads the same results as v3-v5. Never rebuild an older version's files in place.",
+  "version": "v6",
+  "pilot": "results/label/pilot_v3.json",
+  "pilot_terms": "results/label/pilot_terms_v3.jsonl"
+}

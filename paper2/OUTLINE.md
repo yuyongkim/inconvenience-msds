@@ -13,7 +13,7 @@
 | 1 | KOSHA-Braille, MSDS | published, UAIS (2026) 25:116 |
 | 2 | pharmaceutical / pesticide / incident-record catalogues | this outline |
 | 3 | transliteration root lexicon + cross-domain coverage | `paper3/OUTLINE.md` |
-| 4 | cosmetics: non-aim scanning + ingredient summary | `paper4/OUTLINE.md` |
+| 4 | cosmetics: non-aim scanning + ingredient summary | `paper4_UAIS/OUTLINE.md` |
 | 5 | Korean fingerspelling: person-independent evaluation | `paper5/OUTLINE.md` |
 
 Paper 3 was split out rather than folded in here. This paper's contribution is
