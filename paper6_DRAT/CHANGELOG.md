@@ -1,5 +1,24 @@
 # Paper 6 CHANGELOG
 
+## v7 (2026-12-02)
+
+**What.** Two figures added so the policy comparison and the fit result read at a glance; figures renumbered 1-6. Results unchanged (`results/label/pilot_v3.json`). v1-v6 and `submission_v6/` are untouched.
+
+- New Fig. 1 (`figures/src/fig_policy.py`): Table 1 as a jurisdiction x product-class grid, each cell named and shaded by instrument (darker = stronger duty), hatched where the rule is a draft or a statute that directs regulators. Cell codes in `figures/policy_levels_v7.json`; the script stops if its jurisdictions differ from the rows of Table 1. Table 1 stays in the text with its legal bases.
+- New Fig. 4 (`figures/src/fig_term_lengths.py`): braille cells per term by domain and code (10th-90th percentile line, middle-half bar, median) on bands for the face capacities of 8, 32 and 34 cells. Data `results/label/cell_lengths_v3.json` from the new `scripts/label_cell_lengths.py`: length histograms only, so the KCIA cosmetic terms appear as counts; n, median and maximum match `pilot_v3.json` for every pair.
+- Renumbering: pipeline 1 -> 2, face example 2 -> 3, fit rates 3 -> 5, failure buckets 4 -> 6. The four existing figures are pixel-identical to their v6 renders. Numbers are set once in `figures/src/numbering.py`; the figure modules lost the numbers in their file names (`fig_pipeline.py` etc.), and the face-example sidecar is now `figures/face_example_record_v7.json`.
+- Text: Section 1.2 cites Fig. 1 after Table 1; Section 3.3 adds two sentences citing Fig. 4 with the medians (15, 20, 31, 57 cells) against capacities of 8, 32 and 34. Captions and alt texts for the two new figures, EN and KO.
+- Data availability now cites commit 1af6a9d (the length script, its output and the figure scripts on top of b382995).
+- `OUTLINE_v7.md`, `cover_letter_drat_v7.md`, `tools/doi_checks_v7.json` copied from v6 (outline notes the figure data sources; letter and DOI checks unchanged in content). `version.json` -> v7 with `cell_lengths`.
+- Figures now sit in the body of the manuscript .docx: new `tools/build_docx.py` moves each caption under its figure, after the first main-text paragraph that cites it, and drops the end caption list from the .docx (the Markdown keeps it for `format_check.py`). `scripts/md_to_docx.py` takes an optional figure folder and matches named figure files (`Fig1_policy_v7.png`); Paper 4's `Fig1_v3.png` still matches.
+- `submission_v7/`: manuscript and cover letter .docx, six `*_v7.tif`, `README_v7.md`.
+
+**Why.** The author found the paper table-heavy and asked for figures that make the point directly. Table 1 carried the policy argument in 12 x 5 cells of prose; the fit result in Table 5 and Fig. 5 showed rates without showing how far terms overshoot the faces.
+
+**Check results** (`format_check_v7.md`): abstract 248 words; keywords 8; tables 7 = 7 = 7; figures 6 files = 6 captions = 6 alt texts = 6 cited, first citation in order 1-6, EN and KO; references 71 = 71 in order; em dashes 0; TIFFs 1200 dpi at 170 mm; main text 6,477 words. The manuscript docx has no em dash, no "Paper 4", no [AUTHOR TO CONFIRM], and cites 1af6a9d.
+
+**Previous versions.** v6, v5, v4, v3, v2, v1 kept in place with their own suffixes.
+
 ## v6 (2026-12-02)
 
 **What.** Self-citations cut to published work, and the contact email changed, before submission today. Results unchanged (`results/label/pilot_v3.json`). v1-v5 and `submission_v5/` are untouched.

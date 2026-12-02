@@ -27,8 +27,8 @@ from docx.shared import Inches, Pt, RGBColor
 
 BODY_FONT = "Times New Roman"
 MONO_FONT = "Consolas"
-# Versioned figure files (Fig1_v2.png) match too, so a _vN manuscript embeds its own figures.
-FIG_RE = re.compile(r"\(`?(?:figures/)?(Fig\d+(?:_v\d+)?)\.png`?\)")
+# Versioned and named figure files (Fig1_v2.png, Fig1_policy_v7.png) match too, so a _vN manuscript embeds its own figures.
+FIG_RE = re.compile(r"\(`?(?:figures/)?(Fig\d+[A-Za-z0-9_]*)\.png`?\)")
 
 
 def add_runs(par, text: str) -> None:
@@ -67,7 +67,7 @@ def add_table(doc: Document, rows: list[str]) -> None:
     doc.add_paragraph()
 
 
-def convert(md_path: Path, out_path: Path) -> None:
+def convert(md_path: Path, out_path: Path, fig_dir: Path | None = None) -> None:
     doc = Document()
     style = doc.styles["Normal"]
     style.font.name = BODY_FONT
@@ -75,7 +75,7 @@ def convert(md_path: Path, out_path: Path) -> None:
     style.paragraph_format.space_after = Pt(6)
 
     lines = md_path.read_text(encoding="utf-8").split("\n")
-    fig_dir = md_path.parent / "figures"
+    fig_dir = fig_dir or md_path.parent / "figures"
 
     i = 0
     while i < len(lines):
