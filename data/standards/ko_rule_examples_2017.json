@@ -1,0 +1,2723 @@
+{
+ "source": "국립국어원, 2017 한국 점자 규정 해설 (data/standards/)",
+ "method": "same-row print/braille span pairs; see scripts/extract_rule_examples.py",
+ "count": 388,
+ "pairs": [
+  {
+   "page": 6,
+   "clause": null,
+   "print": "에서",
+   "braille": "⠐⠛⠛",
+   "old_letters": false
+  },
+  {
+   "page": 12,
+   "clause": 3,
+   "print": "과",
+   "braille": "⠠⠈⠎⠌",
+   "old_letters": false
+  },
+  {
+   "page": 15,
+   "clause": 1,
+   "print": "첫소리 글자",
+   "braille": "⠈",
+   "old_letters": false
+  },
+  {
+   "page": 15,
+   "clause": 2,
+   "print": "아이",
+   "braille": "⠣⠕",
+   "old_letters": false
+  },
+  {
+   "page": 15,
+   "clause": 2,
+   "print": "우유",
+   "braille": "⠍⠩",
+   "old_letters": false
+  },
+  {
+   "page": 15,
+   "clause": 2,
+   "print": "중앙",
+   "braille": "⠨⠍⠶⠣⠶",
+   "old_letters": false
+  },
+  {
+   "page": 15,
+   "clause": 2,
+   "print": "발음",
+   "braille": "⠘⠂⠪⠢",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 2,
+   "print": "아버지",
+   "braille": "⠣⠘⠎⠨⠕",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 2,
+   "print": "야유",
+   "braille": "⠜⠩",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 2,
+   "print": "어머니",
+   "braille": "⠎⠑⠎⠉⠕",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 2,
+   "print": "여우",
+   "braille": "⠱⠍",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 2,
+   "print": "용",
+   "braille": "⠬⠶",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 2,
+   "print": "우거지",
+   "braille": "⠍⠈⠎⠨⠕",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 3,
+   "print": "한글 점자에서 된소리 표",
+   "braille": "⠠",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 3,
+   "print": "솥뚜껑",
+   "braille": "⠠⠥⠦⠠⠊⠍⠠⠈⠎⠶",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 3,
+   "print": "소뼈",
+   "braille": "⠠⠥⠠⠘⠱",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 3,
+   "print": "쓰기",
+   "braille": "⠠⠠⠪⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 3,
+   "print": "찌개",
+   "braille": "⠠⠨⠕⠈⠗",
+   "old_letters": false
+  },
+  {
+   "page": 16,
+   "clause": 4,
+   "print": "받침 글자",
+   "braille": "⠁",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "첫소리 글자",
+   "braille": "⠈",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "받침 글자",
+   "braille": "⠁",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "국어",
+   "braille": "⠈⠍⠁⠎",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "롤러",
+   "braille": "⠐⠥⠂⠐⠎",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "법률",
+   "braille": "⠘⠎⠃⠐⠩⠂",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "버섯",
+   "braille": "⠘⠎⠠⠎⠄",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "젖다",
+   "braille": "⠨⠎⠅⠊",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "꽃",
+   "braille": "⠠⠈⠥⠆",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "첫소리 글자",
+   "braille": "⠉",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "받침 글자",
+   "braille": "⠒",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "난중일기",
+   "braille": "⠉⠒⠨⠍⠶⠕⠂⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "딛다",
+   "braille": "⠊⠕⠔⠊",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "멈추다",
+   "braille": "⠑⠎⠢⠰⠍⠊",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "포용",
+   "braille": "⠙⠥⠬⠶",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "북녘",
+   "braille": "⠘⠍⠁⠉⠱⠖",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "밥솥",
+   "braille": "⠘⠃⠠⠥⠦",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "앞자리",
+   "braille": "⠣⠲⠨⠐⠕",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "좋다",
+   "braille": "⠨⠥⠴⠊",
+   "old_letters": false
+  },
+  {
+   "page": 17,
+   "clause": 4,
+   "print": "일자 형태의 부엌!",
+   "braille": "⠕⠂⠨⠀⠚⠻⠓⠗⠺⠀⠘⠍⠎⠖⠖",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "낚시",
+   "braille": "⠉⠁⠁⠠⠕",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "있다",
+   "braille": "⠕⠌⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "안팎",
+   "braille": "⠣⠒⠙⠁⠁",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "보았다",
+   "braille": "⠘⠥⠣⠌⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "한글 정자 점자로 점역할 때에는",
+   "braille": "⠄⠄",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "깎았다",
+   "braille": "⠠⠫⠁⠁⠣⠌⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "엮었다",
+   "braille": "⠱⠁⠁⠎⠌⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "무예",
+   "braille": "⠑⠍⠤⠌",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 5,
+   "print": "이지예",
+   "braille": "⠕⠨⠕⠤⠌",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "삯",
+   "braille": "⠇⠁⠄",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "앉다",
+   "braille": "⠣⠒⠅⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "않다",
+   "braille": "⠣⠒⠴⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "읽다",
+   "braille": "⠕⠂⠁⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "옮기다",
+   "braille": "⠥⠂⠢⠈⠕⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "밟다",
+   "braille": "⠘⠂⠃⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "외곬",
+   "braille": "⠽⠈⠥⠂⠄",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "핥다",
+   "braille": "⠚⠂⠦⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "읊다",
+   "braille": "⠮⠲⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "옳다",
+   "braille": "⠥⠂⠴⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "없다",
+   "braille": "⠎⠃⠄⠊",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "품삯",
+   "braille": "⠙⠍⠢⠇⠁⠄",
+   "old_letters": false
+  },
+  {
+   "page": 18,
+   "clause": 6,
+   "print": "앉은 자리",
+   "braille": "⠣⠒⠅⠵⠀⠨⠐⠕",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "많이",
+   "braille": "⠑⠒⠴⠕",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "칡차",
+   "braille": "⠰⠕⠂⠁⠰⠣",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "옮김",
+   "braille": "⠥⠂⠢⠈⠕⠢",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "얇다",
+   "braille": "⠜⠂⠃⠊",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "옰",
+   "braille": "⠥⠂⠄",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "개미핥기",
+   "braille": "⠈⠗⠑⠕⠚⠂⠦⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "앒",
+   "braille": "⠣⠂⠲",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "싫증",
+   "braille": "⠠⠕⠂⠴⠨⠪⠶",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "책값",
+   "braille": "⠰⠗⠁⠫⠃⠄",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "몫",
+   "braille": "⠑⠭⠄",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "얽매이다",
+   "braille": "⠞⠁⠑⠗⠕⠊",
+   "old_letters": false
+  },
+  {
+   "page": 19,
+   "clause": 6,
+   "print": "읊조리다",
+   "braille": "⠮⠲⠨⠥⠐⠕⠊",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "새우",
+   "braille": "⠠⠗⠍",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "얘기",
+   "braille": "⠜⠗⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "게으름",
+   "braille": "⠈⠝⠪⠐⠪⠢",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "예약",
+   "braille": "⠌⠜⠁",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "관람",
+   "braille": "⠈⠧⠒⠐⠣⠢",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "쇄국",
+   "braille": "⠠⠧⠗⠈⠍⠁",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "쇠고기",
+   "braille": "⠠⠽⠈⠥⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "권리",
+   "braille": "⠈⠏⠒⠐⠕",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "스웨터",
+   "braille": "⠠⠪⠏⠗⠓⠎",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "취소",
+   "braille": "⠰⠍⠗⠠⠥",
+   "old_letters": false
+  },
+  {
+   "page": 20,
+   "clause": 8,
+   "print": "의식",
+   "braille": "⠺⠠⠕⠁",
+   "old_letters": false
+  },
+  {
+   "page": 22,
+   "clause": 10,
+   "print": "아예",
+   "braille": "⠣⠤⠌",
+   "old_letters": false
+  },
+  {
+   "page": 22,
+   "clause": 10,
+   "print": "도예",
+   "braille": "⠊⠥⠤⠌",
+   "old_letters": false
+  },
+  {
+   "page": 22,
+   "clause": 10,
+   "print": "뭐예요",
+   "braille": "⠑⠏⠤⠌⠬",
+   "old_letters": false
+  },
+  {
+   "page": 22,
+   "clause": 10,
+   "print": "서예",
+   "braille": "⠠⠎⠤⠌",
+   "old_letters": false
+  },
+  {
+   "page": 22,
+   "clause": 10,
+   "print": "오예",
+   "braille": "⠥⠤⠌",
+   "old_letters": false
+  },
+  {
+   "page": 22,
+   "clause": 10,
+   "print": "이예은",
+   "braille": "⠕⠤⠌⠵",
+   "old_letters": false
+  },
+  {
+   "page": 23,
+   "clause": 11,
+   "print": "야애",
+   "braille": "⠜⠤⠗",
+   "old_letters": false
+  },
+  {
+   "page": 23,
+   "clause": 11,
+   "print": "소화액",
+   "braille": "⠠⠥⠚⠧⠤⠗⠁",
+   "old_letters": false
+  },
+  {
+   "page": 23,
+   "clause": 11,
+   "print": "구애",
+   "braille": "⠈⠍⠤⠗",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "가자",
+   "braille": "⠫⠨",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "바다",
+   "braille": "⠘⠊",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "자동차",
+   "braille": "⠨⠊⠿⠰⠣",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "과",
+   "braille": "⠇",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "가위",
+   "braille": "⠫⠍⠗",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "사격",
+   "braille": "⠇⠈⠱⠁",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "나들이",
+   "braille": "⠉⠊⠮⠕",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "다르다",
+   "braille": "⠊⠐⠪⠊",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "마당",
+   "braille": "⠑⠊⠶",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "바나나",
+   "braille": "⠘⠉⠉",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "자격증",
+   "braille": "⠨⠈⠱⠁⠨⠪⠶",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "카네기",
+   "braille": "⠋⠉⠝⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "균형타",
+   "braille": "⠈⠩⠒⠚⠻⠓",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "과격파",
+   "braille": "⠈⠧⠈⠱⠁⠙",
+   "old_letters": false
+  },
+  {
+   "page": 25,
+   "clause": 12,
+   "print": "하도급",
+   "braille": "⠚⠊⠥⠈⠪⠃",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "다음",
+   "braille": "⠊⠣⠪⠢",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "마음",
+   "braille": "⠑⠣⠪⠢",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "하얀",
+   "braille": "⠚⠣⠜⠒",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "카카오",
+   "braille": "⠋⠋⠣⠥",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "타이어",
+   "braille": "⠓⠣⠕⠎",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "파이프",
+   "braille": "⠙⠣⠕⠙⠪",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "과",
+   "braille": "⠰⠣",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "콜레라",
+   "braille": "⠋⠥⠂⠐⠝⠐⠣",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "기차",
+   "braille": "⠈⠕⠰⠣",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "얼룩소",
+   "braille": "⠞⠐⠍⠁⠠⠥",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "열거",
+   "braille": "⠳⠈⠎",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "은빛",
+   "braille": "⠵⠘⠕⠆",
+   "old_letters": false
+  },
+  {
+   "page": 26,
+   "clause": 12,
+   "print": "가을",
+   "braille": "⠫⠮",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "언급",
+   "braille": "⠾⠈⠪⠃",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "촬영",
+   "braille": "⠰⠧⠂⠻",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "온기",
+   "braille": "⠷⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "서울",
+   "braille": "⠠⠎⠯",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "크레인",
+   "braille": "⠋⠪⠐⠝⠟",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "기억",
+   "braille": "⠈⠕⠹",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "지옥",
+   "braille": "⠨⠕⠭",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "옹달샘",
+   "braille": "⠿⠊⠂⠠⠗⠢",
+   "old_letters": false
+  },
+  {
+   "page": 27,
+   "clause": 12,
+   "print": "혜운",
+   "braille": "⠚⠌⠛",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "인연",
+   "braille": "⠟⠡",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "연예인",
+   "braille": "⠡⠌⠟",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "그것",
+   "braille": "⠈⠪⠸⠎",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "아무것",
+   "braille": "⠣⠑⠍⠸⠎",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "강산",
+   "braille": "⠫⠶⠇⠒",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "난방",
+   "braille": "⠉⠒⠘⠶",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "달밤",
+   "braille": "⠊⠂⠘⠢",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "감칠맛",
+   "braille": "⠫⠢⠰⠕⠂⠑⠄",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "낙엽",
+   "braille": "⠉⠁⠱⠃",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "망망대해",
+   "braille": "⠑⠶⠑⠶⠊⠗⠚⠗",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 12,
+   "print": "칼국수",
+   "braille": "⠋⠂⠈⠍⠁⠠⠍",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 14,
+   "print": "까치",
+   "braille": "⠠⠫⠰⠕",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 14,
+   "print": "깡충깡충",
+   "braille": "⠠⠫⠶⠰⠍⠶⠠⠫⠶⠰⠍⠶",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 14,
+   "print": "쌍둥이",
+   "braille": "⠠⠇⠶⠊⠍⠶⠕",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 14,
+   "print": "쌍쌍이",
+   "braille": "⠠⠇⠶⠠⠇⠶⠕",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 14,
+   "print": "한껏",
+   "braille": "⠚⠒⠠⠸⠎",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 14,
+   "print": "힘껏",
+   "braille": "⠚⠕⠢⠠⠸⠎",
+   "old_letters": false
+  },
+  {
+   "page": 28,
+   "clause": 14,
+   "print": "불을 껐다.",
+   "braille": "⠘⠯⠮⠀⠠⠈⠎⠌⠊⠲",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 14,
+   "print": "까마귀",
+   "braille": "⠠⠫⠑⠈⠍⠗",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 14,
+   "print": "쌀통",
+   "braille": "⠠⠇⠂⠓⠿",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 14,
+   "print": "정성껏",
+   "braille": "⠨⠻⠠⠻⠠⠸⠎",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "꺾다",
+   "braille": "⠠⠈⠹⠁⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "넋",
+   "braille": "⠉⠹⠄",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "덕망",
+   "braille": "⠊⠹⠑⠶",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "건전",
+   "braille": "⠈⠾⠨⠾",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "얹다",
+   "braille": "⠾⠅⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "천하",
+   "braille": "⠰⠾⠚",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "넓다",
+   "braille": "⠉⠞⠃⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "얽다",
+   "braille": "⠞⠁⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "젊다",
+   "braille": "⠨⠞⠢⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "견학",
+   "braille": "⠈⠡⠚⠁",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "변화",
+   "braille": "⠘⠡⠚⠧",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "현황",
+   "braille": "⠚⠡⠚⠧⠶",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "별",
+   "braille": "⠘⠳",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "엷다",
+   "braille": "⠳⠃⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "혈기",
+   "braille": "⠚⠳⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "경성",
+   "braille": "⠈⠻⠠⠻",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "병원",
+   "braille": "⠘⠻⠏⠒",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "평화",
+   "braille": "⠙⠻⠚⠧",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "곡식",
+   "braille": "⠈⠭⠠⠕⠁",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "볶다",
+   "braille": "⠘⠭⠁⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "폭포",
+   "braille": "⠙⠭⠙⠥",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "논",
+   "braille": "⠉⠷",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "돈",
+   "braille": "⠊⠷",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "손",
+   "braille": "⠠⠷",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "공사",
+   "braille": "⠈⠿⠇",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "송이",
+   "braille": "⠠⠿⠕",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "홍삼",
+   "braille": "⠚⠿⠇⠢",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "군대",
+   "braille": "⠈⠛⠊⠗",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "눈물",
+   "braille": "⠉⠛⠑⠯",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "문화",
+   "braille": "⠑⠛⠚⠧",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "굵다",
+   "braille": "⠈⠯⠁⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "굶다",
+   "braille": "⠈⠯⠢⠊",
+   "old_letters": false
+  },
+  {
+   "page": 29,
+   "clause": 15,
+   "print": "훑다",
+   "braille": "⠚⠯⠦⠊",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "끊다",
+   "braille": "⠠⠈⠵⠴⠊",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "큰언니",
+   "braille": "⠋⠵⠾⠉⠕",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "튼튼한",
+   "braille": "⠓⠵⠓⠵⠚⠒",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "긁다",
+   "braille": "⠈⠮⠁⠊",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "늙다",
+   "braille": "⠉⠮⠁⠊",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "읊다",
+   "braille": "⠮⠲⠊",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "민족",
+   "braille": "⠑⠟⠨⠭",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "신라",
+   "braille": "⠠⠟⠐⠣",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "진실",
+   "braille": "⠨⠟⠠⠕⠂",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "고즈넉",
+   "braille": "⠈⠥⠨⠪⠉⠹",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "넌더리",
+   "braille": "⠉⠾⠊⠎⠐⠕",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "널뛰기",
+   "braille": "⠉⠞⠠⠊⠍⠗⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "면발",
+   "braille": "⠑⠡⠘⠂",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "별검",
+   "braille": "⠘⠳⠈⠎⠢",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "용병",
+   "braille": "⠬⠶⠘⠻",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "녹용",
+   "braille": "⠉⠭⠬⠶",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "논두렁",
+   "braille": "⠉⠷⠊⠍⠐⠎⠶",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "농구",
+   "braille": "⠉⠿⠈⠍",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "모눈",
+   "braille": "⠑⠥⠉⠛",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "둘째",
+   "braille": "⠊⠯⠠⠨⠗",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "토큰",
+   "braille": "⠓⠥⠋⠵",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "그늘",
+   "braille": "⠈⠪⠉⠮",
+   "old_letters": false
+  },
+  {
+   "page": 30,
+   "clause": 15,
+   "print": "진격",
+   "braille": "⠨⠟⠈⠱⠁",
+   "old_letters": false
+  },
+  {
+   "page": 31,
+   "clause": 16,
+   "print": "성가",
+   "braille": "⠠⠻⠫",
+   "old_letters": false
+  },
+  {
+   "page": 31,
+   "clause": 16,
+   "print": "말썽",
+   "braille": "⠑⠂⠠⠠⠻",
+   "old_letters": false
+  },
+  {
+   "page": 31,
+   "clause": 16,
+   "print": "정성",
+   "braille": "⠨⠻⠠⠻",
+   "old_letters": false
+  },
+  {
+   "page": 31,
+   "clause": 16,
+   "print": "어정쩡",
+   "braille": "⠎⠨⠻⠠⠨⠻",
+   "old_letters": false
+  },
+  {
+   "page": 31,
+   "clause": 16,
+   "print": "청년",
+   "braille": "⠰⠻⠉⠡",
+   "old_letters": false
+  },
+  {
+   "page": 31,
+   "clause": 16,
+   "print": "덩어리",
+   "braille": "⠊⠎⠶⠎⠐⠕",
+   "old_letters": false
+  },
+  {
+   "page": 31,
+   "clause": 16,
+   "print": "텅 빈 들녘",
+   "braille": "⠓⠎⠶⠀⠘⠟⠀⠊⠮⠉⠱⠖",
+   "old_letters": false
+  },
+  {
+   "page": 32,
+   "clause": 17,
+   "print": "나이",
+   "braille": "⠉⠣⠕",
+   "old_letters": false
+  },
+  {
+   "page": 32,
+   "clause": 17,
+   "print": "다음",
+   "braille": "⠊⠣⠪⠢",
+   "old_letters": false
+  },
+  {
+   "page": 32,
+   "clause": 17,
+   "print": "마을",
+   "braille": "⠑⠣⠮",
+   "old_letters": false
+  },
+  {
+   "page": 32,
+   "clause": 17,
+   "print": "바위",
+   "braille": "⠘⠣⠍⠗",
+   "old_letters": false
+  },
+  {
+   "page": 32,
+   "clause": 17,
+   "print": "자아",
+   "braille": "⠨⠣⠣",
+   "old_letters": false
+  },
+  {
+   "page": 32,
+   "clause": 17,
+   "print": "하얀",
+   "braille": "⠚⠣⠜⠒",
+   "old_letters": false
+  },
+  {
+   "page": 32,
+   "clause": 17,
+   "print": "땅을 팠다.",
+   "braille": "⠠⠊⠶⠮⠀⠙⠣⠌⠊⠲",
+   "old_letters": false
+  },
+  {
+   "page": 34,
+   "clause": 10,
+   "print": "다예",
+   "braille": "⠊⠤⠌",
+   "old_letters": false
+  },
+  {
+   "page": 34,
+   "clause": 10,
+   "print": "나예림",
+   "braille": "⠉⠤⠌⠐⠕⠢",
+   "old_letters": false
+  },
+  {
+   "page": 34,
+   "clause": 18,
+   "print": "약어",
+   "braille": "⠁⠎",
+   "old_letters": false
+  },
+  {
+   "page": 34,
+   "clause": 18,
+   "print": "그림을 그리고 있다.",
+   "braille": "⠈⠪⠐⠕⠢⠮⠀⠁⠥⠀⠕⠌⠊⠲",
+   "old_letters": false
+  },
+  {
+   "page": 34,
+   "clause": 18,
+   "print": "그래서인지",
+   "braille": "⠁⠎⠟⠨⠕",
+   "old_letters": false
+  },
+  {
+   "page": 34,
+   "clause": 18,
+   "print": "그러면서",
+   "braille": "⠁⠒⠠⠎",
+   "old_letters": false
+  },
+  {
+   "page": 35,
+   "clause": 18,
+   "print": "그런데도",
+   "braille": "⠁⠝⠊⠥",
+   "old_letters": false
+  },
+  {
+   "page": 35,
+   "clause": 18,
+   "print": "그리하여도",
+   "braille": "⠁⠱⠊⠥",
+   "old_letters": false
+  },
+  {
+   "page": 35,
+   "clause": 18,
+   "print": "쭈그리고",
+   "braille": "⠠⠨⠍⠈⠪⠐⠕⠈⠥",
+   "old_letters": false
+  },
+  {
+   "page": 35,
+   "clause": 18,
+   "print": "우그리고",
+   "braille": "⠍⠈⠪⠐⠕⠈⠥",
+   "old_letters": false
+  },
+  {
+   "page": 35,
+   "clause": 18,
+   "print": "오그리고",
+   "braille": "⠥⠈⠪⠐⠕⠈⠥",
+   "old_letters": false
+  },
+  {
+   "page": 35,
+   "clause": 18,
+   "print": "찡그리고",
+   "braille": "⠠⠨⠕⠶⠈⠪⠐⠕⠈⠥",
+   "old_letters": false
+  },
+  {
+   "page": 37,
+   "clause": 19,
+   "print": "을 앞세워",
+   "braille": "⠐⠨",
+   "old_letters": true
+  },
+  {
+   "page": 37,
+   "clause": 19,
+   "print": "을 앞세워",
+   "braille": "⠐⠚",
+   "old_letters": true
+  },
+  {
+   "page": 37,
+   "clause": 19,
+   "print": "에",
+   "braille": "⠐",
+   "old_letters": true
+  },
+  {
+   "page": 37,
+   "clause": 19,
+   "print": "을 앞세워",
+   "braille": "⠐⠙",
+   "old_letters": true
+  },
+  {
+   "page": 37,
+   "clause": 19,
+   "print": "옛 글자 표",
+   "braille": "⠐",
+   "old_letters": true
+  },
+  {
+   "page": 37,
+   "clause": 19,
+   "print": "을 앞세워 적으면",
+   "braille": "⠐⠛",
+   "old_letters": true
+  },
+  {
+   "page": 41,
+   "clause": 20,
+   "print": "표",
+   "braille": "⠐",
+   "old_letters": true
+  },
+  {
+   "page": 41,
+   "clause": 20,
+   "print": "자에서 모두",
+   "braille": "⠶",
+   "old_letters": true
+  },
+  {
+   "page": 43,
+   "clause": 21,
+   "print": "을 사용하지 않고, 옛 글자 표",
+   "braille": "⠐",
+   "old_letters": true
+  },
+  {
+   "page": 43,
+   "clause": 21,
+   "print": "규정에 따라 된소리 표",
+   "braille": "⠠",
+   "old_letters": true
+  },
+  {
+   "page": 43,
+   "clause": 21,
+   "print": "로 잘못 이해하여",
+   "braille": "⠐⠙⠙",
+   "old_letters": true
+  },
+  {
+   "page": 44,
+   "clause": 22,
+   "print": "글자 표",
+   "braille": "⠐",
+   "old_letters": true
+  },
+  {
+   "page": 45,
+   "clause": 22,
+   "print": "곱은",
+   "braille": "⠐⠠⠘⠯⠀⠈⠥⠃⠵",
+   "old_letters": true
+  },
+  {
+   "page": 45,
+   "clause": 22,
+   "print": "옰 보미",
+   "braille": "⠥⠂⠄⠀⠘⠥⠑⠕",
+   "old_letters": true
+  },
+  {
+   "page": 46,
+   "clause": 23,
+   "print": "엄쏘리",
+   "braille": "⠎⠢⠠⠠⠥⠐⠕",
+   "old_letters": true
+  },
+  {
+   "page": 46,
+   "clause": 23,
+   "print": "자는 사잇소리 글자 표",
+   "braille": "⠸",
+   "old_letters": true
+  },
+  {
+   "page": 47,
+   "clause": 23,
+   "print": "입시울쏘리",
+   "braille": "⠕⠃⠠⠕⠯⠠⠠⠥⠐⠕",
+   "old_letters": true
+  },
+  {
+   "page": 48,
+   "clause": 25,
+   "print": "옛 모음자 중 옛 글자 표",
+   "braille": "⠐",
+   "old_letters": true
+  },
+  {
+   "page": 49,
+   "clause": 26,
+   "print": "는다. 이들 모음에",
+   "braille": "⠐",
+   "old_letters": true
+  },
+  {
+   "page": 49,
+   "clause": 26,
+   "print": "대신",
+   "braille": "⠸",
+   "old_letters": true
+  },
+  {
+   "page": 50,
+   "clause": 27,
+   "print": "단독으로 쓰이는 딴이는",
+   "braille": "⠸",
+   "old_letters": true
+  },
+  {
+   "page": 50,
+   "clause": 27,
+   "print": "을 앞세우고",
+   "braille": "⠕",
+   "old_letters": true
+  },
+  {
+   "page": 50,
+   "clause": 28,
+   "print": "을 앞세운 후 거성은",
+   "braille": "⠂",
+   "old_letters": true
+  },
+  {
+   "page": 50,
+   "clause": 28,
+   "print": ", 상성은",
+   "braille": "⠅",
+   "old_letters": true
+  },
+  {
+   "page": 54,
+   "clause": 30,
+   "print": "어 적지 않고",
+   "braille": "⠲",
+   "old_letters": false
+  },
+  {
+   "page": 69,
+   "clause": 38,
+   "print": "1가",
+   "braille": "⠼⠁⠫",
+   "old_letters": false
+  },
+  {
+   "page": 69,
+   "clause": 38,
+   "print": "2권",
+   "braille": "⠼⠃⠈⠏⠒",
+   "old_letters": false
+  },
+  {
+   "page": 69,
+   "clause": 38,
+   "print": "3반",
+   "braille": "⠼⠉⠘⠒",
+   "old_letters": false
+  },
+  {
+   "page": 69,
+   "clause": 38,
+   "print": "4선",
+   "braille": "⠼⠙⠠⠾",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "5월",
+   "braille": "⠼⠑⠏⠂",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "6일",
+   "braille": "⠼⠋⠕⠂",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "7자루",
+   "braille": "⠼⠛⠨⠐⠍",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "8꾸러미",
+   "braille": "⠼⠓⠠⠈⠍⠐⠎⠑⠕",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "1년",
+   "braille": "⠼⠁⠀⠉⠡",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "2도",
+   "braille": "⠼⠃⠀⠊⠥",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "3명",
+   "braille": "⠼⠉⠀⠑⠻",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "4칸",
+   "braille": "⠼⠙⠀⠋⠒",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "5톤",
+   "braille": "⠼⠑⠀⠓⠷",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "6평",
+   "braille": "⠼⠋⠀⠙⠻",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "7항",
+   "braille": "⠼⠛⠀⠚⠶",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "5운6기",
+   "braille": "⠼⠑⠀⠛⠼⠋⠈⠕",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "연필 8자루",
+   "braille": "⠡⠙⠕⠂⠀⠼⠓⠨⠐⠍",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "지우개 1개",
+   "braille": "⠨⠕⠍⠈⠗⠀⠼⠁⠈⠗",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "과자 1봉지",
+   "braille": "⠈⠧⠨⠀⠼⠁⠘⠿⠨⠕",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "점수 100점",
+   "braille": "⠨⠎⠢⠠⠍⠀⠼⠁⠚⠚⠨⠎⠢",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "고등어 2손",
+   "braille": "⠈⠥⠊⠪⠶⠎⠀⠼⠃⠠⠷",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "10 센티미터",
+   "braille": "⠼⠁⠚⠀⠠⠝⠒⠓⠕⠑⠕⠓⠎",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "8시 30분",
+   "braille": "⠼⠓⠠⠕⠀⠼⠉⠚⠘⠛",
+   "old_letters": false
+  },
+  {
+   "page": 70,
+   "clause": 38,
+   "print": "12월 25일",
+   "braille": "⠼⠁⠃⠏⠂⠀⠼⠃⠑⠕⠂",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "6학년",
+   "braille": "⠼⠋⠀⠚⠁⠉⠡",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "종이 2톤",
+   "braille": "⠨⠿⠕⠀⠼⠃⠀⠓⠷",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "1년 365일",
+   "braille": "⠼⠁⠀⠉⠡⠀⠼⠉⠋⠑⠕⠂",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "운동화 3켤레",
+   "braille": "⠛⠊⠿⠚⠧⠀⠼⠉⠀⠋⠳⠐⠝",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "360도",
+   "braille": "⠼⠉⠋⠚⠀⠊⠥",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "3면",
+   "braille": "⠼⠉⠀⠑⠡",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "7항",
+   "braille": "⠼⠛⠀⠚⠶",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "3·1운동",
+   "braille": "⠼⠉⠐⠆⠁⠀⠛⠊⠿",
+   "old_letters": false
+  },
+  {
+   "page": 71,
+   "clause": 38,
+   "print": "3년",
+   "braille": "⠼⠉⠤⠉⠡",
+   "old_letters": false
+  },
+  {
+   "page": 72,
+   "clause": 39,
+   "print": "수학 10-나",
+   "braille": "⠠⠍⠚⠁⠀⠼⠁⠚⠤⠉⠣",
+   "old_letters": false
+  },
+  {
+   "page": 73,
+   "clause": 39,
+   "print": "과",
+   "braille": "⠇",
+   "old_letters": false
+  },
+  {
+   "page": 73,
+   "clause": 39,
+   "print": "사이에",
+   "braille": "⠢",
+   "old_letters": false
+  },
+  {
+   "page": 74,
+   "clause": 39,
+   "print": "수학 10-나",
+   "braille": "⠠⠍⠚⠁⠀⠼⠁⠚⠤⠉⠣",
+   "old_letters": false
+  },
+  {
+   "page": 74,
+   "clause": 41,
+   "print": "을 한 단 내린",
+   "braille": "⠆",
+   "old_letters": false
+  },
+  {
+   "page": 74,
+   "clause": 41,
+   "print": "을 수표 다음에 적는다. 네모 번호는",
+   "braille": "⠦⠀⠴",
+   "old_letters": false
+  },
+  {
+   "page": 75,
+   "clause": 41,
+   "print": "1-나",
+   "braille": "⠼⠁⠤⠉⠣",
+   "old_letters": false
+  },
+  {
+   "page": 75,
+   "clause": 41,
+   "print": "되어",
+   "braille": "⠶",
+   "old_letters": false
+  },
+  {
+   "page": 75,
+   "clause": 41,
+   "print": "원문자와 알파벳 원문자는",
+   "braille": "⠶",
+   "old_letters": false
+  },
+  {
+   "page": 77,
+   "clause": 43,
+   "print": "기호가 올 때",
+   "braille": "⠦⠄⠼⠚⠉⠃⠤⠸⠴⠴⠴⠇⠤⠼⠙⠑⠚⠚⠠⠴",
+   "old_letters": false
+  },
+  {
+   "page": 77,
+   "clause": 43,
+   "print": "숫자에서 붙임표",
+   "braille": "⠚⠍⠏⠒⠀⠈⠌⠨⠧⠀⠑⠛⠺⠀⠨⠾⠚⠧⠐⠂⠀⠼⠚⠃⠤⠁⠃⠉⠤",
+   "old_letters": false
+  },
+  {
+   "page": 77,
+   "clause": 43,
+   "print": "다음에서 줄이 바뀔 때",
+   "braille": "⠼⠙⠑⠋⠛",
+   "old_letters": false
+  },
+  {
+   "page": 77,
+   "clause": 43,
+   "print": "10,000,000원",
+   "braille": "⠼⠁⠚⠂⠚⠚⠚⠂⠚⠚⠚⠏⠒",
+   "old_letters": false
+  },
+  {
+   "page": 77,
+   "clause": 43,
+   "print": "3·1운동",
+   "braille": "⠼⠉⠐⠆⠁⠀⠛⠊⠿",
+   "old_letters": false
+  },
+  {
+   "page": 78,
+   "clause": 44,
+   "print": "젊은이는 나라의 기둥이다.",
+   "braille": "⠨⠞⠢⠵⠕⠉⠵⠀⠉⠐⠣⠺⠀⠈⠕⠊⠍⠶⠕⠊⠲",
+   "old_letters": false
+  },
+  {
+   "page": 78,
+   "clause": 44,
+   "print": "집으로 돌아갑시다.",
+   "braille": "⠨⠕⠃⠪⠐⠥⠀⠊⠥⠂⠣⠫⠃⠠⠕⠊⠲",
+   "old_letters": false
+  },
+  {
+   "page": 79,
+   "clause": 45,
+   "print": "이름이 뭐지?",
+   "braille": "⠕⠐⠪⠢⠕⠀⠑⠏⠨⠕⠦",
+   "old_letters": false
+  },
+  {
+   "page": 80,
+   "clause": 46,
+   "print": "아, 달이 밝구나!",
+   "braille": "⠣⠐⠀⠊⠂⠕⠀⠘⠂⠁⠈⠍⠉⠖",
+   "old_letters": false
+  },
+  {
+   "page": 80,
+   "clause": 46,
+   "print": "이게 누구야!",
+   "braille": "⠕⠈⠝⠀⠉⠍⠈⠍⠜⠖",
+   "old_letters": false
+  },
+  {
+   "page": 80,
+   "clause": 46,
+   "print": "으로 개정되었다. 2006년에",
+   "braille": "⠖",
+   "old_letters": false
+  },
+  {
+   "page": 80,
+   "clause": 46,
+   "print": "네, 할머니!",
+   "braille": "⠉⠝⠐⠀⠚⠂⠑⠎⠉⠕⠖",
+   "old_letters": false
+  },
+  {
+   "page": 81,
+   "clause": 47,
+   "print": "수의 자릿점을 표시하는 쉼표는",
+   "braille": "⠐",
+   "old_letters": false
+  },
+  {
+   "page": 81,
+   "clause": 47,
+   "print": "이 아닌",
+   "braille": "⠂",
+   "old_letters": false
+  },
+  {
+   "page": 81,
+   "clause": 48,
+   "print": "정치·경제",
+   "braille": "⠨⠻⠰⠕⠐⠆⠈⠻⠨⠝",
+   "old_letters": false
+  },
+  {
+   "page": 81,
+   "clause": 48,
+   "print": "사과·배, 배추·무",
+   "braille": "⠇⠈⠧⠐⠆⠘⠗⠐⠀⠘⠗⠰⠍⠐⠆⠑⠍",
+   "old_letters": false
+  },
+  {
+   "page": 81,
+   "clause": 48,
+   "print": "8·15 광복",
+   "braille": "⠼⠓⠐⠆⠁⠑⠀⠈⠧⠶⠘⠭",
+   "old_letters": false
+  },
+  {
+   "page": 81,
+   "clause": 48,
+   "print": "통권 제54·55·56호",
+   "braille": "⠓⠿⠈⠏⠒⠀⠨⠝⠼⠑⠙⠐⠆⠑⠑⠐⠆⠑⠋⠀⠚⠥",
+   "old_letters": false
+  },
+  {
+   "page": 81,
+   "clause": 48,
+   "print": "3.1 운동",
+   "braille": "⠼⠉⠲⠁⠀⠛⠊⠿",
+   "old_letters": false
+  },
+  {
+   "page": 83,
+   "clause": 48,
+   "print": "4·19 혁명",
+   "braille": "⠼⠙⠐⠆⠁⠊⠀⠚⠱⠁⠑⠻",
+   "old_letters": false
+  },
+  {
+   "page": 83,
+   "clause": 48,
+   "print": "통권 제26·27·28호",
+   "braille": "⠓⠿⠈⠏⠒⠀⠨⠝⠼⠃⠋⠐⠆⠃⠛⠐⠆⠃⠓⠀⠚⠥",
+   "old_letters": false
+  },
+  {
+   "page": 83,
+   "clause": 49,
+   "print": "요한 3, 16",
+   "braille": "⠬⠚⠒⠀⠼⠉⠐⠂⠁⠋",
+   "old_letters": false
+  },
+  {
+   "page": 87,
+   "clause": 54,
+   "print": "이는",
+   "braille": "⠤",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 54,
+   "print": "소괄호",
+   "braille": "⠦⠄",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 54,
+   "print": "중괄호",
+   "braille": "⠦⠂",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 54,
+   "print": "대괄호",
+   "braille": "⠦⠆",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 55,
+   "print": "괄호 점형은 공통적으로",
+   "braille": "⠦",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 55,
+   "print": "과",
+   "braille": "⠴",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 55,
+   "print": "과",
+   "braille": "⠠",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 55,
+   "print": "을 어울러 적으면 소괄호,",
+   "braille": "⠂",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 55,
+   "print": "과",
+   "braille": "⠐",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 55,
+   "print": "을 어울러 적으면 중괄호,",
+   "braille": "⠆",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 55,
+   "print": "과",
+   "braille": "⠰",
+   "old_letters": false
+  },
+  {
+   "page": 88,
+   "clause": 55,
+   "print": "과",
+   "braille": "⠐",
+   "old_letters": false
+  },
+  {
+   "page": 91,
+   "clause": 59,
+   "print": "겨울-나그네",
+   "braille": "⠈⠱⠯⠤⠉⠈⠪⠉⠝",
+   "old_letters": false
+  },
+  {
+   "page": 91,
+   "clause": 59,
+   "print": "불-구경",
+   "braille": "⠘⠯⠤⠈⠍⠈⠻",
+   "old_letters": false
+  },
+  {
+   "page": 91,
+   "clause": 59,
+   "print": "손-발",
+   "braille": "⠠⠷⠤⠘⠂",
+   "old_letters": false
+  },
+  {
+   "page": 91,
+   "clause": 59,
+   "print": "원-달러 환율",
+   "braille": "⠏⠒⠤⠊⠂⠐⠎⠀⠚⠧⠒⠩⠂",
+   "old_letters": false
+  },
+  {
+   "page": 93,
+   "clause": 62,
+   "print": "을, 뒤에",
+   "braille": "⠤⠄",
+   "old_letters": false
+  },
+  {
+   "page": 95,
+   "clause": 63,
+   "print": "을",
+   "braille": "⠸",
+   "old_letters": false
+  },
+  {
+   "page": 95,
+   "clause": 63,
+   "print": "과",
+   "braille": "⠇",
+   "old_letters": false
+  },
+  {
+   "page": 95,
+   "clause": 64,
+   "print": "을",
+   "braille": "⠸",
+   "old_letters": false
+  },
+  {
+   "page": 95,
+   "clause": 64,
+   "print": "과",
+   "braille": "⠇",
+   "old_letters": false
+  },
+  {
+   "page": 96,
+   "clause": 65,
+   "print": "을",
+   "braille": "⠸",
+   "old_letters": false
+  },
+  {
+   "page": 96,
+   "clause": 65,
+   "print": "과",
+   "braille": "⠇",
+   "old_letters": false
+  },
+  {
+   "page": 96,
+   "clause": 66,
+   "print": "을",
+   "braille": "⠸",
+   "old_letters": false
+  },
+  {
+   "page": 96,
+   "clause": 66,
+   "print": "과",
+   "braille": "⠇",
+   "old_letters": false
+  },
+  {
+   "page": 97,
+   "clause": 67,
+   "print": "으로, 마침표를 사용한 줄임표는",
+   "braille": "⠲⠲⠲",
+   "old_letters": false
+  },
+  {
+   "page": 98,
+   "clause": 68,
+   "print": "를",
+   "braille": "⠸⠔",
+   "old_letters": false
+  },
+  {
+   "page": 99,
+   "clause": 68,
+   "print": "과",
+   "braille": "⠇",
+   "old_letters": false
+  },
+  {
+   "page": 99,
+   "clause": 68,
+   "print": "사이에",
+   "braille": "⠢",
+   "old_letters": false
+  },
+  {
+   "page": 100,
+   "clause": 70,
+   "print": "제1 작업실",
+   "braille": "⠨⠝⠼⠁⠀⠨⠁⠎⠃⠠⠕⠂",
+   "old_letters": false
+  },
+  {
+   "page": 124,
+   "clause": 47,
+   "print": "수의 자릿점을 표시하는 반점은",
+   "braille": "⠂",
+   "old_letters": false
+  },
+  {
+   "page": 124,
+   "clause": 47,
+   "print": "수의 자릿점을 표시하는 쉼표는",
+   "braille": "⠂",
+   "old_letters": false
+  },
+  {
+   "page": 124,
+   "clause": 48,
+   "print": "3·1 운동",
+   "braille": "⠼⠉⠐⠆⠁⠀⠛⠊⠿",
+   "old_letters": false
+  },
+  {
+   "page": 124,
+   "clause": 48,
+   "print": "8·15 광복",
+   "braille": "⠼⠓⠐⠆⠁⠑⠀⠈⠧⠶⠘⠭",
+   "old_letters": false
+  },
+  {
+   "page": 124,
+   "clause": 48,
+   "print": "4·19 혁명",
+   "braille": "⠼⠙⠐⠆⠁⠊⠀⠚⠱⠁⠑⠻",
+   "old_letters": false
+  },
+  {
+   "page": 124,
+   "clause": 48,
+   "print": "6·25 전쟁",
+   "braille": "⠼⠋⠐⠆⠃⠑⠀⠨⠾⠨⠗⠶",
+   "old_letters": false
+  },
+  {
+   "page": 125,
+   "clause": 48,
+   "print": "8·15 광복",
+   "braille": "⠼⠓⠐⠆⠁⠑⠀⠈⠧⠶⠘⠭",
+   "old_letters": false
+  },
+  {
+   "page": 125,
+   "clause": 48,
+   "print": "3.1 운동",
+   "braille": "⠼⠉⠲⠁⠀⠛⠊⠿",
+   "old_letters": false
+  },
+  {
+   "page": 125,
+   "clause": 52,
+   "print": "는",
+   "braille": "⠦",
+   "old_letters": false
+  },
+  {
+   "page": 125,
+   "clause": 53,
+   "print": "는",
+   "braille": "⠠⠦",
+   "old_letters": false
+  },
+  {
+   "page": 126,
+   "clause": 57,
+   "print": "는",
+   "braille": "⠰⠦",
+   "old_letters": false
+  },
+  {
+   "page": 126,
+   "clause": 58,
+   "print": "는",
+   "braille": "⠐⠦",
+   "old_letters": false
+  },
+  {
+   "page": 127,
+   "clause": 62,
+   "print": "강조된 글자는 해당 글자의 앞에",
+   "braille": "⠠⠤",
+   "old_letters": false
+  },
+  {
+   "page": 127,
+   "clause": 62,
+   "print": "강조된 글자는 해당 글자의 앞에",
+   "braille": "⠠⠤",
+   "old_letters": false
+  },
+  {
+   "page": 127,
+   "clause": 62,
+   "print": "을, 뒤에",
+   "braille": "⠤⠄",
+   "old_letters": false
+  },
+  {
+   "page": 127,
+   "clause": 65,
+   "print": "이 숨김표가 여럿일 때에는",
+   "braille": "⠬",
+   "old_letters": false
+  },
+  {
+   "page": 127,
+   "clause": 65,
+   "print": "을",
+   "braille": "⠸",
+   "old_letters": false
+  },
+  {
+   "page": 132,
+   "clause": 2,
+   "print": "로마자 표",
+   "braille": "⠴",
+   "old_letters": false
+  },
+  {
+   "page": 132,
+   "clause": 2,
+   "print": "일본어 표",
+   "braille": "⠸⠀⠦",
+   "old_letters": false
+  },
+  {
+   "page": 132,
+   "clause": 2,
+   "print": "중국어 표",
+   "braille": "⠐⠀⠦",
+   "old_letters": false
+  },
+  {
+   "page": 132,
+   "clause": 2,
+   "print": "러시아와 기타 외국어 표",
+   "braille": "⠰⠀⠦",
+   "old_letters": false
+  },
+  {
+   "page": 133,
+   "clause": 3,
+   "print": "대문자 기호",
+   "braille": "⠠",
+   "old_letters": false
+  },
+  {
+   "page": 133,
+   "clause": 3,
+   "print": "이탤릭 기호",
+   "braille": "⠨⠀⠆",
+   "old_letters": false
+  },
+  {
+   "page": 133,
+   "clause": 3,
+   "print": "볼드체 기호",
+   "braille": "⠘⠀⠆",
+   "old_letters": false
+  },
+  {
+   "page": 134,
+   "clause": 3,
+   "print": "대문자 기호",
+   "braille": "⠨",
+   "old_letters": false
+  },
+  {
+   "page": 134,
+   "clause": 3,
+   "print": "이탤릭 기호",
+   "braille": "⠸",
+   "old_letters": false
+  },
+  {
+   "page": 135,
+   "clause": 3,
+   "print": "대문자 기호",
+   "braille": "⠨",
+   "old_letters": false
+  },
+  {
+   "page": 135,
+   "clause": 3,
+   "print": "강조 기호",
+   "braille": "⠸",
+   "old_letters": false
+  },
+  {
+   "page": 136,
+   "clause": 3,
+   "print": "대문자 기호",
+   "braille": "⠨",
+   "old_letters": false
+  },
+  {
+   "page": 136,
+   "clause": 3,
+   "print": "이탤릭 기호",
+   "braille": "⠔",
+   "old_letters": false
+  },
+  {
+   "page": 138,
+   "clause": 3,
+   "print": "대문자 기호",
+   "braille": "⠠",
+   "old_letters": false
+  },
+  {
+   "page": 141,
+   "clause": 3,
+   "print": "대문자 기호",
+   "braille": "⠨",
+   "old_letters": false
+  },
+  {
+   "page": 141,
+   "clause": 3,
+   "print": "이탤릭 기호",
+   "braille": "⠸",
+   "old_letters": false
+  },
+  {
+   "page": 142,
+   "clause": 3,
+   "print": "쉼표",
+   "braille": "⠐",
+   "old_letters": false
+  },
+  {
+   "page": 142,
+   "clause": 3,
+   "print": "느낌표",
+   "braille": "⠖",
+   "old_letters": false
+  },
+  {
+   "page": 142,
+   "clause": 3,
+   "print": "밑줄",
+   "braille": "⠠⠀⠤",
+   "old_letters": false
+  },
+  {
+   "page": 143,
+   "clause": 3,
+   "print": "대문자 기호",
+   "braille": "⠨",
+   "old_letters": false
+  }
+ ]
+}

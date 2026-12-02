@@ -1,0 +1,7 @@
+{
+  "id": "example-packaging-pet",
+  "domain": "packaging",
+  "note": "Recycling material word; Korean is the mark text 무색페트 of 기후에너지환경부고시 제2026-189호.",
+  "face": {"width_mm": 30, "height_mm": 20},
+  "material": {"ko": "무색페트", "en": "PET", "es": "PET", "ja": "ペット"}
+}

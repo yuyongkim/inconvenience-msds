@@ -1,0 +1,61 @@
+{
+  "notes": "Physical braille geometry for packaging, in millimetres, centre-to-centre. Marburg Medium is the pharmaceutical packaging grid; kr_mfds_cosmetics_2026 is the Korean cosmetics guideline. Sources per spec.",
+  "specs": {
+    "marburg_medium": {
+      "label": "Marburg Medium (pharmaceutical packaging grid)",
+      "dot_pitch": 2.5,
+      "cell_pitch": 6.0,
+      "line_pitch": 10.0,
+      "dot_diameter": 1.5,
+      "dot_diameter_range": [
+        1.3,
+        1.6
+      ],
+      "target_dot_height": 0.2,
+      "height_source": "ISO 17351:2013 target dot height 0.20 mm (embossed: <=5% below 0.12 mm, <=1% below 0.10 mm; other methods: <=5% below 0.16 mm)",
+      "source": "PharmaBraille, Marburg Medium font standard; ISO 17351:2013 sample (iTeh)"
+    },
+    "es_draft_2025": {
+      "label": "Spain draft royal decree 2025 (TRIS 2025/0311/ES, withdrawn)",
+      "dot_pitch": 2.5,
+      "cell_pitch": 6.4,
+      "line_pitch": 10.0,
+      "dot_diameter": 1.5,
+      "dot_diameter_range": [
+        1.3,
+        1.6
+      ],
+      "target_dot_height": 0.2,
+      "height_source": "not stated in the notes; ISO 17351 target used as placeholder",
+      "source": "Draft gave a cell of 6.2-6.6 mm x 1 cm; mid value used. Withdrawn; kept to show how a national grid changes capacity."
+    },
+    "kr_mfds_cosmetics_2026": {
+      "label": "MFDS cosmetics braille guideline (안내서-1533-01, 2026-10-20)",
+      "dot_pitch": 2.5,
+      "cell_pitch": 6.0,
+      "line_pitch": 10.0,
+      "dot_diameter": 1.55,
+      "dot_diameter_range": [
+        1.5,
+        1.6
+      ],
+      "target_dot_height": 0.4,
+      "height_source": "guideline: 0.4-0.9 mm, at least 0.2 mm where the material does not allow it",
+      "ranges": {
+        "dot_pitch": [
+          2.3,
+          2.5
+        ],
+        "cell_pitch": [
+          5.5,
+          7.6
+        ],
+        "line_pitch_min": 10.0
+      },
+      "source": "docs/research/2026-11-29_verification_v1.md item 3 (guideline PDF read 2026-11-29). Mid/common values chosen inside the ranges."
+    }
+  },
+  "default": "marburg_medium",
+  "face_margin_mm": 4.0,
+  "face_margin_note": "Distance from a face edge to the braille. The MFDS cosmetics guideline and the Korean medicine labelling notice both require at least 4 mm from the edge; GlobalVision lists dots over die lines as a common error."
+}

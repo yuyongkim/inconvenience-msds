@@ -1,0 +1,68 @@
+{
+  "notes": "Label languages. 'engine' names a transcriber registered in pipeline/label/languages.py. 'role' is 'production' for codes the pipeline prints, 'baseline' for codes used only for comparison. Adding a language is one entry here plus, if its engine is new, one module.",
+  "languages": [
+    {
+      "code": "ko",
+      "name": "Korean",
+      "engine": "ko_rules",
+      "role": "production",
+      "standard": "한국 점자 규정 (2017 개정), 국립국어원 해설서 대조 감사 2026-08-13",
+      "grade": "정자 (약자·약어 포함)"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "engine": "liblouis",
+      "table": "en-ueb-g1.ctb",
+      "role": "production",
+      "standard": "Unified English Braille, uncontracted (Grade 1)",
+      "grade": "uncontracted",
+      "rationale": "Ingredient and drug names gain nothing from contractions and lose decodability; contracted output is kept as the en-g2 baseline."
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "engine": "liblouis",
+      "table": "es-g1.ctb",
+      "role": "production",
+      "standard": "Braille español (signografía básica), liblouis es-g1",
+      "grade": "uncontracted"
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "engine": "ja_kana",
+      "role": "production",
+      "standard": "日本点字 (6-dot kana); kana cells cross-checked against liblouis ja-rokutenkanji.utb",
+      "grade": "kana",
+      "caveat": "Kanji readings come from pykakasi and are reported as unverified; 分かち書き beyond input spaces is not applied."
+    },
+    {
+      "code": "en-g2",
+      "name": "English (contracted)",
+      "engine": "liblouis",
+      "table": "en-ueb-g2.ctb",
+      "role": "baseline",
+      "standard": "Unified English Braille, contracted (Grade 2)",
+      "grade": "contracted"
+    },
+    {
+      "code": "ko-louis-g1",
+      "name": "Korean (liblouis ko-g1)",
+      "engine": "liblouis",
+      "table": "ko-g1.ctb",
+      "role": "baseline",
+      "standard": "liblouis Korean uncontracted table",
+      "grade": "uncontracted"
+    },
+    {
+      "code": "ko-louis-g2",
+      "name": "Korean (liblouis ko-g2)",
+      "engine": "liblouis",
+      "table": "ko-g2.ctb",
+      "role": "baseline",
+      "standard": "liblouis Korean contracted table",
+      "grade": "contracted"
+    }
+  ]
+}

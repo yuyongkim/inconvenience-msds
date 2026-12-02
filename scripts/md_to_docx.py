@@ -27,7 +27,8 @@ from docx.shared import Inches, Pt, RGBColor
 
 BODY_FONT = "Times New Roman"
 MONO_FONT = "Consolas"
-FIG_RE = re.compile(r"\(`?(?:figures/)?(Fig\d+)\.png`?\)")
+# Versioned figure files (Fig1_v2.png) match too, so a _vN manuscript embeds its own figures.
+FIG_RE = re.compile(r"\(`?(?:figures/)?(Fig\d+(?:_v\d+)?)\.png`?\)")
 
 
 def add_runs(par, text: str) -> None:

@@ -1,0 +1,97 @@
+{
+  "record": {
+    "id": "example-drug-tablet",
+    "domain": "drug",
+    "note": "Illustrative record using an INN; not a real product.",
+    "face": {
+      "width_mm": 90,
+      "height_mm": 25
+    },
+    "name": {
+      "ko": "아세트아미노펜정",
+      "en": "Paracetamol",
+      "es": "Paracetamol",
+      "ja": "アセトアミノフェン錠"
+    },
+    "strength": {
+      "ko": "500밀리그램",
+      "en": "500 mg",
+      "es": "500 mg",
+      "ja": "500mg"
+    }
+  },
+  "spec": "marburg_medium",
+  "fields": [
+    {
+      "record_id": "example-drug-tablet",
+      "lang": "ko",
+      "text": "아세트아미노펜정 500밀리그램",
+      "braille": "⠣⠠⠝⠓⠪⠣⠑⠕⠉⠥⠙⠝⠒⠨⠻⠀⠼⠑⠚⠚⠀⠑⠕⠂⠐⠕⠈⠪⠐⠗⠢",
+      "cells": 31,
+      "lines": [
+        "⠣⠠⠝⠓⠪⠣⠑⠕⠉⠥",
+        "⠙⠝⠒⠨⠻⠀⠼⠑⠚⠚⠀⠑⠕⠂",
+        "⠐⠕⠈⠪⠐⠗⠢"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "decoded": "아세트아미노펜정 500 밀리그램",
+      "rule_violations": {},
+      "flags": [
+        "word_split:2",
+        "word_split:2",
+        "too_many_lines:3>2"
+      ]
+    },
+    {
+      "record_id": "example-drug-tablet",
+      "lang": "en",
+      "text": "Paracetamol 500 mg",
+      "braille": "⠠⠏⠁⠗⠁⠉⠑⠞⠁⠍⠕⠇⠀⠼⠑⠚⠚⠀⠍⠛",
+      "cells": 20,
+      "lines": [
+        "⠠⠏⠁⠗⠁⠉⠑⠞⠁⠍⠕⠇",
+        "⠼⠑⠚⠚⠀⠍⠛"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "Paracetamol 500 mg",
+      "rule_violations": {},
+      "flags": []
+    },
+    {
+      "record_id": "example-drug-tablet",
+      "lang": "es",
+      "text": "Paracetamol 500 mg",
+      "braille": "⠨⠏⠁⠗⠁⠉⠑⠞⠁⠍⠕⠇⠀⠼⠑⠚⠚⠀⠍⠛",
+      "cells": 20,
+      "lines": [
+        "⠨⠏⠁⠗⠁⠉⠑⠞⠁⠍⠕⠇",
+        "⠼⠑⠚⠚⠀⠍⠛"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "Paracetamol 500 mg",
+      "rule_violations": {},
+      "flags": []
+    },
+    {
+      "record_id": "example-drug-tablet",
+      "lang": "ja",
+      "text": "アセトアミノフェン錠 500mg",
+      "braille": "⠁⠻⠞⠁⠷⠎⠢⠯⠴⠘⠺⠒⠀⠼⠑⠚⠚⠰⠍⠛",
+      "cells": 20,
+      "lines": [
+        "⠁⠻⠞⠁⠷⠎⠢⠯⠴⠘⠺⠒",
+        "⠼⠑⠚⠚⠰⠍⠛"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "あせとあみのふぇんじょー 500mg",
+      "rule_violations": {},
+      "flags": [
+        "kanji_reading_unverified:錠=じょー"
+      ]
+    }
+  ]
+}

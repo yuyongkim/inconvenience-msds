@@ -206,6 +206,13 @@ KO_PUNCT_BRAILLE = {
     # ㅎ과 같은 칸이라, 여닫이를 나누려면 그 셋을 함께 가릴 방법이 필요하다.
     '"': dots_to_braille('2-3-6'),
     "'": dots_to_braille('3'),          # 제69항 아포스트로피
+    # 제48항 가운뎃점. 해설서 예시 '정치·경제', '6·25 전쟁'. 숫자 사이에서는 뒤의
+    # 숫자에 수표를 다시 적지 않으므로 NUMBER_CONNECTORS에도 들어 있다.
+    '·': dots_to_braille('5') + dots_to_braille('2-3'),
+    # 제51항 빗금. 앞말과 뒷말을 모두 붙여 쓴다. 화장품 성분명의 '꽃/잎/줄기추출물'.
+    # 받침 ㅍ(⠲)이 마침표와 같은 칸이라, 빗금이 점자로 적히지 않으면 '잎/'이
+    # '이./'로 읽혔다.
+    '/': dots_to_braille('4-5-6') + dots_to_braille('3-4'),
 }
 
 
@@ -235,7 +242,7 @@ DIGIT_LOOKALIKE_CELLS = frozenset(
 
 # 제39·49항 — 붙임표나 쌍점으로 이어진 숫자에는 수표를 다시 적지 않는다. 소수점과
 # 자릿점 쉼표도 같다(영어 점자 규정, 제47항 [다만]).
-NUMBER_CONNECTORS = frozenset('-:.,')
+NUMBER_CONNECTORS = frozenset('-:.,·')
 
 # 로마자 표(제30항). 종료표는 마침표와 같은 칸이며, 로마자 뒤에 마침표가 올
 # 때에는 두 번 적지 않고 한 번만 적는다.
@@ -413,13 +420,36 @@ def _continues_number(text: str, index: int) -> bool:
     """제39·49항 — 앞의 숫자와 부호로 이어진 숫자인지. 그러면 수표를 다시 적지 않는다."""
     if index < 2:
         return False
+    # 제37항이 수표를 이어 가는 쉼표로 든 것은 자릿점뿐이다. '1,7-옥타디엔'처럼
+    # 위치 번호를 늘어놓는 쉼표 뒤의 수에는 수표를 다시 적는다. 그러지 않으면
+    # 쉼표 ⠐와 7(⠛)이 이어져 '룬'으로 읽힌다.
+    if text[index - 1] == ',':
+        return _is_thousands_separator(text, index - 1)
     return text[index - 1] in NUMBER_CONNECTORS and text[index - 2].isdigit()
+
+
+# 제47항 [다만] — 수의 자릿점을 표시하는 쉼표는 ⠂(2점)으로 적는다. '14,314'.
+# 자릿점은 세 자리 묶음 앞의 쉼표만이다. '1,2-헥산다이올'의 쉼표는 위치 번호를
+# 늘어놓는 쉼표라 ⠐ 그대로 둔다.
+KO_THOUSANDS_SEPARATOR = dots_to_braille('2')
+
+
+def _is_thousands_separator(text: str, index: int) -> bool:
+    if index == 0 or not text[index - 1].isdigit():
+        return False
+    group = text[index + 1:index + 4]
+    after = text[index + 4:index + 5]
+    return len(group) == 3 and group.isdigit() and not after.isdigit()
 
 
 def _keeps_a_vowel(text: str, index: int) -> bool:
     """제17항 — 받침 없는 'ㅏ' 약자 뒤에 모음으로 시작하는 음절이 한 어절 안에서
     이어지면 'ㅏ'를 생략하지 않는다."""
     nxt = decompose_hangul(text[index + 1]) if index + 1 < len(text) else None
+    # 제10항 — 뒤가 '예'이면 붙임표가 그 자리를 가르므로 약자를 그대로 쓴다.
+    # 해설서 예시 '다예' ⠊⠤⠌, '나예림' ⠉⠤⠌⠐⠕⠢.
+    if nxt is not None and nxt[:2] == ('ㅇ', 'ㅖ'):
+        return False
     return nxt is not None and nxt[0] == 'ㅇ'
 
 
@@ -546,6 +576,9 @@ def encode_korean_braille(text: str) -> str:
         # Punctuation. 로마자 구간 안의 쉼표·빗금 따위는 구간을 끊지 않는다
         # (제32항) — 구간의 끝은 위에서 roman_end로 이미 정해 두었다.
         in_number = False
+        if ch == ',' and _is_thousands_separator(text, index):
+            result.append(KO_THOUSANDS_SEPARATOR)
+            continue
         if ch in KO_PUNCT_BRAILLE:
             result.append(KO_PUNCT_BRAILLE[ch])
             continue

@@ -1,0 +1,8 @@
+{
+  "id": "example-drug-tablet",
+  "domain": "drug",
+  "note": "Illustrative record using an INN; not a real product.",
+  "face": {"width_mm": 90, "height_mm": 25},
+  "name": {"ko": "아세트아미노펜정", "en": "Paracetamol", "es": "Paracetamol", "ja": "アセトアミノフェン錠"},
+  "strength": {"ko": "500밀리그램", "en": "500 mg", "es": "500 mg", "ja": "500mg"}
+}

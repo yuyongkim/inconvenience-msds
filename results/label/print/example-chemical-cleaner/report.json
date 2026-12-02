@@ -1,0 +1,109 @@
+{
+  "record": {
+    "id": "example-chemical-cleaner",
+    "domain": "chemical_product",
+    "note": "Illustrative record; brand is fictitious. Signal word from the GHS fixed vocabulary.",
+    "face": {
+      "width_mm": 60,
+      "height_mm": 40
+    },
+    "brand": {
+      "ko": "맑음",
+      "en": "Malgeum",
+      "es": "Malgeum",
+      "ja": "マルグム"
+    },
+    "product_type": {
+      "ko": "세정제",
+      "en": "Cleaner",
+      "es": "Limpiador",
+      "ja": "洗浄剤"
+    },
+    "signal_word": "danger",
+    "hazard_statements": {
+      "en": [
+        "H314"
+      ],
+      "es": [
+        "H314"
+      ]
+    }
+  },
+  "spec": "marburg_medium",
+  "fields": [
+    {
+      "record_id": "example-chemical-cleaner",
+      "lang": "ko",
+      "text": "세정제 맑음 위험",
+      "braille": "⠠⠝⠨⠻⠨⠝⠀⠑⠂⠁⠪⠢⠀⠍⠗⠚⠎⠢",
+      "cells": 18,
+      "lines": [
+        "⠠⠝⠨⠻⠨⠝",
+        "⠑⠂⠁⠪⠢",
+        "⠍⠗⠚⠎⠢"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "세정제 맑음 위험",
+      "rule_violations": {},
+      "flags": []
+    },
+    {
+      "record_id": "example-chemical-cleaner",
+      "lang": "en",
+      "text": "Cleaner Malgeum Danger",
+      "braille": "⠠⠉⠇⠑⠁⠝⠑⠗⠀⠠⠍⠁⠇⠛⠑⠥⠍⠀⠠⠙⠁⠝⠛⠑⠗",
+      "cells": 25,
+      "lines": [
+        "⠠⠉⠇⠑⠁⠝⠑⠗",
+        "⠠⠍⠁⠇⠛⠑⠥⠍",
+        "⠠⠙⠁⠝⠛⠑⠗"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "Cleaner Malgeum Danger",
+      "rule_violations": {},
+      "flags": []
+    },
+    {
+      "record_id": "example-chemical-cleaner",
+      "lang": "es",
+      "text": "Limpiador Malgeum Peligro",
+      "braille": "⠨⠇⠊⠍⠏⠊⠁⠙⠕⠗⠀⠨⠍⠁⠇⠛⠑⠥⠍⠀⠨⠏⠑⠇⠊⠛⠗⠕",
+      "cells": 28,
+      "lines": [
+        "⠨⠇⠊⠍⠏⠊⠁⠙⠕",
+        "⠗",
+        "⠨⠍⠁⠇⠛⠑⠥⠍",
+        "⠨⠏⠑⠇⠊⠛⠗⠕"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "decoded": "Limpiador Malgeum Peligro",
+      "rule_violations": {},
+      "flags": [
+        "word_split:2",
+        "too_many_lines:4>3"
+      ]
+    },
+    {
+      "record_id": "example-chemical-cleaner",
+      "lang": "ja",
+      "text": "洗浄剤 マルグム 危険",
+      "braille": "⠻⠴⠘⠺⠒⠐⠱⠃⠀⠵⠙⠐⠩⠽⠀⠣⠫⠴",
+      "cells": 18,
+      "lines": [
+        "⠻⠴⠘⠺⠒⠐⠱⠃",
+        "⠵⠙⠐⠩⠽⠀⠣⠫⠴"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "せんじょーざい まるぐむ きけん",
+      "rule_violations": {},
+      "flags": [
+        "kanji_reading_unverified:洗浄剤=せんじょーざい",
+        "kanji_reading_unverified:危険=きけん"
+      ]
+    }
+  ]
+}

@@ -112,11 +112,16 @@ def check_number_indicator(text: str) -> RuleCheckResult:
     """
     result = RuleCheckResult(rule='number_indicator', total_cells=count_braille_cells(text))
     digit_set = set(BRAILLE_DIGITS.keys())
-    # 제39·49항 — 수를 끊지 않고 이어 주는 부호
-    connectors = {'\u2824', '\u2832', '\u2810', '\u2810\u2802'}
+    # 제37항: 수표의 효력을 잇는 부호는 붙임표 ⠤, 마침표 ⠲, 자릿점 ⠂, 그리고 두
+    # 칸짜리 쌍점 ⠐⠂과 가운뎃점 ⠐⠆이다. 쉼표 ⠐ 혼자는 잇지 않는다('1,7-'의 7에는
+    # 수표를 다시 적는다). 그래서 ⠐는 뒤 칸이 ⠂·⠆일 때만 연결 부호로 본다.
+    connectors = {'⠤', '⠲', '⠂'}
+    two_cell_second = {'⠂', '⠆'}
 
     in_number = False
     for i, ch in enumerate(text):
+        if ch == '⠐' and in_number and text[i + 1:i + 2] in two_cell_second:
+            continue
         if ch == NUMBER_INDICATOR:
             nxt = text[i + 1] if i + 1 < len(text) else ''
             if nxt not in digit_set:

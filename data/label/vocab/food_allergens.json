@@ -1,0 +1,824 @@
+{
+  "source": [
+    {
+      "lang": "ko",
+      "title": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] 소비자 안전을 위한 표시사항 <개정 2024. 12. 30.> (현행)",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171789473",
+      "accessed": "2026-11-29",
+      "licence_note": "Korean statute attachment (저작권법 제7조 비보호). HWP; PDF flSeq=171789475."
+    },
+    {
+      "lang": "ko",
+      "title": "같은 별표 2 <개정 2026. 11. 26.> 총리령 제2173호 (해당 개정규정 2028. 1. 1. 시행)",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171791873",
+      "accessed": "2026-11-29",
+      "licence_note": "As above. 부칙 제1조제1호 read from law.go.kr lsInfoR (lsiSeq=292043)."
+    },
+    {
+      "lang": "en",
+      "title": "Regulation (EU) No 1169/2011, consolidated text 02011R1169-20250401, Annex II",
+      "url": "http://publications.europa.eu/resource/celex/02011R1169-20250401",
+      "accessed": "2026-11-29",
+      "licence_note": "EU legal text, reuse under Decision 2011/833/EU; consolidated text is documentation only."
+    },
+    {
+      "lang": "es",
+      "title": "Reglamento (UE) nº 1169/2011, texto consolidado 02011R1169-20250401, anexo II",
+      "url": "http://publications.europa.eu/resource/celex/02011R1169-20250401",
+      "accessed": "2026-11-29",
+      "licence_note": "As for EN (Spanish language version)."
+    },
+    {
+      "lang": "ja",
+      "title": "食品表示基準（平成二十七年内閣府令第十号）別表第十四, e-Gov法令API (revision 427M60000002010_20261001_508M60000002089, CurrentEnforced)",
+      "url": "https://laws.e-gov.go.jp/api/1/lawdata/427M60000002010",
+      "accessed": "2026-11-29",
+      "licence_note": "Japanese law text (著作権法第13条: not copyrightable)."
+    },
+    {
+      "lang": "ja",
+      "title": "消費者庁「食品表示基準について」別添 アレルゲンを含む食品に関する表示",
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_14.pdf",
+      "accessed": "2026-11-29",
+      "licence_note": "Consumer Affairs Agency notice annex; cross-checked with 令和8年4月1日事務連絡 (food_labeling_cms204_260401_03.pdf) on the ピスタチオ addition."
+    }
+  ],
+  "notes": [
+    "KR: name is the item exactly as written in the 별표, including qualifying parentheses. The in-force list has 19 items; the 2026-11-26 amendment adds 참깨(씨앗만 해당한다), 들깨(씨앗만 해당한다), 아몬드, 캐슈너트 from 2028-01-01 (field 'effective').",
+    "EU: Annex II has no separate short headings. 'name' is the leading phrase of each point cut before ', namely' / ' and products thereof' / ' at concentrations' (ES: ', a saber' / ', es decir' / ' y productos' / ' y sus derivados' / ' en concentraciones'); the full point text is in 'official_text' (footnote reference (15) and amendment markers removed). The regulation's own wording is 'Cereals containing gluten', not 'Gluten-containing cereals'.",
+    "JP: 特定原材料 now has 9 items, not 8: カシューナッツ was added by 令和八年内閣府令第三十四号 (2026-04-01; transition to 2028-03-31). 特定原材料に準ずるもの has 20 items including ピスタチオ (added 2026-04-01). The law writes 落花生; the CAA notice writes 落花生（ピーナッツ） and allows 'ピーナッツ' as an alternative label. Neither source gives kana readings, so 'reading' is null throughout."
+  ],
+  "entries": [
+    {
+      "jurisdiction": "KR",
+      "id": "KR-01",
+      "lang": "ko",
+      "name": "알류(가금류만 해당한다)",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-02",
+      "lang": "ko",
+      "name": "우유",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-03",
+      "lang": "ko",
+      "name": "메밀",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-04",
+      "lang": "ko",
+      "name": "땅콩",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-05",
+      "lang": "ko",
+      "name": "대두",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-06",
+      "lang": "ko",
+      "name": "밀",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-07",
+      "lang": "ko",
+      "name": "고등어",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-08",
+      "lang": "ko",
+      "name": "게",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-09",
+      "lang": "ko",
+      "name": "새우",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-10",
+      "lang": "ko",
+      "name": "돼지고기",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-11",
+      "lang": "ko",
+      "name": "복숭아",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-12",
+      "lang": "ko",
+      "name": "토마토",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-13",
+      "lang": "ko",
+      "name": "아황산류(이를 첨가하여 최종 제품에 이산화황이 1킬로그램당 10밀리그램 이상 함유된 경우만 해당한다)",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-14",
+      "lang": "ko",
+      "name": "호두",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-15",
+      "lang": "ko",
+      "name": "닭고기",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-16",
+      "lang": "ko",
+      "name": "쇠고기",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-17",
+      "lang": "ko",
+      "name": "오징어",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-18",
+      "lang": "ko",
+      "name": "조개류(굴, 전복, 홍합을 포함한다)",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-19",
+      "lang": "ko",
+      "name": "잣",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 (현행 <개정 2024. 12. 30.>; 총리령 제2173호 <개정 2026. 11. 26.> 개정규정에도 존치)",
+      "effective": "in force"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-20",
+      "lang": "ko",
+      "name": "참깨(씨앗만 해당한다)",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 <개정 2026. 11. 26.> (총리령 제2173호 부칙 제1조제1호: 2028. 1. 1. 시행)",
+      "effective": "2028-01-01"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-21",
+      "lang": "ko",
+      "name": "들깨(씨앗만 해당한다)",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 <개정 2026. 11. 26.> (총리령 제2173호 부칙 제1조제1호: 2028. 1. 1. 시행)",
+      "effective": "2028-01-01"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-22",
+      "lang": "ko",
+      "name": "아몬드",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 <개정 2026. 11. 26.> (총리령 제2173호 부칙 제1조제1호: 2028. 1. 1. 시행)",
+      "effective": "2028-01-01"
+    },
+    {
+      "jurisdiction": "KR",
+      "id": "KR-23",
+      "lang": "ko",
+      "name": "캐슈너트",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙 [별표 2] Ⅰ.1.가 <개정 2026. 11. 26.> (총리령 제2173호 부칙 제1조제1호: 2028. 1. 1. 시행)",
+      "effective": "2028-01-01"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-01",
+      "lang": "en",
+      "name": "Cereals containing gluten",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 1 (consolidated 2025-04-01)",
+      "official_text": "Cereals containing gluten, namely: wheat (such as spelt and khorasan wheat), rye, barley, oats or their hybridised strains, and products thereof, except: (a) wheat based glucose syrups including dextrose; (b) wheat based maltodextrins; (c) glucose syrups based on barley; (d) cereals used for making alcoholic distillates including ethyl alcohol of agricultural origin;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-01",
+      "lang": "es",
+      "name": "Cereales que contengan gluten",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 1 (versión consolidada 2025-04-01)",
+      "official_text": "Cereales que contengan gluten, a saber: trigo (como espelta y trigo khorasan), centeno, cebada, avena o sus variedades híbridas y productos derivados, salvo: a) jarabes de glucosa a base de trigo, incluida la dextrosa; b) maltodextrinas a base de trigo; c) jarabes de glucosa a base de cebada; d) cereales utilizados para hacer destilados alcohólicos, incluido el alcohol etílico de origen agrícola."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-02",
+      "lang": "en",
+      "name": "Crustaceans",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 2 (consolidated 2025-04-01)",
+      "official_text": "Crustaceans and products thereof;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-02",
+      "lang": "es",
+      "name": "Crustáceos",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 2 (versión consolidada 2025-04-01)",
+      "official_text": "Crustáceos y productos a base de crustáceos."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-03",
+      "lang": "en",
+      "name": "Eggs",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 3 (consolidated 2025-04-01)",
+      "official_text": "Eggs and products thereof;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-03",
+      "lang": "es",
+      "name": "Huevos",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 3 (versión consolidada 2025-04-01)",
+      "official_text": "Huevos y productos a base de huevo."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-04",
+      "lang": "en",
+      "name": "Fish",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 4 (consolidated 2025-04-01)",
+      "official_text": "Fish and products thereof, except: (a) fish gelatine used as carrier for vitamin or carotenoid preparations; (b) fish gelatine or Isinglass used as fining agent in beer and wine;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-04",
+      "lang": "es",
+      "name": "Pescado",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 4 (versión consolidada 2025-04-01)",
+      "official_text": "Pescado y productos a base de pescado, salvo: a) gelatina de pescado utilizada como soporte de vitaminas o preparados de carotenoides; b) gelatina de pescado o ictiocola utilizada como clarificante en la cerveza y el vino."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-05",
+      "lang": "en",
+      "name": "Peanuts",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 5 (consolidated 2025-04-01)",
+      "official_text": "Peanuts and products thereof;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-05",
+      "lang": "es",
+      "name": "Cacahuetes",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 5 (versión consolidada 2025-04-01)",
+      "official_text": "Cacahuetes y productos a base de cacahuetes."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-06",
+      "lang": "en",
+      "name": "Soybeans",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 6 (consolidated 2025-04-01)",
+      "official_text": "Soybeans and products thereof, except: (a) fully refined soybean oil and fat; (b) natural mixed tocopherols (E306), natural D-alpha tocopherol, natural D-alpha tocopherol acetate, and natural D-alpha tocopherol succinate from soybean sources; (c) vegetable oils derived phytosterols and phytosterol esters from soybean sources; (d) plant stanol ester produced from vegetable oil sterols from soybean sources;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-06",
+      "lang": "es",
+      "name": "Soja",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 6 (versión consolidada 2025-04-01)",
+      "official_text": "Soja y productos a base de soja, salvo: a) aceite y grasa de semilla de soja totalmente refinados; b) tocoferoles naturales mezclados (E306), d-alfa tocoferol natural, acetato de d-alfa tocoferol natural y succinato de d-alfa tocoferol natural derivados de la soja; c) fitosteroles y ésteres de fitosterol derivados de aceites vegetales de soja; d) ésteres de fitostanol derivados de fitosteroles de aceite de semilla de soja."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-07",
+      "lang": "en",
+      "name": "Milk",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 7 (consolidated 2025-04-01)",
+      "official_text": "Milk and products thereof (including lactose), except: (a) whey used for making alcoholic distillates including ethyl alcohol of agricultural origin; (b) lactitol;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-07",
+      "lang": "es",
+      "name": "Leche",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 7 (versión consolidada 2025-04-01)",
+      "official_text": "Leche y sus derivados (incluida la lactosa), salvo: a) lactosuero utilizado para hacer destilados alcohólicos, incluido el alcohol etílico de origen agrícola; b) lactitol."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-08",
+      "lang": "en",
+      "name": "Nuts",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 8 (consolidated 2025-04-01)",
+      "official_text": "Nuts, namely: almonds (Amygdalus communis L.), hazelnuts (Corylus avellana), walnuts (Juglans regia), cashews (Anacardium occidentale), pecan nuts (Carya illinoinensis (Wangenh.) K. Koch), Brazil nuts (Bertholletia excelsa), pistachio nuts (Pistacia vera), macadamia or Queensland nuts (Macadamia ternifolia), and products thereof, except for nuts used for making alcoholic distillates including ethyl alcohol of agricultural origin;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-08",
+      "lang": "es",
+      "name": "Frutos de cáscara",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 8 (versión consolidada 2025-04-01)",
+      "official_text": "Frutos de cáscara, es decir: almendras (Amygdalus communis L.), avellanas (Corylus avellana), nueces (Juglans regia), anacardos (Anacardium occidentale), pacanas [Carya illinoensis (Wangenh.) K. Koch], nueces de Brasil (Bertholletia excelsa), pistachos (Pistacia vera), nueces macadamia o nueces de Australia (Macadamia ternifolia) y productos derivados, salvo los frutos de cáscara utilizados para hacer destilados alcohólicos, incluido el alcohol etílico de origen agrícola."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-09",
+      "lang": "en",
+      "name": "Celery",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 9 (consolidated 2025-04-01)",
+      "official_text": "Celery and products thereof;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-09",
+      "lang": "es",
+      "name": "Apio",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 9 (versión consolidada 2025-04-01)",
+      "official_text": "Apio y productos derivados."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-10",
+      "lang": "en",
+      "name": "Mustard",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 10 (consolidated 2025-04-01)",
+      "official_text": "Mustard and products thereof, except: behenic acid with a minimum of 85 % of purity and obtained after two distillation steps used in the manufacturing of the emulsifiers E 470a, E 471 and E 477;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-10",
+      "lang": "es",
+      "name": "Mostaza",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 10 (versión consolidada 2025-04-01)",
+      "official_text": "Mostaza y productos derivados, excepto: ácido behénico con un mínimo del 85 % de pureza y obtenido tras dos fases de destilación utilizado en la fabricación de los emulgentes E470a, E471 y E477."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-11",
+      "lang": "en",
+      "name": "Sesame seeds",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 11 (consolidated 2025-04-01)",
+      "official_text": "Sesame seeds and products thereof;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-11",
+      "lang": "es",
+      "name": "Granos de sésamo",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 11 (versión consolidada 2025-04-01)",
+      "official_text": "Granos de sésamo y productos a base de granos de sésamo."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-12",
+      "lang": "en",
+      "name": "Sulphur dioxide and sulphites",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 12 (consolidated 2025-04-01)",
+      "official_text": "Sulphur dioxide and sulphites at concentrations of more than 10 mg/kg or 10 mg/litre in terms of the total SO2 which are to be calculated for products as proposed ready for consumption or as reconstituted according to the instructions of the manufacturers;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-12",
+      "lang": "es",
+      "name": "Dióxido de azufre y sulfitos",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 12 (versión consolidada 2025-04-01)",
+      "official_text": "Dióxido de azufre y sulfitos en concentraciones superiores a 10 mg/kg o 10 mg/litro en términos de SO2 total, para los productos listos para el consumo o reconstituidos conforme a las instrucciones del fabricante."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-13",
+      "lang": "en",
+      "name": "Lupin",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 13 (consolidated 2025-04-01)",
+      "official_text": "Lupin and products thereof;"
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-13",
+      "lang": "es",
+      "name": "Altramuces",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 13 (versión consolidada 2025-04-01)",
+      "official_text": "Altramuces y productos a base de altramuces."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-14",
+      "lang": "en",
+      "name": "Molluscs",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Regulation (EU) No 1169/2011, Annex II point 14 (consolidated 2025-04-01)",
+      "official_text": "Molluscs and products thereof."
+    },
+    {
+      "jurisdiction": "EU",
+      "id": "EU-14",
+      "lang": "es",
+      "name": "Moluscos",
+      "reading": null,
+      "category": "mandatory",
+      "legal_basis": "Reglamento (UE) nº 1169/2011, anexo II, punto 14 (versión consolidada 2025-04-01)",
+      "official_text": "Moluscos y productos a base de moluscos."
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M01",
+      "lang": "ja",
+      "name": "えび",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M02",
+      "lang": "ja",
+      "name": "カシューナッツ",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M03",
+      "lang": "ja",
+      "name": "かに",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M04",
+      "lang": "ja",
+      "name": "くるみ",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M05",
+      "lang": "ja",
+      "name": "小麦",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M06",
+      "lang": "ja",
+      "name": "そば",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M07",
+      "lang": "ja",
+      "name": "卵",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M08",
+      "lang": "ja",
+      "name": "乳",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-M09",
+      "lang": "ja",
+      "name": "落花生",
+      "reading": null,
+      "category": "mandatory (特定原材料)",
+      "legal_basis": "食品表示基準（平成二十七年内閣府令第十号）別表第十四（第三条関係）"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R01",
+      "lang": "ja",
+      "name": "アーモンド",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R02",
+      "lang": "ja",
+      "name": "あわび",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R03",
+      "lang": "ja",
+      "name": "いか",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R04",
+      "lang": "ja",
+      "name": "いくら",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R05",
+      "lang": "ja",
+      "name": "オレンジ",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R06",
+      "lang": "ja",
+      "name": "キウイフルーツ",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R07",
+      "lang": "ja",
+      "name": "牛肉",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R08",
+      "lang": "ja",
+      "name": "ごま",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R09",
+      "lang": "ja",
+      "name": "さけ",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R10",
+      "lang": "ja",
+      "name": "さば",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R11",
+      "lang": "ja",
+      "name": "大豆",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R12",
+      "lang": "ja",
+      "name": "鶏肉",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R13",
+      "lang": "ja",
+      "name": "バナナ",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R14",
+      "lang": "ja",
+      "name": "ピスタチオ",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R15",
+      "lang": "ja",
+      "name": "豚肉",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R16",
+      "lang": "ja",
+      "name": "マカダミアナッツ",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R17",
+      "lang": "ja",
+      "name": "もも",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R18",
+      "lang": "ja",
+      "name": "やまいも",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R19",
+      "lang": "ja",
+      "name": "りんご",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    },
+    {
+      "jurisdiction": "JP",
+      "id": "JP-R20",
+      "lang": "ja",
+      "name": "ゼラチン",
+      "reading": null,
+      "category": "recommended (特定原材料に準ずるもの)",
+      "legal_basis": "「食品表示基準について」（平成27年3月30日消食表第139号消費者庁次長通知）別添 アレルゲンを含む食品に関する表示 (A-2)"
+    }
+  ]
+}

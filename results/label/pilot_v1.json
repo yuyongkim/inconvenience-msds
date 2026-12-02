@@ -1,0 +1,1311 @@
+{
+  "liblouis_version": "3.39.0",
+  "spec": "kr_mfds_cosmetics_2026",
+  "faces_mm": {
+    "carton_30ml_front": [
+      35,
+      25
+    ],
+    "carton_side_long": [
+      110,
+      30
+    ],
+    "carton_150ml_front": [
+      60,
+      45
+    ]
+  },
+  "cells_per_line": {
+    "carton_30ml_front": 4,
+    "carton_side_long": 17,
+    "carton_150ml_front": 8
+  },
+  "lines_per_face": {
+    "carton_30ml_front": 2,
+    "carton_side_long": 2,
+    "carton_150ml_front": 4
+  },
+  "entries_by_domain": {
+    "cosmetics": 1380,
+    "chemical_product": 2327,
+    "food": 80,
+    "drug": 1650,
+    "packaging": 8
+  },
+  "gold": {
+    "n_pairs": 284,
+    "source": "국립국어원, 2017 한국 점자 규정 해설 (data/standards/)",
+    "systems": {
+      "this_encoder": {
+        "exact": 279,
+        "exact_rate": 0.9824,
+        "wrong_by_clause": {
+          "43": 2,
+          "38": 1,
+          "49": 1,
+          "3": 1
+        },
+        "wrong_examples": [
+          {
+            "clause": 38,
+            "print": "3년",
+            "gold": "⠼⠉⠤⠉⠡",
+            "output": "⠼⠉⠀⠉⠡"
+          },
+          {
+            "clause": 43,
+            "print": "기호가 올 때",
+            "gold": "⠦⠄⠼⠚⠉⠃⠤⠸⠴⠴⠴⠇⠤⠼⠙⠑⠚⠚⠠⠴",
+            "output": "⠈⠕⠚⠥⠫⠀⠥⠂⠀⠠⠊⠗"
+          },
+          {
+            "clause": 43,
+            "print": "숫자에서 붙임표",
+            "gold": "⠚⠍⠏⠒⠀⠈⠌⠨⠧⠀⠑⠛⠺⠀⠨⠾⠚⠧⠐⠂⠀⠼⠚⠃⠤⠁⠃⠉⠤",
+            "output": "⠠⠍⠄⠨⠣⠝⠠⠎⠀⠘⠍⠦⠕⠢⠙⠬"
+          },
+          {
+            "clause": 49,
+            "print": "요한 3, 16",
+            "gold": "⠬⠚⠒⠀⠼⠉⠐⠂⠁⠋",
+            "output": "⠬⠚⠒⠀⠼⠉⠐⠀⠼⠁⠋"
+          },
+          {
+            "clause": 3,
+            "print": "밑줄",
+            "gold": "⠠⠀⠤",
+            "output": "⠑⠕⠦⠨⠯"
+          }
+        ]
+      },
+      "ko-louis-g1": {
+        "exact": 67,
+        "exact_rate": 0.2359,
+        "wrong_by_clause": {
+          "15": 56,
+          "12": 39,
+          "38": 23,
+          "6": 19,
+          "48": 13,
+          "14": 10,
+          "4": 8,
+          "5": 8,
+          "10": 7,
+          "16": 6,
+          "18": 4,
+          "43": 4,
+          "59": 4,
+          "11": 3,
+          "46": 3,
+          "17": 2,
+          "39": 2,
+          "44": 2,
+          "2": 1,
+          "49": 1,
+          "70": 1,
+          "3": 1
+        },
+        "wrong_examples": [
+          {
+            "clause": 2,
+            "print": "발음",
+            "gold": "⠘⠂⠪⠢",
+            "output": "⠘⠣⠂⠪⠢"
+          },
+          {
+            "clause": 4,
+            "print": "젖다",
+            "gold": "⠨⠎⠅⠊",
+            "output": "⠨⠎⠅⠊⠣"
+          },
+          {
+            "clause": 4,
+            "print": "난중일기",
+            "gold": "⠉⠒⠨⠍⠶⠕⠂⠈⠕",
+            "output": "⠉⠣⠒⠨⠍⠶⠕⠂⠈⠕"
+          },
+          {
+            "clause": 4,
+            "print": "딛다",
+            "gold": "⠊⠕⠔⠊",
+            "output": "⠊⠕⠔⠊⠣"
+          },
+          {
+            "clause": 4,
+            "print": "멈추다",
+            "gold": "⠑⠎⠢⠰⠍⠊",
+            "output": "⠑⠎⠢⠰⠍⠊⠣"
+          },
+          {
+            "clause": 4,
+            "print": "밥솥",
+            "gold": "⠘⠃⠠⠥⠦",
+            "output": "⠘⠣⠃⠠⠥⠦"
+          },
+          {
+            "clause": 4,
+            "print": "앞자리",
+            "gold": "⠣⠲⠨⠐⠕",
+            "output": "⠣⠲⠨⠣⠐⠕"
+          },
+          {
+            "clause": 4,
+            "print": "좋다",
+            "gold": "⠨⠥⠴⠊",
+            "output": "⠨⠥⠴⠊⠣"
+          },
+          {
+            "clause": 4,
+            "print": "일자 형태의 부엌!",
+            "gold": "⠕⠂⠨⠀⠚⠻⠓⠗⠺⠀⠘⠍⠎⠖⠖",
+            "output": "⠕⠂⠨⠣⠀⠚⠱⠶⠓⠗⠺⠀⠘⠍⠎⠖⠸"
+          },
+          {
+            "clause": 5,
+            "print": "낚시",
+            "gold": "⠉⠁⠁⠠⠕",
+            "output": "⠉⠣⠁⠁⠠⠕"
+          },
+          {
+            "clause": 5,
+            "print": "있다",
+            "gold": "⠕⠌⠊",
+            "output": "⠕⠌⠊⠣"
+          },
+          {
+            "clause": 5,
+            "print": "안팎",
+            "gold": "⠣⠒⠙⠁⠁",
+            "output": "⠣⠒⠙⠣⠁⠁"
+          },
+          {
+            "clause": 5,
+            "print": "보았다",
+            "gold": "⠘⠥⠣⠌⠊",
+            "output": "⠘⠥⠣⠌⠊⠣"
+          },
+          {
+            "clause": 5,
+            "print": "깎았다",
+            "gold": "⠠⠫⠁⠁⠣⠌⠊",
+            "output": "⠠⠈⠣⠁⠁⠣⠌⠊⠣"
+          },
+          {
+            "clause": 5,
+            "print": "엮었다",
+            "gold": "⠱⠁⠁⠎⠌⠊",
+            "output": "⠱⠁⠁⠎⠌⠊⠣"
+          },
+          {
+            "clause": 5,
+            "print": "무예",
+            "gold": "⠑⠍⠤⠌",
+            "output": "⠑⠍⠌"
+          },
+          {
+            "clause": 5,
+            "print": "이지예",
+            "gold": "⠕⠨⠕⠤⠌",
+            "output": "⠕⠨⠕⠌"
+          },
+          {
+            "clause": 6,
+            "print": "삯",
+            "gold": "⠇⠁⠄",
+            "output": "⠠⠣⠁⠄"
+          },
+          {
+            "clause": 6,
+            "print": "앉다",
+            "gold": "⠣⠒⠅⠊",
+            "output": "⠣⠒⠅⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "않다",
+            "gold": "⠣⠒⠴⠊",
+            "output": "⠣⠒⠴⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "읽다",
+            "gold": "⠕⠂⠁⠊",
+            "output": "⠕⠂⠁⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "옮기다",
+            "gold": "⠥⠂⠢⠈⠕⠊",
+            "output": "⠥⠂⠢⠈⠕⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "밟다",
+            "gold": "⠘⠂⠃⠊",
+            "output": "⠘⠣⠂⠃⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "핥다",
+            "gold": "⠚⠂⠦⠊",
+            "output": "⠚⠣⠂⠦⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "읊다",
+            "gold": "⠮⠲⠊",
+            "output": "⠪⠂⠲⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "옳다",
+            "gold": "⠥⠂⠴⠊",
+            "output": "⠥⠂⠴⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "없다",
+            "gold": "⠎⠃⠄⠊",
+            "output": "⠎⠃⠄⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "품삯",
+            "gold": "⠙⠍⠢⠇⠁⠄",
+            "output": "⠙⠍⠢⠠⠣⠁⠄"
+          },
+          {
+            "clause": 6,
+            "print": "앉은 자리",
+            "gold": "⠣⠒⠅⠵⠀⠨⠐⠕",
+            "output": "⠣⠒⠅⠪⠒⠀⠨⠣⠐⠕"
+          },
+          {
+            "clause": 6,
+            "print": "많이",
+            "gold": "⠑⠒⠴⠕",
+            "output": "⠑⠣⠒⠴⠕"
+          },
+          {
+            "clause": 6,
+            "print": "얇다",
+            "gold": "⠜⠂⠃⠊",
+            "output": "⠜⠂⠃⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "개미핥기",
+            "gold": "⠈⠗⠑⠕⠚⠂⠦⠈⠕",
+            "output": "⠈⠗⠑⠕⠚⠣⠂⠦⠈⠕"
+          },
+          {
+            "clause": 6,
+            "print": "책값",
+            "gold": "⠰⠗⠁⠫⠃⠄",
+            "output": "⠰⠗⠁⠈⠣⠃⠄"
+          },
+          {
+            "clause": 6,
+            "print": "몫",
+            "gold": "⠑⠭⠄",
+            "output": "⠑⠥⠁⠄"
+          },
+          {
+            "clause": 6,
+            "print": "얽매이다",
+            "gold": "⠞⠁⠑⠗⠕⠊",
+            "output": "⠎⠂⠁⠑⠗⠕⠊⠣"
+          },
+          {
+            "clause": 6,
+            "print": "읊조리다",
+            "gold": "⠮⠲⠨⠥⠐⠕⠊",
+            "output": "⠪⠂⠲⠨⠥⠐⠕⠊⠣"
+          },
+          {
+            "clause": 10,
+            "print": "도예",
+            "gold": "⠊⠥⠤⠌",
+            "output": "⠊⠥⠌"
+          },
+          {
+            "clause": 10,
+            "print": "뭐예요",
+            "gold": "⠑⠏⠤⠌⠬",
+            "output": "⠑⠏⠌⠬"
+          },
+          {
+            "clause": 10,
+            "print": "서예",
+            "gold": "⠠⠎⠤⠌",
+            "output": "⠠⠎⠌"
+          },
+          {
+            "clause": 10,
+            "print": "오예",
+            "gold": "⠥⠤⠌",
+            "output": "⠥⠌"
+          }
+        ]
+      },
+      "ko-louis-g2": {
+        "exact": 238,
+        "exact_rate": 0.838,
+        "wrong_by_clause": {
+          "48": 13,
+          "10": 7,
+          "18": 4,
+          "43": 4,
+          "11": 3,
+          "46": 3,
+          "5": 2,
+          "38": 2,
+          "39": 2,
+          "4": 1,
+          "14": 1,
+          "17": 1,
+          "41": 1,
+          "49": 1,
+          "3": 1
+        },
+        "wrong_examples": [
+          {
+            "clause": 4,
+            "print": "일자 형태의 부엌!",
+            "gold": "⠕⠂⠨⠀⠚⠻⠓⠗⠺⠀⠘⠍⠎⠖⠖",
+            "output": "⠕⠂⠨⠀⠚⠻⠓⠗⠺⠀⠘⠍⠎⠖⠸"
+          },
+          {
+            "clause": 5,
+            "print": "무예",
+            "gold": "⠑⠍⠤⠌",
+            "output": "⠑⠍⠌"
+          },
+          {
+            "clause": 5,
+            "print": "이지예",
+            "gold": "⠕⠨⠕⠤⠌",
+            "output": "⠕⠨⠕⠌"
+          },
+          {
+            "clause": 10,
+            "print": "도예",
+            "gold": "⠊⠥⠤⠌",
+            "output": "⠊⠥⠌"
+          },
+          {
+            "clause": 10,
+            "print": "뭐예요",
+            "gold": "⠑⠏⠤⠌⠬",
+            "output": "⠑⠏⠌⠬"
+          },
+          {
+            "clause": 10,
+            "print": "서예",
+            "gold": "⠠⠎⠤⠌",
+            "output": "⠠⠎⠌"
+          },
+          {
+            "clause": 10,
+            "print": "오예",
+            "gold": "⠥⠤⠌",
+            "output": "⠥⠌"
+          },
+          {
+            "clause": 10,
+            "print": "이예은",
+            "gold": "⠕⠤⠌⠵",
+            "output": "⠕⠌⠵"
+          },
+          {
+            "clause": 11,
+            "print": "야애",
+            "gold": "⠜⠤⠗",
+            "output": "⠜⠗"
+          },
+          {
+            "clause": 11,
+            "print": "소화액",
+            "gold": "⠠⠥⠚⠧⠤⠗⠁",
+            "output": "⠠⠥⠚⠧⠗⠁"
+          },
+          {
+            "clause": 11,
+            "print": "구애",
+            "gold": "⠈⠍⠤⠗",
+            "output": "⠈⠍⠗"
+          },
+          {
+            "clause": 14,
+            "print": "불을 껐다.",
+            "gold": "⠘⠯⠮⠀⠠⠈⠎⠌⠊⠲",
+            "output": "⠘⠯⠮⠀⠠⠸⠎⠄⠊⠲"
+          },
+          {
+            "clause": 17,
+            "print": "땅을 팠다.",
+            "gold": "⠠⠊⠶⠮⠀⠙⠣⠌⠊⠲",
+            "output": "⠠⠊⠶⠮⠀⠙⠌⠊⠲"
+          },
+          {
+            "clause": 10,
+            "print": "다예",
+            "gold": "⠊⠤⠌",
+            "output": "⠊⠣⠌"
+          },
+          {
+            "clause": 10,
+            "print": "나예림",
+            "gold": "⠉⠤⠌⠐⠕⠢",
+            "output": "⠉⠣⠌⠐⠕⠢"
+          },
+          {
+            "clause": 18,
+            "print": "쭈그리고",
+            "gold": "⠠⠨⠍⠈⠪⠐⠕⠈⠥",
+            "output": "⠠⠨⠍⠁⠥"
+          },
+          {
+            "clause": 18,
+            "print": "우그리고",
+            "gold": "⠍⠈⠪⠐⠕⠈⠥",
+            "output": "⠍⠁⠥"
+          },
+          {
+            "clause": 18,
+            "print": "오그리고",
+            "gold": "⠥⠈⠪⠐⠕⠈⠥",
+            "output": "⠥⠁⠥"
+          },
+          {
+            "clause": 18,
+            "print": "찡그리고",
+            "gold": "⠠⠨⠕⠶⠈⠪⠐⠕⠈⠥",
+            "output": "⠠⠨⠕⠶⠁⠥"
+          },
+          {
+            "clause": 38,
+            "print": "3·1운동",
+            "gold": "⠼⠉⠐⠆⠁⠀⠛⠊⠿",
+            "output": "⠼⠉⠈⠡⠼⠁⠀⠛⠊⠿"
+          },
+          {
+            "clause": 38,
+            "print": "3년",
+            "gold": "⠼⠉⠤⠉⠡",
+            "output": "⠼⠉⠀⠉⠡"
+          },
+          {
+            "clause": 39,
+            "print": "수학 10-나",
+            "gold": "⠠⠍⠚⠁⠀⠼⠁⠚⠤⠉⠣",
+            "output": "⠠⠍⠚⠁⠀⠼⠁⠚⠤⠉"
+          },
+          {
+            "clause": 39,
+            "print": "수학 10-나",
+            "gold": "⠠⠍⠚⠁⠀⠼⠁⠚⠤⠉⠣",
+            "output": "⠠⠍⠚⠁⠀⠼⠁⠚⠤⠉"
+          },
+          {
+            "clause": 41,
+            "print": "1-나",
+            "gold": "⠼⠁⠤⠉⠣",
+            "output": "⠼⠁⠤⠉"
+          },
+          {
+            "clause": 43,
+            "print": "기호가 올 때",
+            "gold": "⠦⠄⠼⠚⠉⠃⠤⠸⠴⠴⠴⠇⠤⠼⠙⠑⠚⠚⠠⠴",
+            "output": "⠈⠕⠚⠥⠫⠀⠥⠂⠀⠠⠊⠗"
+          },
+          {
+            "clause": 43,
+            "print": "숫자에서 붙임표",
+            "gold": "⠚⠍⠏⠒⠀⠈⠌⠨⠧⠀⠑⠛⠺⠀⠨⠾⠚⠧⠐⠂⠀⠼⠚⠃⠤⠁⠃⠉⠤",
+            "output": "⠠⠍⠄⠨⠣⠝⠠⠎⠀⠘⠍⠦⠕⠢⠙⠬"
+          },
+          {
+            "clause": 43,
+            "print": "10,000,000원",
+            "gold": "⠼⠁⠚⠂⠚⠚⠚⠂⠚⠚⠚⠏⠒",
+            "output": "⠼⠁⠚⠐⠚⠚⠚⠐⠚⠚⠚⠏⠒"
+          },
+          {
+            "clause": 43,
+            "print": "3·1운동",
+            "gold": "⠼⠉⠐⠆⠁⠀⠛⠊⠿",
+            "output": "⠼⠉⠈⠡⠼⠁⠀⠛⠊⠿"
+          },
+          {
+            "clause": 46,
+            "print": "아, 달이 밝구나!",
+            "gold": "⠣⠐⠀⠊⠂⠕⠀⠘⠂⠁⠈⠍⠉⠖",
+            "output": "⠣⠐⠀⠊⠂⠕⠀⠘⠂⠁⠈⠍⠉⠸"
+          },
+          {
+            "clause": 46,
+            "print": "이게 누구야!",
+            "gold": "⠕⠈⠝⠀⠉⠍⠈⠍⠜⠖",
+            "output": "⠕⠈⠝⠀⠉⠍⠈⠍⠜⠸"
+          },
+          {
+            "clause": 46,
+            "print": "네, 할머니!",
+            "gold": "⠉⠝⠐⠀⠚⠂⠑⠎⠉⠕⠖",
+            "output": "⠉⠝⠐⠀⠚⠂⠑⠎⠉⠕⠸"
+          },
+          {
+            "clause": 48,
+            "print": "정치·경제",
+            "gold": "⠨⠻⠰⠕⠐⠆⠈⠻⠨⠝",
+            "output": "⠨⠻⠰⠕⠈⠡⠈⠻⠨⠝"
+          },
+          {
+            "clause": 48,
+            "print": "사과·배, 배추·무",
+            "gold": "⠇⠈⠧⠐⠆⠘⠗⠐⠀⠘⠗⠰⠍⠐⠆⠑⠍",
+            "output": "⠇⠈⠧⠈⠡⠘⠗⠐⠀⠘⠗⠰⠍⠈⠡⠑⠍"
+          },
+          {
+            "clause": 48,
+            "print": "8·15 광복",
+            "gold": "⠼⠓⠐⠆⠁⠑⠀⠈⠧⠶⠘⠭",
+            "output": "⠼⠓⠈⠡⠼⠁⠑⠀⠈⠧⠶⠘⠭"
+          },
+          {
+            "clause": 48,
+            "print": "통권 제54·55·56호",
+            "gold": "⠓⠿⠈⠏⠒⠀⠨⠝⠼⠑⠙⠐⠆⠑⠑⠐⠆⠑⠋⠀⠚⠥",
+            "output": "⠓⠿⠈⠏⠒⠀⠨⠝⠼⠑⠙⠈⠡⠼⠑⠑⠈⠡⠼⠑⠋⠀⠚⠥"
+          },
+          {
+            "clause": 48,
+            "print": "3.1 운동",
+            "gold": "⠼⠉⠲⠁⠀⠛⠊⠿",
+            "output": "⠼⠉⠄⠁⠀⠛⠊⠿"
+          },
+          {
+            "clause": 48,
+            "print": "4·19 혁명",
+            "gold": "⠼⠙⠐⠆⠁⠊⠀⠚⠱⠁⠑⠻",
+            "output": "⠼⠙⠈⠡⠼⠁⠊⠀⠚⠱⠁⠑⠻"
+          },
+          {
+            "clause": 48,
+            "print": "통권 제26·27·28호",
+            "gold": "⠓⠿⠈⠏⠒⠀⠨⠝⠼⠃⠋⠐⠆⠃⠛⠐⠆⠃⠓⠀⠚⠥",
+            "output": "⠓⠿⠈⠏⠒⠀⠨⠝⠼⠃⠋⠈⠡⠼⠃⠛⠈⠡⠼⠃⠓⠀⠚⠥"
+          },
+          {
+            "clause": 49,
+            "print": "요한 3, 16",
+            "gold": "⠬⠚⠒⠀⠼⠉⠐⠂⠁⠋",
+            "output": "⠬⠚⠒⠀⠼⠉⠐⠀⠼⠁⠋"
+          },
+          {
+            "clause": 48,
+            "print": "3·1 운동",
+            "gold": "⠼⠉⠐⠆⠁⠀⠛⠊⠿",
+            "output": "⠼⠉⠈⠡⠼⠁⠀⠛⠊⠿"
+          }
+        ]
+      }
+    }
+  },
+  "vocabulary": {
+    "chemical_product": {
+      "en": {
+        "n": 2244,
+        "roundtrip_ok_rate": 0.9911,
+        "cells_mean": 36.0,
+        "cells_median": 26.0,
+        "cells_max": 340,
+        "mixed_script_n": 903,
+        "mixed_script_roundtrip_ok_rate": 0.99,
+        "rule_violation_terms": 0,
+        "failure_buckets": {
+          "capitalisation_backtranslation": 7,
+          "editorial_markup_backtranslation": 5,
+          "other": 8
+        },
+        "roundtrip_ok_rate_supported": 0.9911,
+        "n_supported": 2244,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.0187,
+          "carton_side_long": 0.6413,
+          "carton_150ml_front": 0.607
+        }
+      },
+      "es": {
+        "n": 244,
+        "roundtrip_ok_rate": 0.8074,
+        "cells_mean": 66.9,
+        "cells_median": 57.0,
+        "cells_max": 255,
+        "mixed_script_n": 2,
+        "mixed_script_roundtrip_ok_rate": 1.0,
+        "rule_violation_terms": 0,
+        "failure_buckets": {
+          "editorial_markup_backtranslation": 47
+        },
+        "roundtrip_ok_rate_supported": 0.8074,
+        "n_supported": 244,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.0,
+          "carton_side_long": 0.1311,
+          "carton_150ml_front": 0.0943
+        }
+      },
+      "ja": {
+        "n": 230,
+        "roundtrip_ok_rate": 0.6174,
+        "cells_mean": 33.0,
+        "cells_median": 28.0,
+        "cells_max": 146,
+        "mixed_script_n": 4,
+        "mixed_script_roundtrip_ok_rate": 0.5,
+        "rule_violation_terms": 0,
+        "failure_buckets": {
+          "unsupported_punctuation": 88
+        },
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 142,
+        "flagged_terms": 230,
+        "fit_rate": {
+          "carton_30ml_front": 0.013,
+          "carton_side_long": 0.6217,
+          "carton_150ml_front": 0.5478
+        }
+      },
+      "ko": {
+        "n": 2259,
+        "roundtrip_ok_rate": 0.9185,
+        "cells_mean": 73.1,
+        "cells_median": 57,
+        "cells_max": 561,
+        "mixed_script_n": 1736,
+        "mixed_script_roundtrip_ok_rate": 0.894,
+        "rule_violation_terms": 250,
+        "failure_buckets": {
+          "number_hyphen_hangul": 149,
+          "roman_period_merge": 15,
+          "roman_hyphen_hangul": 16,
+          "hangul_roman_adjacent": 3,
+          "other": 1
+        },
+        "roundtrip_ok_rate_supported": 0.9185,
+        "n_supported": 2259,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.0124,
+          "carton_side_long": 0.2612,
+          "carton_150ml_front": 0.2036
+        }
+      }
+    },
+    "cosmetics": {
+      "en": {
+        "n": 1291,
+        "roundtrip_ok_rate": 1.0,
+        "cells_mean": 33.9,
+        "cells_median": 31,
+        "cells_max": 302,
+        "mixed_script_n": 340,
+        "mixed_script_roundtrip_ok_rate": 1.0,
+        "rule_violation_terms": 0,
+        "failure_buckets": {},
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 1291,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.0108,
+          "carton_side_long": 0.4895,
+          "carton_150ml_front": 0.4624
+        }
+      },
+      "es": {
+        "n": 1291,
+        "roundtrip_ok_rate": 1.0,
+        "cells_mean": 33.8,
+        "cells_median": 31,
+        "cells_max": 298,
+        "mixed_script_n": 340,
+        "mixed_script_roundtrip_ok_rate": 1.0,
+        "rule_violation_terms": 0,
+        "failure_buckets": {},
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 1291,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.0108,
+          "carton_side_long": 0.4911,
+          "carton_150ml_front": 0.4655
+        }
+      },
+      "ko": {
+        "n": 1380,
+        "roundtrip_ok_rate": 0.9928,
+        "cells_mean": 24.4,
+        "cells_median": 20.0,
+        "cells_max": 184,
+        "mixed_script_n": 364,
+        "mixed_script_roundtrip_ok_rate": 0.9863,
+        "rule_violation_terms": 0,
+        "failure_buckets": {
+          "other": 6,
+          "number_hyphen_hangul": 1,
+          "roman_hyphen_hangul": 3
+        },
+        "roundtrip_ok_rate_supported": 0.9928,
+        "n_supported": 1380,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.0355,
+          "carton_side_long": 0.8087,
+          "carton_150ml_front": 0.7341
+        }
+      }
+    },
+    "drug": {
+      "en": {
+        "n": 1650,
+        "roundtrip_ok_rate": 1.0,
+        "cells_mean": 36.1,
+        "cells_median": 24.0,
+        "cells_max": 638,
+        "mixed_script_n": 70,
+        "mixed_script_roundtrip_ok_rate": 1.0,
+        "rule_violation_terms": 0,
+        "failure_buckets": {},
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 1650,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.0073,
+          "carton_side_long": 0.6952,
+          "carton_150ml_front": 0.6836
+        }
+      },
+      "ko": {
+        "n": 1650,
+        "roundtrip_ok_rate": 0.9861,
+        "cells_mean": 16.5,
+        "cells_median": 15.0,
+        "cells_max": 88,
+        "mixed_script_n": 97,
+        "mixed_script_roundtrip_ok_rate": 0.7938,
+        "rule_violation_terms": 2,
+        "failure_buckets": {
+          "number_hyphen_hangul": 2,
+          "hangul_roman_adjacent": 17,
+          "period_without_space": 3,
+          "roman_period_merge": 1
+        },
+        "roundtrip_ok_rate_supported": 0.9861,
+        "n_supported": 1650,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.083,
+          "carton_side_long": 0.9655,
+          "carton_150ml_front": 0.9309
+        }
+      }
+    },
+    "food": {
+      "en": {
+        "n": 14,
+        "roundtrip_ok_rate": 1.0,
+        "cells_mean": 10.6,
+        "cells_median": 8.0,
+        "cells_max": 30,
+        "mixed_script_n": 0,
+        "mixed_script_roundtrip_ok_rate": null,
+        "rule_violation_terms": 0,
+        "failure_buckets": {},
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 14,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.5714,
+          "carton_side_long": 1.0,
+          "carton_150ml_front": 0.9286
+        }
+      },
+      "es": {
+        "n": 14,
+        "roundtrip_ok_rate": 1.0,
+        "cells_mean": 12.5,
+        "cells_median": 10.0,
+        "cells_max": 30,
+        "mixed_script_n": 0,
+        "mixed_script_roundtrip_ok_rate": null,
+        "rule_violation_terms": 0,
+        "failure_buckets": {},
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 14,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.4286,
+          "carton_side_long": 1.0,
+          "carton_150ml_front": 1.0
+        }
+      },
+      "ja": {
+        "n": 29,
+        "roundtrip_ok_rate": 1.0,
+        "cells_mean": 4.2,
+        "cells_median": 4,
+        "cells_max": 9,
+        "mixed_script_n": 0,
+        "mixed_script_roundtrip_ok_rate": null,
+        "rule_violation_terms": 0,
+        "failure_buckets": {},
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 29,
+        "flagged_terms": 8,
+        "fit_rate": {
+          "carton_30ml_front": 0.8621,
+          "carton_side_long": 1.0,
+          "carton_150ml_front": 1.0
+        }
+      },
+      "ko": {
+        "n": 23,
+        "roundtrip_ok_rate": 1.0,
+        "cells_mean": 12.8,
+        "cells_median": 5,
+        "cells_max": 101,
+        "mixed_script_n": 1,
+        "mixed_script_roundtrip_ok_rate": 1.0,
+        "rule_violation_terms": 0,
+        "failure_buckets": {},
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 23,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.7391,
+          "carton_side_long": 0.9565,
+          "carton_150ml_front": 0.7826
+        }
+      }
+    },
+    "packaging": {
+      "ko": {
+        "n": 8,
+        "roundtrip_ok_rate": 1.0,
+        "cells_mean": 6.4,
+        "cells_median": 7.0,
+        "cells_max": 9,
+        "mixed_script_n": 0,
+        "mixed_script_roundtrip_ok_rate": null,
+        "rule_violation_terms": 0,
+        "failure_buckets": {},
+        "roundtrip_ok_rate_supported": 1.0,
+        "n_supported": 8,
+        "flagged_terms": 0,
+        "fit_rate": {
+          "carton_30ml_front": 0.5,
+          "carton_side_long": 1.0,
+          "carton_150ml_front": 1.0
+        }
+      }
+    }
+  },
+  "agreement_ko_vs_liblouis_g2": {
+    "chemical_product/hangul": {
+      "n": 523,
+      "disagree": 196,
+      "agree_rate": 0.6252,
+      "examples": [
+        {
+          "text": "…(으)로 젖은 상태를 유지하시오.",
+          "this_encoder": "…⠦⠄⠪⠠⠴⠐⠥⠀⠨⠎⠅⠵⠀⠇⠶⠓⠗⠐⠮⠀⠩⠨⠕⠚⠠⠕⠥⠲",
+          "liblouis_ko_g2": "⠐⠐⠐⠤⠪⠤⠐⠥⠀⠨⠎⠅⠵⠀⠇⠶⠓⠗⠐⠮⠀⠩⠨⠕⠚⠠⠕⠥⠲",
+          "this_decodes_to": "…(으)로 젖은 상태를 유지하시오."
+        },
+        {
+          "text": "불활성 기체/… 하에서 취급 및 저장하시오.",
+          "this_encoder": "⠘⠯⠚⠧⠂⠠⠻⠀⠈⠕⠰⠝⠸⠌…⠀⠚⠣⠝⠠⠎⠀⠰⠍⠗⠈⠪⠃⠀⠑⠕⠆⠀⠨⠎⠨⠶⠚⠠⠕⠥⠲",
+          "liblouis_ko_g2": "⠘⠯⠚⠧⠂⠠⠻⠀⠈⠕⠰⠝⠸⠌⠐⠐⠐⠀⠚⠣⠝⠠⠎⠀⠰⠍⠗⠈⠪⠃⠀⠑⠕⠆⠀⠨⠎⠨⠶⠚⠠⠕⠥⠲",
+          "this_decodes_to": "불활성 기체/… 하에서 취급 및 저장하시오."
+        },
+        {
+          "text": "불활성 기체/… 하에서 취급 및 저장하시오. 습기를 방지하시오.",
+          "this_encoder": "⠘⠯⠚⠧⠂⠠⠻⠀⠈⠕⠰⠝⠸⠌…⠀⠚⠣⠝⠠⠎⠀⠰⠍⠗⠈⠪⠃⠀⠑⠕⠆⠀⠨⠎⠨⠶⠚⠠⠕⠥⠲⠀⠠⠪⠃⠈⠕⠐⠮⠀⠘⠶⠨⠕⠚⠠⠕⠥⠲",
+          "liblouis_ko_g2": "⠘⠯⠚⠧⠂⠠⠻⠀⠈⠕⠰⠝⠸⠌⠐⠐⠐⠀⠚⠣⠝⠠⠎⠀⠰⠍⠗⠈⠪⠃⠀⠑⠕⠆⠀⠨⠎⠨⠶⠚⠠⠕⠥⠲⠀⠠⠪⠃⠈⠕⠐⠮⠀⠘⠶⠨⠕⠚⠠⠕⠥⠲",
+          "this_decodes_to": "불활성 기체/… 하에서 취급 및 저장하시오. 습기를 방지하시오."
+        },
+        {
+          "text": "방폭형 [전기/환기/조명/…]설비를 사용하시오.",
+          "this_encoder": "⠘⠶⠙⠭⠚⠻⠀⠦⠆⠨⠾⠈⠕⠸⠌⠚⠧⠒⠈⠕⠸⠌⠨⠥⠑⠻⠸⠌…⠰⠴⠠⠞⠘⠕⠐⠮⠀⠇⠬⠶⠚⠠⠕⠥⠲",
+          "liblouis_ko_g2": "⠘⠶⠙⠭⠚⠻⠀⠦⠄⠨⠾⠈⠕⠸⠌⠚⠧⠒⠈⠕⠸⠌⠨⠥⠑⠻⠸⠌⠐⠐⠐⠠⠴⠠⠞⠘⠕⠐⠮⠀⠇⠬⠶⠚⠠⠕⠥⠲",
+          "this_decodes_to": "방폭형 [전기/환기/조명/…]설비를 사용하시오."
+        },
+        {
+          "text": "연마/충격/마찰/…을(를) 가하지 마시오.",
+          "this_encoder": "⠡⠑⠸⠌⠰⠍⠶⠈⠱⠁⠸⠌⠑⠰⠣⠂⠸⠌…⠮⠦⠄⠐⠮⠠⠴⠀⠫⠚⠨⠕⠀⠑⠠⠕⠥⠲",
+          "liblouis_ko_g2": "⠡⠑⠸⠌⠰⠍⠶⠈⠱⠁⠸⠌⠑⠰⠣⠂⠸⠌⠐⠐⠐⠮⠤⠐⠮⠤⠀⠫⠚⠨⠕⠀⠑⠠⠕⠥⠲",
+          "this_decodes_to": "연마/충격/마찰/…을(를) 가하지 마시오."
+        }
+      ]
+    },
+    "chemical_product/hangul+digit": {
+      "n": 376,
+      "disagree": 349,
+      "agree_rate": 0.0718,
+      "examples": [
+        {
+          "text": "유전적인 결함을 일으킬 수 있음(주1)",
+          "this_encoder": "⠩⠨⠾⠨⠹⠟⠀⠈⠳⠚⠢⠮⠀⠕⠂⠪⠋⠕⠂⠀⠠⠍⠀⠕⠌⠪⠢⠦⠄⠨⠍⠼⠁⠠⠴",
+          "liblouis_ko_g2": "⠩⠨⠾⠨⠹⠟⠀⠈⠳⠚⠢⠮⠀⠕⠂⠪⠋⠕⠂⠀⠠⠍⠀⠕⠌⠪⠢⠤⠨⠍⠼⠁⠤",
+          "this_decodes_to": "유전적인 결함을 일으킬 수 있음(주1)"
+        },
+        {
+          "text": "유전적인 결함을 일으킬 것으로 의심됨(주1)",
+          "this_encoder": "⠩⠨⠾⠨⠹⠟⠀⠈⠳⠚⠢⠮⠀⠕⠂⠪⠋⠕⠂⠀⠸⠎⠪⠐⠥⠀⠺⠠⠕⠢⠊⠽⠢⠦⠄⠨⠍⠼⠁⠠⠴",
+          "liblouis_ko_g2": "⠩⠨⠾⠨⠹⠟⠀⠈⠳⠚⠢⠮⠀⠕⠂⠪⠋⠕⠂⠀⠸⠎⠪⠐⠥⠀⠺⠠⠕⠢⠊⠽⠢⠤⠨⠍⠼⠁⠤",
+          "this_decodes_to": "유전적인 결함을 일으킬 것으로 의심됨(주1)"
+        },
+        {
+          "text": "암을 일으킬 수 있음(주2)",
+          "this_encoder": "⠣⠢⠮⠀⠕⠂⠪⠋⠕⠂⠀⠠⠍⠀⠕⠌⠪⠢⠦⠄⠨⠍⠼⠃⠠⠴",
+          "liblouis_ko_g2": "⠣⠢⠮⠀⠕⠂⠪⠋⠕⠂⠀⠠⠍⠀⠕⠌⠪⠢⠤⠨⠍⠼⠃⠤",
+          "this_decodes_to": "암을 일으킬 수 있음(주2)"
+        },
+        {
+          "text": "암을 일으킬 것으로 의심됨(주2)",
+          "this_encoder": "⠣⠢⠮⠀⠕⠂⠪⠋⠕⠂⠀⠸⠎⠪⠐⠥⠀⠺⠠⠕⠢⠊⠽⠢⠦⠄⠨⠍⠼⠃⠠⠴",
+          "liblouis_ko_g2": "⠣⠢⠮⠀⠕⠂⠪⠋⠕⠂⠀⠸⠎⠪⠐⠥⠀⠺⠠⠕⠢⠊⠽⠢⠤⠨⠍⠼⠃⠤",
+          "this_decodes_to": "암을 일으킬 것으로 의심됨(주2)"
+        },
+        {
+          "text": "태아 또는 생식능력에 손상을 일으킬 수 있음(주3)(주4)",
+          "this_encoder": "⠓⠗⠣⠀⠠⠊⠥⠉⠵⠀⠠⠗⠶⠠⠕⠁⠉⠪⠶⠐⠱⠁⠝⠀⠠⠷⠇⠶⠮⠀⠕⠂⠪⠋⠕⠂⠀⠠⠍⠀⠕⠌⠪⠢⠦⠄⠨⠍⠼⠉⠠⠴⠦⠄⠨⠍⠼⠙⠠⠴",
+          "liblouis_ko_g2": "⠓⠗⠣⠀⠠⠊⠥⠉⠵⠀⠠⠗⠶⠠⠕⠁⠉⠪⠶⠐⠱⠁⠝⠀⠠⠷⠇⠶⠮⠀⠕⠂⠪⠋⠕⠂⠀⠠⠍⠀⠕⠌⠪⠢⠤⠨⠍⠼⠉⠤⠤⠨⠍⠼⠙⠤",
+          "this_decodes_to": "태아 또는 생식능력에 손상을 일으킬 수 있음(주3)(주4)"
+        }
+      ]
+    },
+    "chemical_product/hangul+latin": {
+      "n": 636,
+      "disagree": 636,
+      "agree_rate": 0.0,
+      "examples": [
+        {
+          "text": "다이크로뮴산 암모늄 ( 관용명 : 바이크로뮴산 암모늄(AMMONIUM BICHROMATE) )",
+          "this_encoder": "⠊⠣⠕⠋⠪⠐⠥⠑⠩⠢⠇⠒⠀⠣⠢⠑⠥⠉⠩⠢⠀⠦⠄⠀⠈⠧⠒⠬⠶⠑⠻⠀⠐⠂⠀⠘⠣⠕⠋⠪⠐⠥⠑⠩⠢⠇⠒⠀⠣⠢⠑⠥⠉⠩⠢⠦⠄⠴⠠⠁⠠⠍⠠⠍⠠⠕⠠⠝⠠⠊⠠⠥⠠⠍⠀⠠⠃⠠⠊⠠⠉⠠⠓⠠⠗⠠⠕⠠⠍⠠⠁⠠⠞⠠⠑⠠⠴⠀⠠⠴",
+          "liblouis_ko_g2": "⠊⠣⠕⠋⠪⠐⠥⠑⠩⠢⠇⠒⠀⠣⠢⠑⠥⠉⠩⠢⠀⠤⠀⠈⠧⠒⠬⠶⠑⠻⠀⠐⠂⠀⠘⠣⠕⠋⠪⠐⠥⠑⠩⠢⠇⠒⠀⠣⠢⠑⠥⠉⠩⠢⠤⠠⠠⠁⠍⠍⠕⠝⠊⠥⠍⠀⠠⠠⠃⠊⠡⠗⠕⠍⠁⠞⠑⠤⠀⠤",
+          "this_decodes_to": "다이크로뮴산 암모늄 ( 관용명 : 바이크로뮴산 암모늄(AMMONIUM BICHROMATE) )"
+        },
+        {
+          "text": "에틸렌디아민테트라아세트산, 트리칼륨 염(ETHYLENEDIAMINETETRAACETIC ACID, TRIPO... ( 관용명 : (에틸렌디나이트릴로)테트라아세트 산, 트리칼륨 )",
+          "this_encoder": "⠝⠓⠕⠂⠐⠝⠒⠊⠕⠣⠑⠟⠓⠝⠓⠪⠐⠣⠣⠠⠝⠓⠪⠇⠒⠐⠀⠓⠪⠐⠕⠋⠂⠐⠩⠢⠀⠱⠢⠦⠄⠴⠠⠑⠠⠞⠠⠓⠠⠽⠠⠇⠠⠑⠠⠝⠠⠑⠠⠙⠠⠊⠠⠁⠠⠍⠠⠊⠠⠝⠠⠑⠠⠞⠠⠑⠠⠞⠠⠗⠠⠁⠠⠁⠠⠉⠠⠑⠠⠞⠠⠊⠠⠉⠀⠠⠁⠠⠉⠠⠊⠠⠙⠐⠀⠠⠞⠠⠗⠠⠊⠠⠏⠠⠕⠲⠲⠲⠀⠦⠄⠀⠈⠧⠒⠬⠶⠑⠻⠀⠐⠂⠀⠦⠄⠝⠓⠕⠂⠐⠝⠒⠊⠕⠉⠣⠕⠓⠪⠐⠕⠂⠐⠥⠠⠴⠓⠝⠓⠪⠐⠣⠣⠠⠝⠓⠪⠀⠇⠒⠐⠀⠓⠪⠐⠕⠋⠂⠐⠩⠢⠀⠠⠴",
+          "liblouis_ko_g2": "⠝⠓⠕⠂⠐⠝⠒⠊⠕⠣⠑⠟⠓⠝⠓⠪⠐⠣⠣⠠⠝⠓⠪⠇⠒⠐⠀⠓⠪⠐⠕⠋⠂⠐⠩⠢⠀⠱⠢⠤⠠⠠⠑⠹⠽⠇⠢⠫⠊⠁⠍⠔⠑⠞⠑⠞⠗⠁⠁⠉⠑⠞⠊⠉⠀⠠⠠⠁⠉⠊⠙⠐⠀⠠⠠⠞⠗⠊⠏⠕⠐⠐⠐⠀⠤⠀⠈⠧⠒⠬⠶⠑⠻⠀⠐⠂⠀⠤⠝⠓⠕⠂⠐⠝⠒⠊⠕⠉⠣⠕⠓⠪⠐⠕⠂⠐⠥⠤⠓⠝⠓⠪⠐⠣⠣⠠⠝⠓⠪⠀⠇⠒⠐⠀⠓⠪⠐⠕⠋⠂⠐⠩⠢⠀⠤",
+          "this_decodes_to": "에틸렌디아민테트라아세트산, 트리칼륨 염(ETHYLENEDIAMINETETRAACETIC ACID, TRIPO... ( 관용명 : (에틸렌디나이트릴로)테트라아세트 산, 트리칼륨 )"
+        },
+        {
+          "text": "sec-뷰틸벤젠 (sec-BUTYLBENZENE)",
+          "this_encoder": "⠴⠎⠑⠉⠤⠘⠩⠓⠕⠂⠘⠝⠒⠨⠝⠒⠀⠦⠄⠴⠎⠑⠉⠤⠠⠃⠠⠥⠠⠞⠠⠽⠠⠇⠠⠃⠠⠑⠠⠝⠠⠵⠠⠑⠠⠝⠠⠑⠠⠴",
+          "liblouis_ko_g2": "⠎⠑⠉⠤⠘⠩⠓⠕⠂⠘⠝⠒⠨⠝⠒⠀⠤⠎⠑⠉⠤⠠⠠⠃⠥⠞⠽⠇⠃⠢⠵⠢⠑⠤",
+          "this_decodes_to": "sec-뷰틸벤젠 (sec-BUTYLBENZENE)"
+        },
+        {
+          "text": "피리다이펜티온 (PYRIDAPHENTHION)",
+          "this_encoder": "⠙⠕⠐⠕⠊⠣⠕⠙⠝⠒⠓⠕⠷⠀⠦⠄⠴⠠⠏⠠⠽⠠⠗⠠⠊⠠⠙⠠⠁⠠⠏⠠⠓⠠⠑⠠⠝⠠⠞⠠⠓⠠⠊⠠⠕⠠⠝⠠⠴",
+          "liblouis_ko_g2": "⠙⠕⠐⠕⠊⠣⠕⠙⠝⠒⠓⠕⠷⠀⠤⠠⠠⠏⠽⠗⠊⠙⠁⠏⠓⠢⠹⠊⠕⠝⠤",
+          "this_decodes_to": "피리다이펜티온 (PYRIDAPHENTHION)"
+        },
+        {
+          "text": "CARTAP 수화염화물",
+          "this_encoder": "⠴⠠⠉⠠⠁⠠⠗⠠⠞⠠⠁⠠⠏⠲⠀⠠⠍⠚⠧⠱⠢⠚⠧⠑⠯",
+          "liblouis_ko_g2": "⠠⠠⠉⠜⠞⠁⠏⠀⠠⠍⠚⠧⠱⠢⠚⠧⠑⠯",
+          "this_decodes_to": "CARTAP 수화염화물"
+        }
+      ]
+    },
+    "chemical_product/hangul+latin+digit": {
+      "n": 724,
+      "disagree": 724,
+      "agree_rate": 0.0,
+      "examples": [
+        {
+          "text": "O,O-디에틸 O-1-페닐-3-트리플루오로메틸피라졸-5-일티오인산",
+          "this_encoder": "⠴⠠⠕⠐⠠⠕⠤⠊⠕⠝⠓⠕⠂⠀⠴⠠⠕⠤⠼⠁⠤⠙⠝⠉⠕⠂⠤⠼⠉⠤⠓⠪⠐⠕⠙⠮⠐⠍⠥⠐⠥⠑⠝⠓⠕⠂⠙⠕⠐⠣⠨⠥⠂⠤⠼⠑⠤⠕⠂⠓⠕⠥⠟⠇⠒",
+          "liblouis_ko_g2": "⠠⠕⠐⠠⠕⠤⠊⠕⠝⠓⠕⠂⠀⠠⠕⠤⠼⠁⠤⠙⠝⠉⠕⠂⠤⠼⠉⠤⠓⠪⠐⠕⠙⠮⠐⠍⠥⠐⠥⠑⠝⠓⠕⠂⠙⠕⠐⠣⠨⠥⠂⠤⠼⠑⠤⠕⠂⠓⠕⠥⠟⠇⠒",
+          "this_decodes_to": "O,O-디에틸 O-1-페닐-3-트리플루오로메틸피라졸-5-일티오인산"
+        },
+        {
+          "text": "테트라메트린(TETRAMETHRIN) ( 관용명 : 2,2-다이메틸-3-(2-메틸-1-프로페닐)-사이클로프로판카복실산, )",
+          "this_encoder": "⠓⠝⠓⠪⠐⠣⠑⠝⠓⠪⠐⠟⠦⠄⠴⠠⠞⠠⠑⠠⠞⠠⠗⠠⠁⠠⠍⠠⠑⠠⠞⠠⠓⠠⠗⠠⠊⠠⠝⠠⠴⠀⠦⠄⠀⠈⠧⠒⠬⠶⠑⠻⠀⠐⠂⠀⠼⠃⠐⠼⠃⠤⠊⠣⠕⠑⠝⠓⠕⠂⠤⠼⠉⠤⠦⠄⠼⠃⠤⠑⠝⠓⠕⠂⠤⠼⠁⠤⠙⠪⠐⠥⠙⠝⠉⠕⠂⠠⠴⠤⠇⠕⠋⠮⠐⠥⠙⠪⠐⠥⠙⠒⠋⠘⠭⠠⠕⠂⠇⠒⠐⠀⠠⠴",
+          "liblouis_ko_g2": "⠓⠝⠓⠪⠐⠣⠑⠝⠓⠪⠐⠟⠤⠠⠠⠞⠑⠞⠗⠁⠍⠑⠹⠗⠔⠤⠀⠤⠀⠈⠧⠒⠬⠶⠑⠻⠀⠐⠂⠀⠼⠃⠐⠃⠤⠊⠣⠕⠑⠝⠓⠕⠂⠤⠼⠉⠤⠤⠼⠃⠤⠑⠝⠓⠕⠂⠤⠼⠁⠤⠙⠪⠐⠥⠙⠝⠉⠕⠂⠤⠤⠇⠕⠋⠮⠐⠥⠙⠪⠐⠥⠙⠒⠋⠘⠭⠠⠕⠂⠇⠒⠐⠀⠤",
+          "this_decodes_to": "테트라메트린(TETRAMETHRIN) ( 관용명 : 2,2-다이메틸-3-(2-메틸-1-프로페닐)-사이클로프로판카복실산, )"
+        },
+        {
+          "text": "4-에텐일페놀 아세트산(4-ETHENYLPHENOL ACETATE)",
+          "this_encoder": "⠼⠙⠤⠝⠓⠝⠒⠕⠂⠙⠝⠉⠥⠂⠀⠣⠠⠝⠓⠪⠇⠒⠦⠄⠼⠙⠤⠴⠠⠑⠠⠞⠠⠓⠠⠑⠠⠝⠠⠽⠠⠇⠠⠏⠠⠓⠠⠑⠠⠝⠠⠕⠠⠇⠀⠠⠁⠠⠉⠠⠑⠠⠞⠠⠁⠠⠞⠠⠑⠠⠴",
+          "liblouis_ko_g2": "⠼⠙⠤⠝⠓⠝⠒⠕⠂⠙⠝⠉⠥⠂⠀⠣⠠⠝⠓⠪⠇⠒⠤⠼⠙⠤⠠⠠⠑⠮⠝⠽⠇⠏⠓⠢⠕⠇⠀⠠⠠⠁⠉⠑⠞⠁⠞⠑⠤",
+          "this_decodes_to": "4-에텐일페놀 아세트산(4-ETHENYLPHENOL ACETATE)"
+        },
+        {
+          "text": "3-클로로프로필(디메틸)아민 (3-chloropropyl(dimethyl)amine)",
+          "this_encoder": "⠼⠉⠤⠋⠮⠐⠥⠐⠥⠙⠪⠐⠥⠙⠕⠂⠦⠄⠊⠕⠑⠝⠓⠕⠂⠠⠴⠣⠑⠟⠀⠦⠄⠼⠉⠤⠴⠉⠓⠇⠕⠗⠕⠏⠗⠕⠏⠽⠇⠦⠄⠴⠙⠊⠍⠑⠞⠓⠽⠇⠠⠴⠴⠁⠍⠊⠝⠑⠠⠴",
+          "liblouis_ko_g2": "⠼⠉⠤⠋⠮⠐⠥⠐⠥⠙⠪⠐⠥⠙⠕⠂⠤⠊⠕⠑⠝⠓⠕⠂⠤⠣⠑⠟⠀⠤⠼⠉⠤⠡⠇⠕⠗⠕⠏⠗⠕⠏⠽⠇⠤⠙⠊⠍⠑⠹⠽⠇⠤⠁⠍⠔⠑⠤",
+          "this_decodes_to": "3-6을로로프로필(디메틸)아민 (3-chloropropyl(dimethyl)amine)"
+        },
+        {
+          "text": "알루미늄 아세틸아세토네이트(ALUMINUM ACETYLACETONATE) ( 관용명 : 알루미늄, 트리스(2,4-펜탄디오나도-O,O'')-, (OC-6-11)-(ALUMINUM, )",
+          "this_encoder": "⠣⠂⠐⠍⠑⠕⠉⠩⠢⠀⠣⠠⠝⠓⠕⠂⠣⠠⠝⠓⠥⠉⠝⠕⠓⠪⠦⠄⠴⠠⠁⠠⠇⠠⠥⠠⠍⠠⠊⠠⠝⠠⠥⠠⠍⠀⠠⠁⠠⠉⠠⠑⠠⠞⠠⠽⠠⠇⠠⠁⠠⠉⠠⠑⠠⠞⠠⠕⠠⠝⠠⠁⠠⠞⠠⠑⠠⠴⠀⠦⠄⠀⠈⠧⠒⠬⠶⠑⠻⠀⠐⠂⠀⠣⠂⠐⠍⠑⠕⠉⠩⠢⠐⠀⠓⠪⠐⠕⠠⠪⠦⠄⠼⠃⠐⠼⠙⠤⠙⠝⠒⠓⠒⠊⠕⠥⠉⠊⠥⠤⠴⠠⠕⠐⠠⠕⠄⠄⠠⠴⠤⠐⠀⠦⠄⠴⠠⠕⠠⠉⠤⠼⠋⠤⠁⠁⠠⠴⠤⠦⠄⠴⠠⠁⠠⠇⠠⠥⠠⠍⠠⠊⠠⠝⠠⠥⠠⠍⠐⠀⠠⠴",
+          "liblouis_ko_g2": "⠣⠂⠐⠍⠑⠕⠉⠩⠢⠀⠣⠠⠝⠓⠕⠂⠣⠠⠝⠓⠥⠉⠝⠕⠓⠪⠤⠠⠠⠁⠇⠥⠍⠔⠥⠍⠀⠠⠠⠁⠉⠑⠞⠽⠇⠁⠉⠑⠞⠕⠝⠁⠞⠑⠤⠀⠤⠀⠈⠧⠒⠬⠶⠑⠻⠀⠐⠂⠀⠣⠂⠐⠍⠑⠕⠉⠩⠢⠐⠀⠓⠪⠐⠕⠠⠪⠤⠼⠃⠐⠙⠤⠙⠝⠒⠓⠒⠊⠕⠥⠉⠊⠥⠤⠠⠕⠐⠠⠕⠴⠄⠴⠄⠤⠤⠐⠀⠤⠠⠠⠕⠉⠤⠼⠋⠤⠁⠁⠤⠤⠠⠠⠁⠇⠥⠍⠔⠥⠍⠐⠀⠤",
+          "this_decodes_to": "알루미늄 아세틸아세토네이트(ALUMINUM ACETYLACETONATE) ( 관용명 : 알루미늄, 트리스(2,4-펜탄디오나도-O,O'')-, (OC-6-11)-(ALUMINUM, )"
+        }
+      ]
+    },
+    "cosmetics/hangul": {
+      "n": 1016,
+      "disagree": 16,
+      "agree_rate": 0.9843,
+      "examples": []
+    },
+    "cosmetics/hangul+digit": {
+      "n": 328,
+      "disagree": 44,
+      "agree_rate": 0.8659,
+      "examples": []
+    },
+    "cosmetics/hangul+latin": {
+      "n": 8,
+      "disagree": 8,
+      "agree_rate": 0.0,
+      "examples": []
+    },
+    "cosmetics/hangul+latin+digit": {
+      "n": 28,
+      "disagree": 28,
+      "agree_rate": 0.0,
+      "examples": []
+    },
+    "drug/hangul": {
+      "n": 1553,
+      "disagree": 56,
+      "agree_rate": 0.9639,
+      "examples": [
+        {
+          "text": "도르졸라미드염산염,티몰롤말레산염",
+          "this_encoder": "⠊⠥⠐⠪⠨⠥⠂⠐⠣⠑⠕⠊⠪⠱⠢⠇⠒⠱⠢⠐⠀⠓⠕⠑⠥⠂⠐⠥⠂⠑⠂⠐⠝⠇⠒⠱⠢",
+          "liblouis_ko_g2": "⠊⠥⠐⠪⠨⠥⠂⠐⠣⠑⠕⠊⠪⠱⠢⠇⠒⠱⠢⠐⠓⠕⠑⠥⠂⠐⠥⠂⠑⠂⠐⠝⠇⠒⠱⠢",
+          "this_decodes_to": "도르졸라미드염산염, 티몰롤말레산염"
+        },
+        {
+          "text": "디클로페낙β-디메틸아미노에탄올",
+          "this_encoder": "⠊⠕⠋⠮⠐⠥⠙⠝⠉⠁β⠤⠊⠕⠑⠝⠓⠕⠂⠣⠑⠕⠉⠥⠝⠓⠒⠥⠂",
+          "liblouis_ko_g2": "⠊⠕⠋⠮⠐⠥⠙⠝⠉⠁⠄⡳⠭⠴⠒⠃⠆⠄⠤⠊⠕⠑⠝⠓⠕⠂⠣⠑⠕⠉⠥⠝⠓⠒⠥⠂",
+          "this_decodes_to": "디클로페낙β-디메틸아미노에탄올"
+        },
+        {
+          "text": "리팜피신,이소니코틴산히드라짓캅셀",
+          "this_encoder": "⠐⠕⠙⠢⠙⠕⠠⠟⠐⠀⠕⠠⠥⠉⠕⠋⠥⠓⠟⠇⠒⠚⠕⠊⠪⠐⠣⠨⠕⠄⠋⠃⠠⠝⠂",
+          "liblouis_ko_g2": "⠐⠕⠙⠢⠙⠕⠠⠟⠐⠕⠠⠥⠉⠕⠋⠥⠓⠟⠇⠒⠚⠕⠊⠪⠐⠣⠨⠕⠄⠋⠃⠠⠝⠂",
+          "this_decodes_to": "리팜피신, 이소니코틴산히드라짓캅셀"
+        },
+        {
+          "text": "메로페넴수화물·건조탄산나트륨",
+          "this_encoder": "⠑⠝⠐⠥⠙⠝⠉⠝⠢⠠⠍⠚⠧⠑⠯⠐⠆⠈⠾⠨⠥⠓⠒⠇⠒⠉⠓⠪⠐⠩⠢",
+          "liblouis_ko_g2": "⠑⠝⠐⠥⠙⠝⠉⠝⠢⠠⠍⠚⠧⠑⠯⠈⠡⠈⠾⠨⠥⠓⠒⠇⠒⠉⠓⠪⠐⠩⠢",
+          "this_decodes_to": "메로페넴수화물·건조탄산나트륨"
+        },
+        {
+          "text": "무수액체라놀린",
+          "this_encoder": "⠑⠍⠠⠍⠤⠗⠁⠰⠝⠐⠣⠉⠥⠂⠐⠟",
+          "liblouis_ko_g2": "⠑⠍⠠⠍⠗⠁⠰⠝⠐⠣⠉⠥⠂⠐⠟",
+          "this_decodes_to": "무수액체라놀린"
+        }
+      ]
+    },
+    "drug/hangul+digit": {
+      "n": 46,
+      "disagree": 24,
+      "agree_rate": 0.4783,
+      "examples": [
+        {
+          "text": "123Ⅰ액",
+          "this_encoder": "⠼⠁⠃⠉Ⅰ⠗⠁",
+          "liblouis_ko_g2": "⠼⠁⠃⠉⠄⡳⠭⠆⠂⠖⠴⠄⠗⠁",
+          "this_decodes_to": "123Ⅰ액"
+        },
+        {
+          "text": "3,3-디포스포노-1,2-프로판디카르복실산나트륨",
+          "this_encoder": "⠼⠉⠐⠼⠉⠤⠊⠕⠙⠥⠠⠪⠙⠥⠉⠥⠤⠼⠁⠐⠼⠃⠤⠙⠪⠐⠥⠙⠒⠊⠕⠋⠐⠪⠘⠭⠠⠕⠂⠇⠒⠉⠓⠪⠐⠩⠢",
+          "liblouis_ko_g2": "⠼⠉⠐⠉⠤⠊⠕⠙⠥⠠⠪⠙⠥⠉⠥⠤⠼⠁⠐⠃⠤⠙⠪⠐⠥⠙⠒⠊⠕⠋⠐⠪⠘⠭⠠⠕⠂⠇⠒⠉⠓⠪⠐⠩⠢",
+          "this_decodes_to": "3,3-디포스포노-1,2-프로판디카르복실산나트륨"
+        },
+        {
+          "text": "결합형에스트로겐 4.29%",
+          "this_encoder": "⠈⠳⠚⠃⠚⠻⠝⠠⠪⠓⠪⠐⠥⠈⠝⠒⠀⠼⠙⠲⠃⠊%",
+          "liblouis_ko_g2": "⠈⠳⠚⠃⠚⠻⠝⠠⠪⠓⠪⠐⠥⠈⠝⠒⠀⠼⠙⠄⠃⠊⠴⠏",
+          "this_decodes_to": "결합형에스트로겐 4.29%"
+        },
+        {
+          "text": "과산화수소수30%",
+          "this_encoder": "⠈⠧⠇⠒⠚⠧⠠⠍⠠⠥⠠⠍⠼⠉⠚%",
+          "liblouis_ko_g2": "⠈⠧⠇⠒⠚⠧⠠⠍⠠⠥⠠⠍⠼⠉⠚⠴⠏",
+          "this_decodes_to": "과산화수소수30%"
+        },
+        {
+          "text": "과산화수소수35%",
+          "this_encoder": "⠈⠧⠇⠒⠚⠧⠠⠍⠠⠥⠠⠍⠼⠉⠑%",
+          "liblouis_ko_g2": "⠈⠧⠇⠒⠚⠧⠠⠍⠠⠥⠠⠍⠼⠉⠑⠴⠏",
+          "this_decodes_to": "과산화수소수35%"
+        }
+      ]
+    },
+    "drug/hangul+latin": {
+      "n": 40,
+      "disagree": 40,
+      "agree_rate": 0.0,
+      "examples": [
+        {
+          "text": "BDDE가교히알루론산나트륨겔",
+          "this_encoder": "⠴⠠⠃⠠⠙⠠⠙⠠⠑⠲⠫⠈⠬⠚⠕⠣⠂⠐⠍⠐⠷⠇⠒⠉⠓⠪⠐⠩⠢⠈⠝⠂",
+          "liblouis_ko_g2": "⠠⠠⠃⠲⠑⠫⠈⠬⠚⠕⠣⠂⠐⠍⠐⠷⠇⠒⠉⠓⠪⠐⠩⠢⠈⠝⠂",
+          "this_decodes_to": "BDDE가교히알루론산나트륨겔"
+        },
+        {
+          "text": "D-판테놀",
+          "this_encoder": "⠴⠠⠙⠤⠙⠒⠓⠝⠉⠥⠂",
+          "liblouis_ko_g2": "⠰⠠⠙⠤⠙⠒⠓⠝⠉⠥⠂",
+          "this_decodes_to": "D-판테놀"
+        },
+        {
+          "text": "L-류신, L-발린, L-이소류신",
+          "this_encoder": "⠴⠠⠇⠤⠐⠩⠠⠟⠐⠀⠴⠠⠇⠤⠘⠂⠐⠟⠐⠀⠴⠠⠇⠤⠕⠠⠥⠐⠩⠠⠟",
+          "liblouis_ko_g2": "⠰⠠⠇⠤⠐⠩⠠⠟⠐⠀⠰⠠⠇⠤⠘⠂⠐⠟⠐⠀⠰⠠⠇⠤⠕⠠⠥⠐⠩⠠⠟",
+          "this_decodes_to": "L-류신, L-발린, L-이소류신"
+        },
+        {
+          "text": "L-류신,L-발린,L-이소류신",
+          "this_encoder": "⠴⠠⠇⠤⠐⠩⠠⠟⠐⠴⠠⠇⠤⠘⠂⠐⠟⠐⠴⠠⠇⠤⠕⠠⠥⠐⠩⠠⠟",
+          "liblouis_ko_g2": "⠰⠠⠇⠤⠐⠩⠠⠟⠐⠰⠠⠇⠤⠘⠂⠐⠟⠐⠰⠠⠇⠤⠕⠠⠥⠐⠩⠠⠟",
+          "this_decodes_to": "L-류신,L-발린,L-이소류신"
+        },
+        {
+          "text": "L-시스틴",
+          "this_encoder": "⠴⠠⠇⠤⠠⠕⠠⠪⠓⠟",
+          "liblouis_ko_g2": "⠰⠠⠇⠤⠠⠕⠠⠪⠓⠟",
+          "this_decodes_to": "L-시스틴"
+        }
+      ]
+    },
+    "drug/hangul+latin+digit": {
+      "n": 11,
+      "disagree": 11,
+      "agree_rate": 0.0,
+      "examples": [
+        {
+          "text": "13C-요소",
+          "this_encoder": "⠼⠁⠉⠴⠠⠉⠤⠬⠠⠥",
+          "liblouis_ko_g2": "⠼⠁⠉⠰⠠⠉⠤⠬⠠⠥",
+          "this_decodes_to": "13C-요소"
+        },
+        {
+          "text": "14C우레아",
+          "this_encoder": "⠼⠁⠙⠴⠠⠉⠲⠍⠐⠝⠣",
+          "liblouis_ko_g2": "⠼⠁⠙⠰⠠⠉⠍⠐⠝⠣",
+          "this_decodes_to": "14C우레아"
+        },
+        {
+          "text": "18F 플로르베타벤",
+          "this_encoder": "⠼⠁⠓⠴⠠⠋⠲⠀⠙⠮⠐⠥⠐⠪⠘⠝⠓⠘⠝⠒",
+          "liblouis_ko_g2": "⠼⠁⠓⠰⠠⠋⠀⠙⠮⠐⠥⠐⠪⠘⠝⠓⠘⠝⠒",
+          "this_decodes_to": "18F 플로르베타벤"
+        },
+        {
+          "text": "S-암로디핀베실산염2.5수화물",
+          "this_encoder": "⠴⠠⠎⠤⠣⠢⠐⠥⠊⠕⠙⠟⠘⠝⠠⠕⠂⠇⠒⠱⠢⠼⠃⠲⠑⠠⠍⠚⠧⠑⠯",
+          "liblouis_ko_g2": "⠰⠠⠎⠤⠣⠢⠐⠥⠊⠕⠙⠟⠘⠝⠠⠕⠂⠇⠒⠱⠢⠼⠃⠄⠑⠠⠍⠚⠧⠑⠯",
+          "this_decodes_to": "S-암로디핀베실산염2.5수화물"
+        },
+        {
+          "text": "군납명:아미노산주사액250밀리리터,AminoacidsInjection250ml",
+          "this_encoder": "⠈⠛⠉⠃⠑⠻⠐⠂⠣⠑⠕⠉⠥⠇⠒⠨⠍⠇⠗⠁⠼⠃⠑⠚⠀⠑⠕⠂⠐⠕⠐⠕⠓⠎⠐⠴⠠⠁⠍⠊⠝⠕⠁⠉⠊⠙⠎⠠⠊⠝⠚⠑⠉⠞⠊⠕⠝⠼⠃⠑⠚⠴⠍⠇⠲",
+          "liblouis_ko_g2": "⠈⠛⠉⠃⠑⠻⠐⠂⠣⠑⠕⠉⠥⠇⠒⠨⠍⠇⠗⠁⠼⠃⠑⠚⠀⠑⠕⠂⠐⠕⠐⠕⠓⠎⠐⠠⠁⠍⠔⠕⠁⠉⠊⠙⠎⠠⠔⠚⠑⠉⠞⠊⠕⠝⠼⠃⠑⠚⠰⠍⠇",
+          "this_decodes_to": "군납명:아미노산주사액250 밀리리터,AminoacidsInjection250ml"
+        }
+      ]
+    },
+    "food/hangul": {
+      "n": 22,
+      "disagree": 4,
+      "agree_rate": 0.8182,
+      "examples": [
+        {
+          "text": "알류(가금류만 해당한다)",
+          "this_encoder": "⠣⠂⠐⠩⠦⠄⠫⠈⠪⠢⠐⠩⠑⠒⠀⠚⠗⠊⠶⠚⠒⠊⠠⠴",
+          "liblouis_ko_g2": "⠣⠂⠐⠩⠤⠫⠈⠪⠢⠐⠩⠑⠒⠀⠚⠗⠊⠶⠚⠒⠊⠤",
+          "this_decodes_to": "알류(가금류만 해당한다)"
+        },
+        {
+          "text": "조개류(굴, 전복, 홍합을 포함한다)",
+          "this_encoder": "⠨⠥⠈⠗⠐⠩⠦⠄⠈⠯⠐⠀⠨⠾⠘⠭⠐⠀⠚⠿⠚⠃⠮⠀⠙⠥⠚⠢⠚⠒⠊⠠⠴",
+          "liblouis_ko_g2": "⠨⠥⠈⠗⠐⠩⠤⠈⠯⠐⠀⠨⠾⠘⠭⠐⠀⠚⠿⠚⠃⠮⠀⠙⠥⠚⠢⠚⠒⠊⠤",
+          "this_decodes_to": "조개류(굴, 전복, 홍합을 포함한다)"
+        },
+        {
+          "text": "참깨(씨앗만 해당한다)",
+          "this_encoder": "⠰⠣⠢⠠⠈⠗⠦⠄⠠⠠⠕⠣⠄⠑⠒⠀⠚⠗⠊⠶⠚⠒⠊⠠⠴",
+          "liblouis_ko_g2": "⠰⠣⠢⠠⠈⠗⠤⠠⠠⠕⠣⠄⠑⠒⠀⠚⠗⠊⠶⠚⠒⠊⠤",
+          "this_decodes_to": "참깨(씨앗만 해당한다)"
+        },
+        {
+          "text": "들깨(씨앗만 해당한다)",
+          "this_encoder": "⠊⠮⠠⠈⠗⠦⠄⠠⠠⠕⠣⠄⠑⠒⠀⠚⠗⠊⠶⠚⠒⠊⠠⠴",
+          "liblouis_ko_g2": "⠊⠮⠠⠈⠗⠤⠠⠠⠕⠣⠄⠑⠒⠀⠚⠗⠊⠶⠚⠒⠊⠤",
+          "this_decodes_to": "들깨(씨앗만 해당한다)"
+        }
+      ]
+    },
+    "food/hangul+digit": {
+      "n": 1,
+      "disagree": 1,
+      "agree_rate": 0.0,
+      "examples": [
+        {
+          "text": "아황산류(이를 첨가하여 최종 제품에 이산화황이 1킬로그램당 10밀리그램 이상 함유된 경우만 해당한다)",
+          "this_encoder": "⠣⠚⠧⠶⠇⠒⠐⠩⠦⠄⠕⠐⠮⠀⠰⠎⠢⠫⠚⠣⠱⠀⠰⠽⠨⠿⠀⠨⠝⠙⠍⠢⠝⠀⠕⠇⠒⠚⠧⠚⠧⠶⠕⠀⠼⠁⠀⠋⠕⠂⠐⠥⠈⠪⠐⠗⠢⠊⠶⠀⠼⠁⠚⠀⠑⠕⠂⠐⠕⠈⠪⠐⠗⠢⠀⠕⠇⠶⠀⠚⠢⠩⠊⠽⠒⠀⠈⠻⠍⠑⠒⠀⠚⠗⠊⠶⠚⠒⠊⠠⠴",
+          "liblouis_ko_g2": "⠣⠚⠧⠶⠇⠒⠐⠩⠤⠕⠐⠮⠀⠰⠎⠢⠫⠚⠣⠱⠀⠰⠽⠨⠿⠀⠨⠝⠙⠍⠢⠝⠀⠕⠇⠒⠚⠧⠚⠧⠶⠕⠀⠼⠁⠀⠋⠕⠂⠐⠥⠈⠪⠐⠗⠢⠊⠶⠀⠼⠁⠚⠀⠑⠕⠂⠐⠕⠈⠪⠐⠗⠢⠀⠕⠇⠶⠀⠚⠢⠩⠊⠽⠒⠀⠈⠻⠍⠑⠒⠀⠚⠗⠊⠶⠚⠒⠊⠤",
+          "this_decodes_to": "아황산류(이를 첨가하여 최종 제품에 이산화황이 1 킬로그램당 10 밀리그램 이상 함유된 경우만 해당한다)"
+        }
+      ]
+    },
+    "packaging/hangul": {
+      "n": 8,
+      "disagree": 0,
+      "agree_rate": 1.0,
+      "examples": []
+    }
+  },
+  "english_contraction_saving": {
+    "cosmetics": {
+      "g1_cells": 43785,
+      "g2_cells": 40743,
+      "saving": 0.0695
+    },
+    "chemical_product": {
+      "g1_cells": 80750,
+      "g2_cells": 73992,
+      "saving": 0.0837
+    },
+    "food": {
+      "g1_cells": 148,
+      "g2_cells": 126,
+      "saving": 0.1486
+    },
+    "drug": {
+      "g1_cells": 59556,
+      "g2_cells": 55554,
+      "saving": 0.0672
+    }
+  }
+}

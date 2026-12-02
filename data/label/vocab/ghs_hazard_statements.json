@@ -1,0 +1,1281 @@
+{
+  "source": [
+    {
+      "lang": "en",
+      "title": "Regulation (EC) No 1272/2008 (CLP), consolidated text 02008R1272-20260701, Annex III Part 1 / Annex IV",
+      "url": "http://publications.europa.eu/resource/celex/02008R1272-20260701",
+      "accessed": "2026-11-29",
+      "licence_note": "EU legal text; reuse authorised under Commission Decision 2011/833/EU. Only the Official Journal is authentic; consolidated text is documentation. Fetched from the Publications Office CELLAR (EUR-Lex HTML blocked automated clients with a WAF challenge). EUR-Lex page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02008R1272-20260701"
+    },
+    {
+      "lang": "es",
+      "title": "Reglamento (CE) nº 1272/2008 (CLP), texto consolidado 02008R1272-20260701, Anexo III Parte 1 / Anexo IV",
+      "url": "http://publications.europa.eu/resource/celex/02008R1272-20260701",
+      "accessed": "2026-11-29",
+      "licence_note": "As for EN; Spanish language version (Accept-Language: spa). EUR-Lex page: https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:02008R1272-20260701"
+    },
+    {
+      "lang": "ko",
+      "title": "고용노동부고시 제2026-26호 「화학물질의 분류·표시 및 물질안전보건자료에 관한 기준」 [별표 2] 경고표지의 기재항목(제6조 관련), 제2장 코드별 문구 (시행 2026. 4. 24.)",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163921185&bylClsCd=200201",
+      "accessed": "2026-11-29",
+      "licence_note": "Korean administrative rule (공공저작물, 저작권법 제7조 비보호 저작물). HWP attachment from law.go.kr (admRulSeq=2100000278320); PDF version flSeq=163921235."
+    },
+    {
+      "lang": "ja",
+      "title": "化学品の分類および表示に関する世界調和システム（GHS）改訂9版 日本語版 附属書3 （表A3.1.1-A3.1.3, 表A3.2.1-A3.2.5）, GHS関係省庁連絡会議 仮訳",
+      "url": "https://www.meti.go.jp/policy/chemical_management/int/files/ghs/GHS_rev9_jp_annex2-3_rev.pdf",
+      "accessed": "2026-11-29",
+      "licence_note": "Provisional Japanese translation (仮訳) of UN GHS Rev.9 published by the Japanese inter-ministerial GHS committee on the METI site; it is not JIS Z 7253 and has no legal force. The PDF's embedded MS-Mincho subset lacks a ToUnicode map: text was decoded glyph-id -> Unicode via the MS Gothic/MS Mincho glyph order and checked against the PDF's OCR layer (differences were OCR noise only)."
+    }
+  ],
+  "notes": [
+    "code: compact form without spaces; EU combined codes are 'H300+H310'.",
+    "en/es come from the EN and ES language versions respectively. The EN document's ES rows and the ES document's EN rows sometimes differ (e.g. H410-H413 ES: EN-doc 'con efectos nocivos duraderos' vs ES-doc 'con efectos duraderos'); this file uses each language's own version.",
+    "ko: verbatim from the HWP attachment; Korea's list follows UN GHS and includes codes not adopted by CLP (e.g. H227, H303, H305, H313, H320, H333) and lacks EUH codes.",
+    "ja: UN GHS Rev.9 wording, so codes deleted or added after CLP's text (e.g. H200-H203/H205 deleted; H209-H211, H282-H284, P203, P236, P265, P316-P319, P354 added) differ from the EU set.",
+    "null = no statement for that code in that language's source.",
+    "EUH codes come from CLP Annex III Parts 1-3 (EU-only); EUH201/201A and EUH209/209A are split from one shared table cell.",
+    "ko footnotes (주1-주7) referenced inside H340-H373, verbatim: 유해위험문구 중 괄호안의 주1부터 주7까지는 다음을 기재한다. 주1: 유전적인 결함을 일으키는 노출 경로를 기재한다. 단, 다른 노출경로에 의해 유전적인 결함을 일으키지 않는다는 결정적인 증거가 있는 경우에 한한다. 주2: 암을 일으키는 노출 경로를 기재한다. 단, 다른 노출경로에 의해 암을 일으키지 않는다는 결정적인 증거가 있는 경우에 한한다. 주3: 알려진 특정한 영향을 명시한다. 주4: 생식독성을 일으키는 노출 경로를 기재한다. 단, 다른 노출경로에 의해 생식독성을 일으키지 않는다는 결정적인 증거가 있는 경우에 한한다. 주5: 영향을 받는 것으로 알려진 모든 장기를 명시한다. 주6: 특정표적장기독성(1회노출)을 일으키는 노출 경로를 기재. 단, 다른 노출경로에 의해 특정표적장기독성(1회노출)을 일으키지 않는다는 결정적인 증거가 있는 경우에 한한다. 주7: 특정표적장기독성(반복노출)을 일으키는 노출 경로를 기재. 단, 다른 노출경로에 의해 특정표적장기독성(반복노출)을 일으키지 않는다는 결정적인 증거가 있는 경우에 한한다."
+  ],
+  "entries": [
+    {
+      "code": "H200",
+      "en": "Unstable explosives.",
+      "es": "Explosivo inestable.",
+      "ko": "불안정한 폭발성 물질",
+      "ja": null,
+      "notes": [
+        "ja: listed as （削除） (deleted) in GHS Rev.9 JA translation"
+      ]
+    },
+    {
+      "code": "H201",
+      "en": "Explosive; mass explosion hazard.",
+      "es": "Explosivo; peligro de explosión en masa.",
+      "ko": "폭발성 물질: 대폭발 위험",
+      "ja": null,
+      "notes": [
+        "ja: listed as （削除） (deleted) in GHS Rev.9 JA translation"
+      ]
+    },
+    {
+      "code": "H202",
+      "en": "Explosive, severe projection hazard.",
+      "es": "Explosivo; grave peligro de proyección.",
+      "ko": "폭발성 물질: 심한 분출 위험",
+      "ja": null,
+      "notes": [
+        "ja: listed as （削除） (deleted) in GHS Rev.9 JA translation"
+      ]
+    },
+    {
+      "code": "H203",
+      "en": "Explosive; fire, blast or projection hazard.",
+      "es": "Explosivo; peligro de incendio, de onda expansiva o de proyección.",
+      "ko": "폭발성 물질: 화재, 폭풍 또는 분출 위험",
+      "ja": null,
+      "notes": [
+        "ja: listed as （削除） (deleted) in GHS Rev.9 JA translation"
+      ]
+    },
+    {
+      "code": "H204",
+      "en": "Fire or projection hazard.",
+      "es": "Peligro de incendio o de proyección.",
+      "ko": "화재 또는 분출 위험",
+      "ja": "火災または飛散危険性",
+      "notes": null
+    },
+    {
+      "code": "H205",
+      "en": "May mass explode in fire.",
+      "es": "Peligro de explosión en masa en caso de incendio.",
+      "ko": "화재 시 대폭발할 수 있음",
+      "ja": null,
+      "notes": [
+        "ja: listed as （削除） (deleted) in GHS Rev.9 JA translation"
+      ]
+    },
+    {
+      "code": "H206",
+      "en": "Fire, blast or projection hazard; increased risk of explosion if desensitising agent is reduced.",
+      "es": "Peligro de incendio, onda expansiva o proyección; mayor riesgo de explosión si se reduce el agente insensibilizante.",
+      "ko": "화재, 폭풍 또는 분출 위험: 둔감제 감소 시 폭발 위험성이 증가함",
+      "ja": "火災、爆風または飛散危険性；鈍性化剤が減少した場合には爆発の危険性の増加",
+      "notes": null
+    },
+    {
+      "code": "H207",
+      "en": "Fire or projection hazard; increased risk of explosion if desensitising agent is reduced.",
+      "es": "Peligro de incendio o proyección; mayor riesgo de explosión si se reduce el agente insensibilizante.",
+      "ko": "화재 또는 분출 위험: 둔감제 감소 시 폭발 위험성이 증가함",
+      "ja": "火災または飛散危険性；鈍性化剤が減少した場合には爆発の危険性の増加",
+      "notes": null
+    },
+    {
+      "code": "H208",
+      "en": "Fire hazard; increased risk of explosion if desensitising agent is reduced.",
+      "es": "Peligro de incendio; mayor riesgo de explosión si se reduce el agente insensibilizante.",
+      "ko": "화재 위험: 둔감제 감소 시 폭발 위험성이 증가함",
+      "ja": "火災危険性；鈍性化剤が減少した場合には爆発の危険性の増加",
+      "notes": null
+    },
+    {
+      "code": "H209",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "爆発物",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H210",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "非常に敏感",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H211",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "敏感である可能性",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H220",
+      "en": "Extremely flammable gas.",
+      "es": "Gas extremadamente inflamable.",
+      "ko": "극인화성 가스",
+      "ja": "極めて可燃性の高いガス",
+      "notes": null
+    },
+    {
+      "code": "H221",
+      "en": "Flammable gas.",
+      "es": "Gas inflamable.",
+      "ko": "인화성 가스",
+      "ja": "可燃性ガス",
+      "notes": null
+    },
+    {
+      "code": "H222",
+      "en": "Extremely flammable aerosol.",
+      "es": "Aerosol extremadamente inflamable.",
+      "ko": "극인화성 에어로졸",
+      "ja": "極めて可燃性の高いエアゾール",
+      "notes": null
+    },
+    {
+      "code": "H223",
+      "en": "Flammable aerosol.",
+      "es": "Aerosol inflamable.",
+      "ko": "인화성 에어로졸",
+      "ja": "可燃性エアゾール",
+      "notes": null
+    },
+    {
+      "code": "H224",
+      "en": "Extremely flammable liquid and vapour.",
+      "es": "Líquido y vapores extremadamente inflamables.",
+      "ko": "극인화성 액체 및 증기",
+      "ja": "極めて引火性の高い液体および蒸気",
+      "notes": null
+    },
+    {
+      "code": "H225",
+      "en": "Highly flammable liquid and vapour.",
+      "es": "Líquido y vapores muy inflamables.",
+      "ko": "고인화성 액체 및 증기",
+      "ja": "引火性の高い液体および蒸気",
+      "notes": null
+    },
+    {
+      "code": "H226",
+      "en": "Flammable liquid and vapour.",
+      "es": "Líquidos y vapores inflamables.",
+      "ko": "인화성 액체 및 증기",
+      "ja": "引火性の液体および蒸気",
+      "notes": null
+    },
+    {
+      "code": "H227",
+      "en": null,
+      "es": null,
+      "ko": "가연성 액체",
+      "ja": "可燃性液体",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H228",
+      "en": "Flammable solid.",
+      "es": "Sólido inflamable.",
+      "ko": "인화성 고체",
+      "ja": "可燃性固体",
+      "notes": null
+    },
+    {
+      "code": "H229",
+      "en": "Pressurised container: May burst if heated.",
+      "es": "Recipiente a presión: Puede reventar si se calienta.",
+      "ko": "압력용기: 가열하면 터질 수 있음",
+      "ja": "高圧容器：熱すると破裂のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H230",
+      "en": "May react explosively even in the absence of air.",
+      "es": "Puede explotar incluso en ausencia de aire.",
+      "ko": "공기 없이도 폭발적으로 반응할 수 있음",
+      "ja": "空気が無くても爆発的に反応するおそれ",
+      "notes": null
+    },
+    {
+      "code": "H231",
+      "en": "May react explosively even in the absence of air at elevated pressure and/or temperature.",
+      "es": "Puede explotar incluso en ausencia de aire, a presión y/o temperatura elevadas.",
+      "ko": "고압 그리고/또는 고온 하에서 공기 없이도 폭발적으로 반응할 수 있음",
+      "ja": "圧力および/または温度が上昇した場合、空気が無くても爆発的に反応するおそれ",
+      "notes": null
+    },
+    {
+      "code": "H232",
+      "en": "May ignite spontaneously if exposed to air.",
+      "es": "Puede inflamarse espontáneamente en contacto con el aire.",
+      "ko": "공기에 노출되면 자연발화할 수 있음",
+      "ja": "空気に触れると自然発火のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H240",
+      "en": "Heating may cause an explosion.",
+      "es": "Peligro de explosión en caso de calentamiento.",
+      "ko": "가열하면 폭발할 수 있음",
+      "ja": "熱すると爆発のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H241",
+      "en": "Heating may cause a fire or explosion.",
+      "es": "Peligro de incendio o explosión en caso de calentamiento.",
+      "ko": "가열하면 화재 또는 폭발할 수 있음",
+      "ja": "熱すると火災または爆発のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H242",
+      "en": "Heating may cause a fire.",
+      "es": "Peligro de incendio en caso de calentamiento.",
+      "ko": "가열하면 화재를 일으킬 수 있음",
+      "ja": "熱すると火災のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H250",
+      "en": "Catches fire spontaneously if exposed to air.",
+      "es": "Se inflama espontáneamente en contacto con el aire.",
+      "ko": "공기에 노출되면 자연발화함",
+      "ja": "空気に触れると自然発火",
+      "notes": null
+    },
+    {
+      "code": "H251",
+      "en": "Self-heating: may catch fire.",
+      "es": "Se calienta espontáneamente; puede inflamarse.",
+      "ko": "자기발열성: 화재를 일으킬 수 있음",
+      "ja": "自己発熱；火災のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H252",
+      "en": "Self-heating in large quantities; may catch fire.",
+      "es": "Se calienta espontáneamente en grandes cantidades; puede inflamarse.",
+      "ko": "대량으로 존재 시 자기발열성: 화재를 일으킬 수 있음",
+      "ja": "大量の場合自己発熱；火災のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H260",
+      "en": "In contact with water releases flammable gases which may ignite spontaneously.",
+      "es": "En contacto con el agua desprende gases inflamables que pueden inflamarse espontáneamente.",
+      "ko": "물과 접촉 시 자연발화 가능성이 있는 인화성 가스를 발생시킴",
+      "ja": "水に触れると自然発火するおそれのある可燃性ガスを発生",
+      "notes": null
+    },
+    {
+      "code": "H261",
+      "en": "In contact with water releases flammable gases.",
+      "es": "En contacto con el agua desprende gases inflamables.",
+      "ko": "물과 접촉 시 인화성 가스를 발생시킴",
+      "ja": "水に触れると可燃性ガスを発生",
+      "notes": null
+    },
+    {
+      "code": "H270",
+      "en": "May cause or intensify fire; oxidiser.",
+      "es": "Puede provocar o agravar un incendio; comburente.",
+      "ko": "화재를 일으키거나 강렬하게 함: 산화제",
+      "ja": "発火または火災助長のおそれ；酸化性物質",
+      "notes": null
+    },
+    {
+      "code": "H271",
+      "en": "May cause fire or explosion; strong oxidiser.",
+      "es": "Puede provocar un incendio o una explosión; muy comburente.",
+      "ko": "화재 또는 폭발을 일으킬 수 있음: 강산화제",
+      "ja": "火災または爆発のおそれ；強酸化性物質",
+      "notes": null
+    },
+    {
+      "code": "H272",
+      "en": "May intensify fire; oxidiser.",
+      "es": "Puede agravar un incendio; comburente.",
+      "ko": "화재를 강렬하게 함: 산화제",
+      "ja": "火災助長のおそれ；酸化性物質",
+      "notes": null
+    },
+    {
+      "code": "H280",
+      "en": "Contains gas under pressure; may explode if heated.",
+      "es": "Contiene gas a presión; peligro de explosión en caso de calentamiento.",
+      "ko": "고압가스: 가열하면 폭발할 수 있음",
+      "ja": "高圧ガス；熱すると爆発のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H281",
+      "en": "Contains refrigerated gas; may cause cryogenic burns or injury.",
+      "es": "Contiene gas refrigerado; puede provocar quemaduras o lesiones criogénicas.",
+      "ko": "냉동액화가스 포함: 극저온에 의한 화상 또는 손상을 일으킬 수 있음",
+      "ja": "深冷液化ガス；凍傷または傷害のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H282",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "極めて可燃性の高い加圧下化学品：熱すると爆発のおそれ",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H283",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "可燃性の加圧下化学品：熱すると爆発のおそれ",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H284",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "加圧下化学品：熱すると爆発のおそれ",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H290",
+      "en": "May be corrosive to metals.",
+      "es": "Puede ser corrosivo para los metales.",
+      "ko": "금속을 부식시킬 수 있음",
+      "ja": "金属腐食のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H300",
+      "en": "Fatal if swallowed.",
+      "es": "Mortal en caso de ingestión.",
+      "ko": "삼키면 치명적임",
+      "ja": "飲み込むと生命に危険",
+      "notes": null
+    },
+    {
+      "code": "H300+H310",
+      "en": "Fatal if swallowed or in contact with skin",
+      "es": "Mortal en caso de ingestión o en contacto con la piel",
+      "ko": "삼키거나 피부에 접촉하면 치명적임",
+      "ja": "飲み込んだ場合や皮膚に接触した場合は生命に危険",
+      "notes": null
+    },
+    {
+      "code": "H300+H330",
+      "en": "Fatal if swallowed or if inhaled",
+      "es": "Mortal en caso de ingestión o inhalación",
+      "ko": "삼키거나 흡입하면 치명적임",
+      "ja": "飲み込んだ場合や吸入した場合は生命に危険",
+      "notes": null
+    },
+    {
+      "code": "H300+H310+H330",
+      "en": "Fatal if swallowed, in contact with skin or if inhaled",
+      "es": "Mortal en caso de ingestión, contacto con la piel o inhalación",
+      "ko": "삼키거나, 피부에 접촉하거나 흡입하면 치명적임",
+      "ja": "飲み込んだ場合や皮膚に接触した場合や吸入した場合は生命に危険",
+      "notes": null
+    },
+    {
+      "code": "H301",
+      "en": "Toxic if swallowed.",
+      "es": "Tóxico en caso de ingestión.",
+      "ko": "삼키면 유독함",
+      "ja": "飲み込むと有毒",
+      "notes": null
+    },
+    {
+      "code": "H301+H311",
+      "en": "Toxic if swallowed or in contact with skin",
+      "es": "Tóxico en caso de ingestión o en contacto con la piel",
+      "ko": "삼키거나 피부에 접촉하면 유독함",
+      "ja": "飲み込んだ場合や皮膚に接触した場合は有毒",
+      "notes": null
+    },
+    {
+      "code": "H301+H331",
+      "en": "Toxic if swallowed or if inhaled",
+      "es": "Tóxico en caso de ingestión o inhalación",
+      "ko": "삼키거나 흡입하면 유독함",
+      "ja": "飲み込んだ場合や吸入した場合は有毒",
+      "notes": null
+    },
+    {
+      "code": "H301+H311+H331",
+      "en": "Toxic if swallowed, in contact with skin or if inhaled",
+      "es": "Tóxico en caso de ingestión, contacto con la piel o inhalación",
+      "ko": "삼키거나, 피부에 접촉하거나 흡입하면 유독함",
+      "ja": "飲み込んだ場合や皮膚に接触したた場合や吸入した場合は有毒",
+      "notes": null
+    },
+    {
+      "code": "H302",
+      "en": "Harmful if swallowed.",
+      "es": "Nocivo en caso de ingestión.",
+      "ko": "삼키면 유해함",
+      "ja": "飲み込むと有害",
+      "notes": null
+    },
+    {
+      "code": "H302+H312",
+      "en": "Harmful if swallowed or in contact with skin",
+      "es": "Nocivo en caso de ingestión o en contacto con la piel",
+      "ko": "삼키거나 피부에 접촉하면 유해함",
+      "ja": "飲み込んだ場合や皮膚に接触した場合は有害",
+      "notes": null
+    },
+    {
+      "code": "H302+H332",
+      "en": "Harmful if swallowed or if inhaled",
+      "es": "Nocivo en caso de ingestión o inhalación",
+      "ko": "삼키거나 흡입하면 유해함",
+      "ja": "飲み込ん場合や吸入した場合は有害",
+      "notes": null
+    },
+    {
+      "code": "H302+H312+H332",
+      "en": "Harmful if swallowed, in contact with skin or if inhaled",
+      "es": "Nocivo en caso de ingestión, contacto con la piel o inhalación",
+      "ko": "삼키거나, 피부에 접촉하거나 흡입하면 유해함",
+      "ja": "飲み込んだ場合や皮膚に接触した場合や吸入した場合は有害",
+      "notes": null
+    },
+    {
+      "code": "H303",
+      "en": null,
+      "es": null,
+      "ko": "삼키면 유해할 수 있음",
+      "ja": "飲み込むと有害のおそれ",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H303+H313",
+      "en": null,
+      "es": null,
+      "ko": "삼키거나 피부에 접촉하면 유해할 수 있음",
+      "ja": "飲み込んだ場合や皮膚に接触した場合は有害のおそれ",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H303+H333",
+      "en": null,
+      "es": null,
+      "ko": "삼키거나 흡입하면 유해할 수 있음",
+      "ja": "飲み込んだ場合や吸入した場合は有害のおそれ",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H303+H313+H333",
+      "en": null,
+      "es": null,
+      "ko": "삼키거나, 피부에 접촉하거나 흡입하면 유해할 수 있음",
+      "ja": "飲み込んだ場合や皮膚に接触した場合や吸入した場合は有害のおそれ",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H304",
+      "en": "May be fatal if swallowed and enters airways.",
+      "es": "Puede ser mortal en caso de ingestión y penetración en las vías respiratorias.",
+      "ko": "삼켜서 기도로 유입되면 치명적일 수 있음",
+      "ja": "飲み込んで気道に侵入すると生命に危険のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H305",
+      "en": null,
+      "es": null,
+      "ko": "삼켜서 기도로 유입되면 유해할 수 있음",
+      "ja": "飲み込んで気道に侵入すると有害のおそれ",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H310",
+      "en": "Fatal in contact with skin.",
+      "es": "Mortal en contacto con la piel.",
+      "ko": "피부와 접촉하면 치명적임",
+      "ja": "皮膚に接触すると生命に危険",
+      "notes": null
+    },
+    {
+      "code": "H310+H330",
+      "en": "Fatal in contact with skin or if inhaled",
+      "es": "Mortal en contacto con la piel o si se inhala",
+      "ko": "피부에 접촉하거나 흡입하면 치명적임",
+      "ja": "皮膚に接触した場合や吸入した場合は生命に危険",
+      "notes": null
+    },
+    {
+      "code": "H311",
+      "en": "Toxic in contact with skin.",
+      "es": "Tóxico en contacto con la piel.",
+      "ko": "피부와 접촉하면 유독함",
+      "ja": "皮膚に接触すると有毒",
+      "notes": null
+    },
+    {
+      "code": "H311+H331",
+      "en": "Toxic in contact with skin or if inhaled",
+      "es": "Tóxico en contacto con la piel o si se inhala",
+      "ko": "피부에 접촉하거나 흡입하면 유독함",
+      "ja": "皮膚に接触した場合や吸入した場合は有毒",
+      "notes": null
+    },
+    {
+      "code": "H312",
+      "en": "Harmful in contact with skin.",
+      "es": "Nocivo en contacto con la piel.",
+      "ko": "피부와 접촉하면 유해함",
+      "ja": "皮膚に接触すると有害",
+      "notes": null
+    },
+    {
+      "code": "H312+H332",
+      "en": "Harmful in contact with skin or if inhaled",
+      "es": "Nocivo en contacto con la piel o si se inhala",
+      "ko": "피부에 접촉하거나 흡입하면 유해함",
+      "ja": "皮膚に接触した場合や吸入した場合は有害",
+      "notes": null
+    },
+    {
+      "code": "H313",
+      "en": null,
+      "es": null,
+      "ko": "피부와 접촉하면 유해할 수 있음",
+      "ja": "皮膚に接触すると有害のおそれ",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H313+H333",
+      "en": null,
+      "es": null,
+      "ko": "피부에 접촉하거나 흡입하면 유해할 수 있음",
+      "ja": "皮膚に接触した場合や吸入した場合は有害のおそれ",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H314",
+      "en": "Causes severe skin burns and eye damage.",
+      "es": "Provoca quemaduras graves en la piel y lesiones oculares graves.",
+      "ko": "피부에 심한 화상과 눈에 손상을 일으킴",
+      "ja": "重篤な皮膚の薬傷および眼の損傷",
+      "notes": null
+    },
+    {
+      "code": "H315",
+      "en": "Causes skin irritation.",
+      "es": "Provoca irritación cutánea.",
+      "ko": "피부에 자극을 일으킴",
+      "ja": "皮膚刺激",
+      "notes": null
+    },
+    {
+      "code": "H315+H320",
+      "en": null,
+      "es": null,
+      "ko": "피부 및 눈에 자극을 일으킴",
+      "ja": "皮膚および眼刺激",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H316",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "軽度の皮膚刺激",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H317",
+      "en": "May cause an allergic skin reaction.",
+      "es": "Puede provocar una reacción alérgica en la piel.",
+      "ko": "알레르기성 피부 반응을 일으킬 수 있음",
+      "ja": "アレルギー性皮膚反応を起こすおそれ",
+      "notes": null
+    },
+    {
+      "code": "H318",
+      "en": "Causes serious eye damage.",
+      "es": "Provoca lesiones oculares graves.",
+      "ko": "눈에 심한 손상을 일으킴",
+      "ja": "重篤な眼の損傷",
+      "notes": null
+    },
+    {
+      "code": "H319",
+      "en": "Causes serious eye irritation.",
+      "es": "Provoca irritación ocular grave.",
+      "ko": "눈에 심한 자극을 일으킴",
+      "ja": "強い眼刺激",
+      "notes": null
+    },
+    {
+      "code": "H320",
+      "en": null,
+      "es": null,
+      "ko": "눈에 자극을 일으킴",
+      "ja": "眼刺激",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H330",
+      "en": "Fatal if inhaled.",
+      "es": "Mortal en caso de inhalación.",
+      "ko": "흡입하면 치명적임",
+      "ja": "吸入すると生命に危険",
+      "notes": null
+    },
+    {
+      "code": "H331",
+      "en": "Toxic if inhaled.",
+      "es": "Tóxico en caso de inhalación.",
+      "ko": "흡입하면 유독함",
+      "ja": "吸入すると有毒",
+      "notes": null
+    },
+    {
+      "code": "H332",
+      "en": "Harmful if inhaled.",
+      "es": "Nocivo en caso de inhalación.",
+      "ko": "흡입하면 유해함",
+      "ja": "吸入すると有害",
+      "notes": null
+    },
+    {
+      "code": "H333",
+      "en": null,
+      "es": null,
+      "ko": "흡입하면 유해할 수 있음",
+      "ja": "吸入すると有害のおそれ",
+      "notes": [
+        "not in EU CLP Annex III"
+      ]
+    },
+    {
+      "code": "H334",
+      "en": "May cause allergy or asthma symptoms or breathing difficulties if inhaled.",
+      "es": "Puede provocar síntomas de alergia o asma o dificultades respiratorias en caso de inhalación.",
+      "ko": "흡입시 알레르기성 반응, 천식 또는 호흡 곤란 등을 일으킬 수 있음",
+      "ja": "吸入するとアレルギー、喘息または呼吸困難を起こすおそれ",
+      "notes": null
+    },
+    {
+      "code": "H335",
+      "en": "May cause respiratory irritation.",
+      "es": "Puede irritar las vías respiratorias.",
+      "ko": "호흡기 자극을 일으킬 수 있음",
+      "ja": "呼吸器への刺激のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H336",
+      "en": "May cause drowsiness or dizziness.",
+      "es": "Puede provocar somnolencia o vértigo.",
+      "ko": "졸음 또는 현기증을 일으킬 수 있음",
+      "ja": "眠気またはめまいのおそれ",
+      "notes": null
+    },
+    {
+      "code": "H340",
+      "en": "May cause genetic defects <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Puede provocar defectos genéticos <Indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía >.",
+      "ko": "유전적인 결함을 일으킬 수 있음(주1)",
+      "ja": "遺伝性疾患のおそれ（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）",
+      "notes": null
+    },
+    {
+      "code": "H341",
+      "en": "Suspected of causing genetic defects <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Se sospecha que provoca defectos genéticos <Indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "유전적인 결함을 일으킬 것으로 의심됨(주1)",
+      "ja": "遺伝性疾患のおそれの疑い（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）",
+      "notes": null
+    },
+    {
+      "code": "H350",
+      "en": "May cause cancer <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Puede provocar cáncer <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "암을 일으킬 수 있음(주2)",
+      "ja": "発がんのおそれ（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）",
+      "notes": null
+    },
+    {
+      "code": "H351",
+      "en": "Suspected of causing cancer <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Se sospecha que provoca cáncer <indíquese la vía de exposición si se se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "암을 일으킬 것으로 의심됨(주2)",
+      "ja": "発がんのおそれの疑い（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）",
+      "notes": null
+    },
+    {
+      "code": "H360",
+      "en": "May damage fertility or the unborn child <state specific effect if known > <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Puede perjudicar la fertilidad o dañar al feto <indíquese el efecto específico si se conoce> <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "태아 또는 생식능력에 손상을 일으킬 수 있음(주3)(주4)",
+      "ja": "生殖能または胎児への悪影響のおそれ（もしわかればすべての影響を受ける臓器を挙げる）（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）",
+      "notes": null
+    },
+    {
+      "code": "H361",
+      "en": "Suspected of damaging fertility or the unborn child <state specific effect if known> <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Se sospecha que puede perjudicar la fertilidad o dañar el feto <indíquese el efecto específico si se conoce> <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "태아 또는 생식능력에 손상을 일으킬 것으로 의심됨(주3)(주4)",
+      "ja": "生殖能または胎児への悪影響のおそれの疑い（もしわかればすべての影響を受ける臓器を挙げる）（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）",
+      "notes": null
+    },
+    {
+      "code": "H362",
+      "en": "May cause harm to breast-fed children.",
+      "es": "Puede perjudicar a los niños alimentados con leche materna.",
+      "ko": "모유를 먹는 아이에게 유해할 수 있음",
+      "ja": "授乳中の子に害を及ぼすおそれ",
+      "notes": null
+    },
+    {
+      "code": "H370",
+      "en": "Causes damage to organs <or state all organs affected, if known> <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Provoca daños en los órganos <o indíquense todos los órganos afectados, si se conocen> <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "장기(주5)에 손상을 일으킴(주6)",
+      "ja": "臓器の障害 （もしわかればすべての影響を受ける臓器を挙げる）（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）",
+      "notes": null
+    },
+    {
+      "code": "H371",
+      "en": "May cause damage to organs <or state all organs affected, if known> <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Puede provocar daños en los órganos <o indíquense todos los órganos afectados, si se conocen> <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "장기(주5)에 손상을 일으킬 수 있음(주6)",
+      "ja": "臓器の障害のおそれ（もしわかればすべての影響を受ける臓器を挙げる）（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）",
+      "notes": null
+    },
+    {
+      "code": "H372",
+      "en": "Causes damage to organs <or state all organs affected, if known> through prolonged or repeated exposure <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Provoca daños en los órganos <indíquense todos los órganos afectados, si se conocen> tras exposiciones prolongadas o repetidas <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "장기간 또는 반복노출 되면 장기(주5)에 손상을 일으킴(주7)",
+      "ja": "長期にわたる、または反復ばく露（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）による臓器の障害 （もしわかればすべての影響を受ける臓器を挙げる）",
+      "notes": null
+    },
+    {
+      "code": "H373",
+      "en": "May cause damage to organs <or state all organs affected, if known> through prolonged or repeated exposure <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>.",
+      "es": "Puede provocar daños en los órganos <indíquense todos los órganos afectados, si se conocen> tras exposiciones prolongadas o repetidas <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>.",
+      "ko": "장기간 또는 반복노출 되면 장기(주5)에 손상을 일으킬 수 있음(주7)",
+      "ja": "長期にわたる、または反復ばく露（他の経路からのばく露が有害でないことが決定的に証明されている場合、有害なばく露経路を記載する）による臓器の障害のおそれ （もしわかればすべての影響を受ける臓器を挙げる）",
+      "notes": null
+    },
+    {
+      "code": "H400",
+      "en": "Very toxic to aquatic life.",
+      "es": "Muy tóxico para los organismos acuáticos.",
+      "ko": "수생생물에 매우 유독함",
+      "ja": "水生生物に非常に強い毒性",
+      "notes": null
+    },
+    {
+      "code": "H401",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "水生生物に毒性",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H402",
+      "en": null,
+      "es": null,
+      "ko": null,
+      "ja": "水生生物に有害",
+      "notes": [
+        "not in EU CLP Annex III",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "H410",
+      "en": "Very toxic to aquatic life with long lasting effects.",
+      "es": "Muy tóxico para los organismos acuáticos, con efectos duraderos.",
+      "ko": "장기적인 영향에 의해 수생생물에게 매우 유독함",
+      "ja": "長期継続的影響によって水生生物に非常に強い毒性",
+      "notes": null
+    },
+    {
+      "code": "H411",
+      "en": "Toxic to aquatic life with long lasting effects.",
+      "es": "Tóxico para los organismos acuáticos, con efectos duraderos.",
+      "ko": "장기적인 영향에 의해 수생생물에게 유독함",
+      "ja": "長期継続的影響によって水生生物に毒性",
+      "notes": null
+    },
+    {
+      "code": "H412",
+      "en": "Harmful to aquatic life with long lasting effects.",
+      "es": "Nocivo para los organismos acuáticos, con efectos duraderos.",
+      "ko": "장기적인 영향에 의해 수생생물에게 유해함",
+      "ja": "長期継続的影響によって水生生物に有害",
+      "notes": null
+    },
+    {
+      "code": "H413",
+      "en": "May cause long lasting harmful effects to aquatic life.",
+      "es": "Puede ser nocivo para los organismos acuáticos, con efectos duraderos.",
+      "ko": "장기적인 영향에 의해 수생생물에 유해의 우려가 있음",
+      "ja": "長期継続的影響によって水生生物に有害のおそれ",
+      "notes": null
+    },
+    {
+      "code": "H420",
+      "en": "Harms public health and the environment by destroying ozone in the upper atmosphere",
+      "es": "Causa daños a la salud pública y el medio ambiente al destruir el ozono en la atmósfera superior",
+      "ko": "대기 상층부의 오존층을 파괴하여 공공의 건강 및 환경에 유해함",
+      "ja": "オゾン層を破壊し、健康および環境に有害",
+      "notes": null
+    },
+    {
+      "code": "EUH014",
+      "en": "Reacts violently with water.",
+      "es": "Reacciona violentamente con el agua.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH018",
+      "en": "In use may form flammable/explosive vapour-air mixture.",
+      "es": "Al usarlo, pueden formarse mezclas aire-vapor explosivas o inflamables.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH019",
+      "en": "May form explosive peroxides.",
+      "es": "Puede formar peróxidos explosivos.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH029",
+      "en": "Contact with water liberates toxic gas.",
+      "es": "En contacto con agua libera gases tóxicos.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH031",
+      "en": "Contact with acids liberates toxic gas.",
+      "es": "En contacto con ácidos libera gases tóxicos.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH032",
+      "en": "Contact with acids liberates very toxic gas.",
+      "es": "En contacto con ácidos libera gases muy tóxicos.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH044",
+      "en": "Risk of explosion if heated under confinement.",
+      "es": "Riesgo de explosión al calentarlo en ambiente confinado.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH066",
+      "en": "Repeated exposure may cause skin dryness or cracking.",
+      "es": "La exposición repetida puede provocar sequedad o formación de grietas en la piel.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH070",
+      "en": "Toxic by eye contact.",
+      "es": "Tóxico en contacto con los ojos.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH071",
+      "en": "Corrosive to the respiratory tract.",
+      "es": "Corrosivo para las vías respiratorias.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH201",
+      "en": "Contains lead. Should not be used on surfaces liable to be chewed or sucked by children.",
+      "es": "Contiene plomo. No utilizar en objetos que los niños puedan masticar o chupar.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH201A",
+      "en": "Warning! Contains lead.",
+      "es": "¡Atención! Contiene plomo.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH202",
+      "en": "Cyanoacrylate. Danger. Bonds skin and eyes in seconds. Keep out of the reach of children.",
+      "es": "Cianoacrilato. Peligro. Se adhiere a la piel y a los ojos en pocos segundos. Mantener fuera del alcance de los niños.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH203",
+      "en": "Contains chromium (VI). May produce an allergic reaction.",
+      "es": "Contiene cromo (VI). Puede provocar una reacción alérgica.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH204",
+      "en": "Contains isocyanates. May produce an allergic reaction.",
+      "es": "Contiene isocianatos. Puede provocar una reacción alérgica.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH205",
+      "en": "Contains epoxy constituents. May produce an allergic reaction.",
+      "es": "Contiene componentes epoxídicos. Puede provocar una reacción alérgica.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH206",
+      "en": "Warning! Do not use together with other products. May release dangerous gases (chlorine).",
+      "es": "¡Atención! No utilizar junto con otros productos. Puede desprender gases peligrosos (cloro).",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH207",
+      "en": "Warning! Contains cadmium. Dangerous fumes are formed during use. See information supplied by the manufacturer. Comply with the safety instructions.",
+      "es": "¡Atención! Contiene cadmio. Durante su utilización se desprenden vapores peligrosos. Ver la información facilitada por el fabricante. Seguir las instrucciones de seguridad.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH208",
+      "en": "Contains <name of sensitising substance>. May produce an allergic reaction.",
+      "es": "Contiene <nombre de la sustancia sensibilizante>. Puede provocar una reacción alérgica.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH209",
+      "en": "Can become highly flammable in use.",
+      "es": "Puede inflamarse fácilmente al usarlo.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH209A",
+      "en": "Can become flammable in use.",
+      "es": "Puede inflamarse al usarlo.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH210",
+      "en": "Safety data sheet available on request.",
+      "es": "Puede solicitarse la ficha de datos de seguridad.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH211",
+      "en": "Warning! Hazardous respirable droplets may be formed when sprayed. Do not breathe spray or mist.",
+      "es": "¡Atención! Al rociar pueden formarse gotas respirables peligrosas. No respirar el aerosol o la niebla.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH212",
+      "en": "Warning! Hazardous respirable dust may be formed when used. Do not breathe dust.",
+      "es": "¡Atención! Al utilizarse, puede formarse polvo respirable peligroso. No respirar el polvo.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH380",
+      "en": "May cause endocrine disruption in humans",
+      "es": "Puede provocar alteración endocrina en los seres humanos",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH381",
+      "en": "Suspected of causing endocrine disruption in humans",
+      "es": "Se sospecha que provoca alteración endocrina en los seres humanos",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH401",
+      "en": "To avoid risks to human health and the environment, comply with the instructions for use.",
+      "es": "A fin de evitar riesgos para las personas y el medio ambiente, siga las instrucciones de uso.",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH430",
+      "en": "May cause endocrine disruption in the environment",
+      "es": "Puede provocar alteración endocrina en el medio ambiente",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH431",
+      "en": "Suspected of causing endocrine disruption in the environment",
+      "es": "Se sospecha que provoca alteración endocrina en el medio ambiente",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH440",
+      "en": "Accumulates in the environment and living organisms including in humans",
+      "es": "Se acumula en el medio ambiente y en los organismos vivos, incluidos los humanos",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH441",
+      "en": "Strongly accumulates in the environment and living organisms including in humans",
+      "es": "Acumulación elevada en el medio ambiente y en los organismos vivos, incluidos los humanos",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH450",
+      "en": "Can cause long-lasting and diffuse contamination of water resources",
+      "es": "Puede ser causa de una contaminación difusa y duradera de los recursos hídricos",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "EUH451",
+      "en": "Can cause very long-lasting and diffuse contamination of water resources",
+      "es": "Puede ser causa de una contaminación difusa y muy duradera de los recursos hídricos",
+      "ko": null,
+      "ja": null,
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    }
+  ]
+}

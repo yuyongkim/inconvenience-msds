@@ -1,0 +1,307 @@
+{
+  "source": [
+    {
+      "lang": "ko",
+      "title": "기후에너지환경부고시 제2026-215호 「안전확인대상생활화학제품 지정 및 안전ㆍ표시기준」 [별표 1] 안전확인대상생활화학제품의 종류 (2026. 9. 1. 일부개정)",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168987469&bylClsCd=200201",
+      "accessed": "2026-11-29",
+      "licence_note": "Korean administrative rule (저작권법 제7조 비보호). HWPX; PDF flSeq=168987473."
+    }
+  ],
+  "notes": [
+    "41 품목 in 12 분류 (제1부-제12부). id = 분류 number - item number as printed.",
+    "The current list has no '합성세제' or plain '살균제'/'코팅제': the items are 세탁세제, 광택코팅제, 특수목적코팅제, 승인유예대상 살균제, etc.",
+    "제10부 prints its single item without a number ('운동용품 세정광택제'); id 10-01 is assigned here.",
+    "Category names keep the source punctuation: 제6부 uses U+2024 (염색․도색), 제11부 uses U+2027 (보존‧보존처리).",
+    "No official EN/ES translation of the 별표 was found; en/es are null."
+  ],
+  "entries": [
+    {
+      "id": "01-01",
+      "ko": "세정제",
+      "category": "제1부 세정제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "01-02",
+      "ko": "제거제",
+      "category": "제1부 세정제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "02-01",
+      "ko": "세탁세제",
+      "category": "제2부 세탁제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "02-02",
+      "ko": "표백제",
+      "category": "제2부 세탁제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "02-03",
+      "ko": "섬유유연제",
+      "category": "제2부 세탁제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "03-01",
+      "ko": "광택코팅제",
+      "category": "제3부 코팅제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "03-02",
+      "ko": "특수목적코팅제",
+      "category": "제3부 코팅제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "03-03",
+      "ko": "녹 방지제",
+      "category": "제3부 코팅제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "03-04",
+      "ko": "윤활제",
+      "category": "제3부 코팅제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "03-05",
+      "ko": "다림질보조제",
+      "category": "제3부 코팅제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "03-06",
+      "ko": "마감제",
+      "category": "제3부 코팅제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "03-07",
+      "ko": "경화제",
+      "category": "제3부 코팅제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "04-01",
+      "ko": "접착제",
+      "category": "제4부 접착·접합제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "04-02",
+      "ko": "접합제",
+      "category": "제4부 접착·접합제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "04-03",
+      "ko": "경화촉진제",
+      "category": "제4부 접착·접합제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "05-01",
+      "ko": "방향제",
+      "category": "제5부 방향·탈취제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "05-02",
+      "ko": "탈취제",
+      "category": "제5부 방향·탈취제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "06-01",
+      "ko": "물체 염색제",
+      "category": "제6부 염색․도색제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "06-02",
+      "ko": "물체 도색제",
+      "category": "제6부 염색․도색제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "07-01",
+      "ko": "자동차용 워셔액",
+      "category": "제7부 자동차 전용 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "07-02",
+      "ko": "자동차용 부동액",
+      "category": "제7부 자동차 전용 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "07-03",
+      "ko": "자동차용 세정제",
+      "category": "제7부 자동차 전용 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "07-04",
+      "ko": "자동차용 제거제",
+      "category": "제7부 자동차 전용 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "07-05",
+      "ko": "자동차용 광택코팅제",
+      "category": "제7부 자동차 전용 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "07-06",
+      "ko": "자동차용 특수목적코팅제",
+      "category": "제7부 자동차 전용 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "08-01",
+      "ko": "인쇄용 잉크·토너",
+      "category": "제8부 인쇄 및 문서관련 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "08-02",
+      "ko": "인주",
+      "category": "제8부 인쇄 및 문서관련 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "08-03",
+      "ko": "수정액 및 수정테이프",
+      "category": "제8부 인쇄 및 문서관련 제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "09-01",
+      "ko": "미용 접착제",
+      "category": "제9부 미용제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "10-01",
+      "ko": "운동용품 세정광택제",
+      "category": "제10부 여가용품 관리제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "11-01",
+      "ko": "목재용 보존제",
+      "category": "제11부 보존‧보존처리제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "11-02",
+      "ko": "필터형 보존처리제품",
+      "category": "제11부 보존‧보존처리제품",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-01",
+      "ko": "초",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-02",
+      "ko": "습기제거제",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-03",
+      "ko": "인공 눈 스프레이",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-04",
+      "ko": "공연용 포그액",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-05",
+      "ko": "가습기용 생활화학제품",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-06",
+      "ko": "가습기용 보존처리제품",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-07",
+      "ko": "승인유예대상 살균제",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-08",
+      "ko": "승인유예대상 감염병예방용 살균제",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    },
+    {
+      "id": "12-09",
+      "ko": "승인유예대상 살충제(미생물제제)",
+      "category": "제12부 기타",
+      "en": null,
+      "es": null
+    }
+  ]
+}

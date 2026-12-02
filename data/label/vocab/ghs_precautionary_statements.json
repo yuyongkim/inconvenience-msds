@@ -1,0 +1,1719 @@
+{
+  "source": [
+    {
+      "lang": "en",
+      "title": "Regulation (EC) No 1272/2008 (CLP), consolidated text 02008R1272-20260701, Annex III Part 1 / Annex IV",
+      "url": "http://publications.europa.eu/resource/celex/02008R1272-20260701",
+      "accessed": "2026-11-29",
+      "licence_note": "EU legal text; reuse authorised under Commission Decision 2011/833/EU. Only the Official Journal is authentic; consolidated text is documentation. Fetched from the Publications Office CELLAR (EUR-Lex HTML blocked automated clients with a WAF challenge). EUR-Lex page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02008R1272-20260701"
+    },
+    {
+      "lang": "es",
+      "title": "Reglamento (CE) nº 1272/2008 (CLP), texto consolidado 02008R1272-20260701, Anexo III Parte 1 / Anexo IV",
+      "url": "http://publications.europa.eu/resource/celex/02008R1272-20260701",
+      "accessed": "2026-11-29",
+      "licence_note": "As for EN; Spanish language version (Accept-Language: spa). EUR-Lex page: https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:02008R1272-20260701"
+    },
+    {
+      "lang": "ko",
+      "title": "고용노동부고시 제2026-26호 「화학물질의 분류·표시 및 물질안전보건자료에 관한 기준」 [별표 2] 경고표지의 기재항목(제6조 관련), 제2장 코드별 문구 (시행 2026. 4. 24.)",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163921185&bylClsCd=200201",
+      "accessed": "2026-11-29",
+      "licence_note": "Korean administrative rule (공공저작물, 저작권법 제7조 비보호 저작물). HWP attachment from law.go.kr (admRulSeq=2100000278320); PDF version flSeq=163921235."
+    },
+    {
+      "lang": "ja",
+      "title": "化学品の分類および表示に関する世界調和システム（GHS）改訂9版 日本語版 附属書3 （表A3.1.1-A3.1.3, 表A3.2.1-A3.2.5）, GHS関係省庁連絡会議 仮訳",
+      "url": "https://www.meti.go.jp/policy/chemical_management/int/files/ghs/GHS_rev9_jp_annex2-3_rev.pdf",
+      "accessed": "2026-11-29",
+      "licence_note": "Provisional Japanese translation (仮訳) of UN GHS Rev.9 published by the Japanese inter-ministerial GHS committee on the METI site; it is not JIS Z 7253 and has no legal force. The PDF's embedded MS-Mincho subset lacks a ToUnicode map: text was decoded glyph-id -> Unicode via the MS Gothic/MS Mincho glyph order and checked against the PDF's OCR layer (differences were OCR noise only)."
+    }
+  ],
+  "notes": [
+    "code: compact form without spaces; EU combined codes are 'H300+H310'.",
+    "en/es come from the EN and ES language versions respectively. The EN document's ES rows and the ES document's EN rows sometimes differ (e.g. H410-H413 ES: EN-doc 'con efectos nocivos duraderos' vs ES-doc 'con efectos duraderos'); this file uses each language's own version.",
+    "ko: verbatim from the HWP attachment; Korea's list follows UN GHS and includes codes not adopted by CLP (e.g. H227, H303, H305, H313, H320, H333) and lacks EUH codes.",
+    "ja: UN GHS Rev.9 wording, so codes deleted or added after CLP's text (e.g. H200-H203/H205 deleted; H209-H211, H282-H284, P203, P236, P265, P316-P319, P354 added) differ from the EU set.",
+    "null = no statement for that code in that language's source.",
+    "en/es: taken from CLP Annex IV Part 2 (the multilingual tables; Part 2 says statements 'shall be taken from this part'). In the 2026-07-01 consolidation, Part 1 (the selection table, own language only) has newer wording for some codes (e.g. P103, P280, P235 ES, °C vs 'oC'); those Part 1 strings are given in en_part1/es_part1 where they differ.",
+    "Part 2 ES rows print 'CENTRO DE TOXICOLOGĺA' with U+013A for several codes; kept verbatim and flagged per entry.",
+    "Part 2 EN/ES print the degree sign as the letter 'o' ('oC/…oF') in P411-P413 and P410+P412; Part 1 uses '°C'."
+  ],
+  "entries": [
+    {
+      "code": "P101",
+      "en": "If medical advice is needed, have product container or label at hand.",
+      "es": "Si se necesita consejo médico, tener a mano el envase o la etiqueta.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "医学的助言が必要な時には、製品容器やラベルを持っていくこと。",
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P102",
+      "en": "Keep out of reach of children.",
+      "es": "Mantener fuera del alcance de los niños.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "子供の手の届かないところに置くこと。",
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P103",
+      "en": "Read label before use.",
+      "es": "Leer la etiqueta antes del uso.",
+      "en_part1": "Read carefully and follow all instructions.",
+      "es_part1": "Leer atentamente y seguir todas las instrucciones.",
+      "ko": null,
+      "ja": "全ての指示をよく読み、従うこと。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P201",
+      "en": "Obtain special instructions before use.",
+      "es": "Solicitar instrucciones especiales antes del uso.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "사용 전 취급 설명서를 확보하시오.",
+      "ja": null,
+      "notes": [
+        "ja: listed as （削除） (deleted) in GHS Rev.9 JA translation"
+      ]
+    },
+    {
+      "code": "P202",
+      "en": "Do not handle until all safety precautions have been read and understood.",
+      "es": "No manipular la sustancia antes de haber leído y comprendido todas las instrucciones de seguridad.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "모든 안전 예방조치 문구를 읽고 이해하기 전에는 취급하지 마시오.",
+      "ja": null,
+      "notes": [
+        "ja: listed as （削除） (deleted) in GHS Rev.9 JA translation"
+      ]
+    },
+    {
+      "code": "P203",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "使用前にすべての安全説明書を入手し、読み、従うこと。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P210",
+      "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking.",
+      "es": "Mantener alejado del calor, de superficies calientes, de chispas, de llamas abiertas y de cualquier otra fuente de ignición. No fumar.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "열, 고온의 표면, 스파크, 화염 및 그 밖의 점화원으로부터 멀리하시오. 금연",
+      "ja": "熱、高温のもの、火花、裸火および他の着火源から遠ざけること。禁煙。",
+      "notes": null
+    },
+    {
+      "code": "P211",
+      "en": "Do not spray on an open flame or other ignition source.",
+      "es": "No pulverizar sobre una llama abierta u otra fuente de ignición.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "화염 또는 그 밖의 점화원에 분사하지 마시오.",
+      "ja": "裸火または他の着火源に噴霧しないこと。",
+      "notes": null
+    },
+    {
+      "code": "P212",
+      "en": "Avoid heating under confinement or reduction of the desensitising agent.",
+      "es": "Evitar el calentamiento en condiciones de aislamiento o la reducción del agente insensibilizante.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "密閉状態での加熱または鈍性化剤の減少を避ける",
+      "notes": [
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P220",
+      "en": "Keep away from clothing and other combustible materials.",
+      "es": "Mantener alejado de la ropa y otros materiales combustibles.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "의류 및 그 밖의 가연성 물질로부터 멀리하시오.",
+      "ja": "衣類および可燃物から遠ざけること。",
+      "notes": null
+    },
+    {
+      "code": "P222",
+      "en": "Do not allow contact with air.",
+      "es": "No dejar que entre en contacto con el aire.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "공기에 접촉시키지 마시오.",
+      "ja": "空気に接触させないこと。",
+      "notes": null
+    },
+    {
+      "code": "P223",
+      "en": "Do not allow contact with water.",
+      "es": "Evitar el contacto con el agua.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "물에 접촉시키지 마시오.",
+      "ja": "水と接触させないこと。",
+      "notes": null
+    },
+    {
+      "code": "P230",
+      "en": "Keep wetted with…",
+      "es": "Mantener humedecido con…",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "…(으)로 젖은 상태를 유지하시오.",
+      "ja": "…にて希釈しておくこと。",
+      "notes": null
+    },
+    {
+      "code": "P231",
+      "en": "Handle and store contents under inert gas/…",
+      "es": "Manipular y almacenar el contenido en un medio de gas inerte /…",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "불활성 기체/… 하에서 취급 및 저장하시오.",
+      "ja": "不活性ガス/…下で取扱い、保管すること。",
+      "notes": null
+    },
+    {
+      "code": "P231+P232",
+      "en": "Handle and store contents under inert gas/…. Protect from moisture.",
+      "es": "Manipular y almacenar el contenido en un medio de gas inerte/…. Proteger de la humedad.",
+      "en_part1": "Handle and store contents under inert gas/… Protect from moisture.",
+      "es_part1": "Manipular y almacenar el contenido en un medio de gas inerte/… Proteger de la humedad.",
+      "ko": "불활성 기체/… 하에서 취급 및 저장하시오. 습기를 방지하시오.",
+      "ja": "湿気を遮断し、不活性ガス/…下で取り扱い保管すること。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P232",
+      "en": "Protect from moisture.",
+      "es": "Proteger de la humedad.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "습기를 방지하시오.",
+      "ja": "湿気を遮断すること。",
+      "notes": null
+    },
+    {
+      "code": "P233",
+      "en": "Keep container tightly closed.",
+      "es": "Mantener el recipiente herméticamente cerrado.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "용기를 단단히 밀폐하시오.",
+      "ja": "容器を密閉しておくこと。",
+      "notes": null
+    },
+    {
+      "code": "P234",
+      "en": "Keep only in original packaging.",
+      "es": "Conservar únicamente en el embalaje original.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "원래의 용기에만 보관하시오.",
+      "ja": "他の容器に移し替えないこと。",
+      "notes": null
+    },
+    {
+      "code": "P235",
+      "en": "Keep cool.",
+      "es": "Mantener en lugar fresco.",
+      "en_part1": null,
+      "es_part1": "Mantener fresco.",
+      "ko": "저온으로 유지하시오.",
+      "ja": "涼しいところに置くこと。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P236",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "元の容器のままで保存すること：輸送の構成において区分…。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P240",
+      "en": "Ground and bond container and receiving equipment.",
+      "es": "Toma de tierra y enlace equipotencial del recipiente y del equipo receptor.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "용기와 수용설비를 접지하시오.",
+      "ja": "容器を接地しアースを取ること。",
+      "notes": null
+    },
+    {
+      "code": "P241",
+      "en": "Use explosion-proof [electrical/ventilating/lighting/…] equipment.",
+      "es": "Utilizar material [eléctrico/de ventilación/iluminación/…] antideflagrante.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "방폭형 [전기/환기/조명/…]설비를 사용하시오.",
+      "ja": "防爆型の【電気/換気/照明/…】機器を使用すること。",
+      "notes": null
+    },
+    {
+      "code": "P242",
+      "en": "Use non-sparking tools.",
+      "es": "No utilizar herramientas que produzcan chispas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "스파크가 발생하지 않는 도구를 사용하시오.",
+      "ja": "火花を発生させない工具を使用すること。",
+      "notes": null
+    },
+    {
+      "code": "P243",
+      "en": "Take action to prevent static discharges.",
+      "es": "Tomar medidas de precaución contra las descargas electrostáticas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "정전기 방지 조치를 취하시오.",
+      "ja": "静電気放電に対する措置を講ずること。",
+      "notes": null
+    },
+    {
+      "code": "P244",
+      "en": "Keep valves and fittings free from oil and grease.",
+      "es": "Mantener las válvulas y los racores libres de aceite y grasa.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "밸브 및 관이음쇠에 오일과 그리스가 묻지 않도록 하시오.",
+      "ja": "バルブや付属品にはグリースおよび油を使用しないこと。",
+      "notes": null
+    },
+    {
+      "code": "P250",
+      "en": "Do not subject to grinding/shock/friction/… .",
+      "es": "Evitar abrasiones/choques/fricciones/… .",
+      "en_part1": "Do not subject to grinding/shock/friction …",
+      "es_part1": null,
+      "ko": "연마/충격/마찰/…을(를) 가하지 마시오.",
+      "ja": "粉砕/衝撃/摩擦/…のような取り扱いをしないこと。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P251",
+      "en": "Do not pierce or burn, even after use.",
+      "es": "No perforar ni quemar, incluso después de su uso.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "사용 후에도 구멍을 뚫거나 태우지 마시오.",
+      "ja": "使用後を含め、穴を開けたり燃やしたりしないこと。",
+      "notes": null
+    },
+    {
+      "code": "P260",
+      "en": "Do not breathe dust/fume/gas/mist/vapours/spray.",
+      "es": "No respirar el polvo/el humo/el gas/la niebla/los vapores/el aerosol.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "분진/흄/가스/미스트/증기/스프레이를(을) 흡입하지 마시오.",
+      "ja": "粉じん/煙/ガス/ミスト/蒸気/スプレーを吸入しないこと。",
+      "notes": null
+    },
+    {
+      "code": "P261",
+      "en": "Avoid breathing dust/fume/gas/mist/vapours/spray.",
+      "es": "Evitar respirar el polvo/el humo/el gas/la niebla/los vapores/el aerosol.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "분진/흄/가스/미스트/증기/스프레이의 흡입을 피하시오.",
+      "ja": "粉じん/煙/ガス/ミスト/蒸気/スプレーの吸入を避けること。",
+      "notes": null
+    },
+    {
+      "code": "P262",
+      "en": "Do not get in eyes, on skin, or on clothing.",
+      "es": "Evitar el contacto con los ojos, la piel o la ropa.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "눈, 피부, 의류에 묻지 않도록 하시오.",
+      "ja": "眼、皮膚、衣類につけないこと。",
+      "notes": null
+    },
+    {
+      "code": "P263",
+      "en": "Avoid contact during pregnancy and while nursing.",
+      "es": "Evitar todo contacto con la sustancia durante el embarazo y la lactancia.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "임신 및 수유 기간에는 접촉하지 마시오.",
+      "ja": "妊娠中および授乳期中は接触を避けること。",
+      "notes": null
+    },
+    {
+      "code": "P264",
+      "en": "Wash … thoroughly after handling.",
+      "es": "Lavarse … concienzudamente tras la manipulación.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "취급 후에는 …을(를) 철저히 씻으시오.",
+      "ja": "取扱後は手【および…】をよく洗うこと。",
+      "notes": null
+    },
+    {
+      "code": "P264+P265",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "取扱後は手【および…】をよく洗うこと。眼には触らないこと。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P265",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "眼には触らないこと。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P270",
+      "en": "Do not eat, drink or smoke when using this product.",
+      "es": "No comer, beber ni fumar durante su utilización.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "이 제품을 사용할 때에는 먹거나, 마시거나 흡연하지 마시오.",
+      "ja": "この製品を使用する時に、飲食または喫煙をしないこと。",
+      "notes": null
+    },
+    {
+      "code": "P271",
+      "en": "Use only outdoors or in a well-ventilated area.",
+      "es": "Utilizar únicamente en exteriores o en un lugar bien ventilado.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "옥외 또는 환기가 잘 되는 곳에서만 취급하시오.",
+      "ja": "屋外または換気の良い場所でのみ使用すること。",
+      "notes": null
+    },
+    {
+      "code": "P272",
+      "en": "Contaminated work clothing should not be allowed out of the workplace.",
+      "es": "Las prendas de trabajo contaminadas no podrán sacarse del lugar de trabajo.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "작업장 밖으로 오염된 의류를 반출하지 마시오.",
+      "ja": "汚染された作業衣は作業場から出さないこと。",
+      "notes": null
+    },
+    {
+      "code": "P273",
+      "en": "Avoid release to the environment.",
+      "es": "Evitar su liberación al medio ambiente.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "환경으로 배출하지 마시오.",
+      "ja": "環境への放出を避けること。",
+      "notes": null
+    },
+    {
+      "code": "P280",
+      "en": "Wear protective gloves/protective clothing/eye protection/face protection.",
+      "es": "Llevar guantes/prendas/gafas/máscara de protección.",
+      "en_part1": "Wear protective gloves/protective clothing/eye protection/face protection/hearing protection/…",
+      "es_part1": "Llevar guantes/ropa de protección/equipo de protección para los ojos/la cara/los oídos/...",
+      "ko": "보호장갑/보호의/보안경/안면보호구를(을) 착용하시오.",
+      "ja": "保護手袋/保護衣/保護眼鏡/保護面/聴覚保護具/…を着用すること。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P282",
+      "en": "Wear cold insulating gloves and either face shield or eye protection.",
+      "es": "Usar guantes aislantes contra el frío y equipo de protección para la cara o los ojos.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "방한장갑 및 안면 보호구 또는 보안경을 착용하시오.",
+      "ja": "耐寒手袋および保護面または保護眼鏡を着用すること。",
+      "notes": null
+    },
+    {
+      "code": "P283",
+      "en": "Wear fire resistant or flame retardant clothing.",
+      "es": "Llevar ropa resistente al fuego o retardante de las llamas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "방화복 또는 방염복을 입으시오",
+      "ja": "防火服または防炎服を着用すること。",
+      "notes": null
+    },
+    {
+      "code": "P284",
+      "en": "[In case of inadequate ventilation] wear respiratory protection.",
+      "es": "[En caso de ventilación insuficiente,] llevar equipo de protección respiratoria.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "[환기가 잘 되지 않는 경우] 호흡기 보호구를 착용하시오.",
+      "ja": "【換気が不十分な場合】呼吸用保護具を着用すること。",
+      "notes": null
+    },
+    {
+      "code": "P301",
+      "en": "IF SWALLOWED:",
+      "es": "EN CASO DE INGESTIÓN:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "삼켰다면:",
+      "ja": "飲み込んだ場合：",
+      "notes": null
+    },
+    {
+      "code": "P301+P310",
+      "en": "IF SWALLOWED: Immediately call a POISON CENTER/doctor/…",
+      "es": "EN CASO DE INGESTIÓN: Llamar inmediatamente a un CENTRO DE TOXICOLOGĺA/médico/…",
+      "en_part1": null,
+      "es_part1": "EN CASO DE INGESTIÓN: Llamar inmediatamente a un CENTRO DE TOXICOLOGÍA/médico/…",
+      "ko": "삼켰다면: 즉시 의료기관/의사/…의 진찰을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "es: official text contains U+013A 'ĺ' where 'Í' is expected (TOXICOLOGĺA); kept verbatim",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P301+P312",
+      "en": "IF SWALLOWED: Call a POISON CENTRE/doctor/… if you feel unwell.",
+      "es": "EN CASO DE INGESTIÓN: Llamar a un CENTRO DE TOXICOLOGÍA/médico /… si la persona se encuentra mal.",
+      "en_part1": "IF SWALLOWED: Call a POISON CENTER/doctor/… if you feel unwell",
+      "es_part1": null,
+      "ko": "삼켰다면: 불편함을 느끼면 의료기관/의사/…의 진찰을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P301+P316",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "飲み込んだ場合：すぐに救急の医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P301+P317",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "飲み込んだ場合：医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P301+P330+P331",
+      "en": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting.",
+      "es": "EN CASO DE INGESTIÓN: Enjuagar la boca. NO provocar el vómito.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "삼켰다면: 입을 씻어내시오. 토하게 하지 마시오.",
+      "ja": "飲み込んだ場合：口をすすぐこと。無理に吐かせないこと。",
+      "notes": null
+    },
+    {
+      "code": "P302",
+      "en": "IF ON SKIN:",
+      "es": "EN CASO DE CONTACTO CON LA PIEL:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부에 묻으면:",
+      "ja": "皮膚に付着した場合：",
+      "notes": null
+    },
+    {
+      "code": "P302+P317",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "皮膚に付着した場合：医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P302+P334",
+      "en": "IF ON SKIN: Immerse in cool water or wrap in wet bandages.",
+      "es": "EN CASO DE CONTACTO CON LA PIEL: Sumergir en agua fría o envolver en vendas húmedas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부에 묻으면: 차가운 물에 담그시오[또는 젖은 붕대로 감싸시오].",
+      "ja": "皮膚に付着した場合：冷たい水に浸すこと【または湿った包帯で覆うこと】。",
+      "notes": null
+    },
+    {
+      "code": "P302+P352",
+      "en": "IF ON SKIN: Wash with plenty of water/…",
+      "es": "EN CASO DE CONTACTO CON LA PIEL: Lavar con abundante agua/…",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부에 묻으면: 다량의 물/…(으)로 씻으시오.",
+      "ja": "皮膚に付着した場合：多量の水/…で洗うこと。",
+      "notes": null
+    },
+    {
+      "code": "P302+P335+P334",
+      "en": "IF ON SKIN: Brush off loose particles from skin. Immerse in cool water [or wrap in wet bandages].",
+      "es": "EN CASO DE CONTACTO CON LA PIEL: Cepillar las partículas sueltas depositadas en la piel; sumergir en agua fría [o envolver en vendas húmedas].",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부에 묻으면: 피부에 묻은 물질을 털어내시오. 차가운 물에 담그시오[또는 젖은 붕대로 감싸시오].",
+      "ja": "皮膚についた場合：固着していない粒子を皮膚から払いのけ、冷たい水に浸すこと【または湿った包帯で覆うこと】。",
+      "notes": null
+    },
+    {
+      "code": "P302+P361+P354",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "皮膚についた場合：直ちに汚染された衣類をすべて脱ぐこと。すぐに水で数分間洗うこと。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P303",
+      "en": "IF ON SKIN (or hair):",
+      "es": "EN CASO DE CONTACTO CON LA PIEL (o el pelo):",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부(또는 머리카락)에 묻으면:",
+      "ja": "皮膚（または髪）に付着した場合：",
+      "notes": null
+    },
+    {
+      "code": "P303+P361+P353",
+      "en": "IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water [or shower].",
+      "es": "EN CASO DE CONTACTO CON LA PIEL (o el pelo): Quitar inmediatamente toda la ropa contaminada. Enjuagar la piel con agua [o ducharse].",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부(또는 머리카락)에 묻으면: 오염된 모든 의류를 즉시 벗으시오. 피부를 물로 씻으시오[또는 샤워하시오].",
+      "ja": "皮膚（または髪）に付着した場合：直ちに汚染された衣類をすべて脱ぐこと。接触部位を水【またはシャワー】で洗うこと。",
+      "notes": null
+    },
+    {
+      "code": "P304",
+      "en": "IF INHALED:",
+      "es": "EN CASO DE INHALACIÓN:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "흡입하면:",
+      "ja": "吸入した場合：",
+      "notes": null
+    },
+    {
+      "code": "P304+P312",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "흡입하면: 불편함을 느끼면 의료기관/의사/…의 진찰을 받으시오.",
+      "ja": null,
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P304+P317",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "吸入した場合：医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P304+P340",
+      "en": "IF INHALED: Remove person to fresh air and keep comfortable for breathing.",
+      "es": "EN CASO DE INHALACIÓN: Transportar a la persona al aire libre y mantenerla en una posición que le facilite la respiración.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "흡입하면: 신선한 공기가 있는 곳으로 옮기고 호흡하기 쉬운 자세로 안정을 취하시오.",
+      "ja": "吸入した場合：空気の新鮮な場所に移し、呼吸しやすい姿勢で休息させること。",
+      "notes": null
+    },
+    {
+      "code": "P305",
+      "en": "IF IN EYES:",
+      "es": "EN CASO DE CONTACTO CON LOS OJOS:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "눈에 묻으면:",
+      "ja": "眼に入った場合：",
+      "notes": null
+    },
+    {
+      "code": "P305+P351+P338",
+      "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+      "es": "EN CASO DE CONTACTO CON LOS OJOS: Enjuagar con agua cuidadosamente durante varios minutos. Quitar las lentes de contacto cuando estén presentes y pueda hacerse con facilidad. Proseguir con el lavado.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "눈에 묻으면: 몇 분간 물로 조심해서 씻으시오. 가능하면 콘택트렌즈를 제거하시오. 계속 씻으시오.",
+      "ja": "眼に入った場合：水で数分間注意深く洗うこと。コンタクトレンズを着用していて容易に外せる場合は外すこと。その後も洗浄を続けること。",
+      "notes": null
+    },
+    {
+      "code": "P305+P354+P338",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "眼に入った場合：すぐに水で数分間洗うこと。コンタクトレンズを着用していて容易に外せる場合は外すこと。その後も洗浄を続けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P306",
+      "en": "IF ON CLOTHING:",
+      "es": "EN CASO DE CONTACTO CON LA ROPA:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "의류에 묻으면:",
+      "ja": "衣類にかかった場合：",
+      "notes": null
+    },
+    {
+      "code": "P306+P360",
+      "en": "IF ON CLOTHING: rinse immediately contaminated clothing and skin with plenty of water before removing clothes.",
+      "es": "EN CASO DE CONTACTO CON LA ROPA: Aclarar inmediatamente con agua abundante las prendas y la piel contaminadas antes de quitarse la ropa.",
+      "en_part1": "IF ON CLOTHING: Rinse immediately contaminated clothing and skin with plenty of water before removing clothes.",
+      "es_part1": "EN CASO DE CONTACTO CON LA ROPA: aclarar inmediatamente con agua abundante las prendas y la piel contaminadas antes de quitarse la ropa.",
+      "ko": "의류에 묻으면: 의류를 벗기 전에 오염된 의류 및 피부를 다량의 물로 즉시 씻어내시오.",
+      "ja": "衣類にかかった場合：服を脱ぐ前に、直ちに汚染された衣類及び皮膚を多量の水で洗うこと。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P308",
+      "en": "IF exposed or concerned:",
+      "es": "EN CASO DE exposición manifiesta o presunta:",
+      "en_part1": null,
+      "es_part1": "EN CASO DE exposición manifiesta o presunta",
+      "ko": "노출되거나 노출이 우려되면:",
+      "ja": "ばく露またはその懸念がある場合：",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P308+P311",
+      "en": "IF exposed or concerned: Call a POISON CENTER/doctor/…",
+      "es": "EN CASO DE exposición manifiesta o presunta: Llamar a un CENTRO DE TOXICOLOGĺA/médico/…",
+      "en_part1": null,
+      "es_part1": "EN CASO DE exposición manifiesta o presunta: Llamar a un CENTRO DE TOXICOLOGÍA/médico/…",
+      "ko": "노출되거나 노출이 우려되면: 의료기관/의사/…의 진찰을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "es: official text contains U+013A 'ĺ' where 'Í' is expected (TOXICOLOGĺA); kept verbatim",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P308+P313",
+      "en": "IF exposed or concerned: Get medical advice/attention.",
+      "es": "EN CASO DE exposición manifiesta o presunta: Consultar a un médico.",
+      "en_part1": null,
+      "es_part1": "EN CASO DE exposición manifiesta o presunta: consultar a un médico.",
+      "ko": "노출되거나 노출이 우려되면: 의학적인 조치/조언을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P308+P316",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "ばく露またはその懸念がある場合：すぐに救急の医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P310",
+      "en": "Immediately call a POISON CENTER/doctor/…",
+      "es": "Llamar inmediatamente a un CENTRO DE TOXICOLOGĺA/médico/…",
+      "en_part1": null,
+      "es_part1": "Llamar inmediatamente a un CENTRO DE TOXICOLOGÍA/médico/…",
+      "ko": "즉시 의료기관/의사/…의 진찰을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "es: official text contains U+013A 'ĺ' where 'Í' is expected (TOXICOLOGĺA); kept verbatim",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P311",
+      "en": "Call a POISON CENTER/doctor/…",
+      "es": "Llamar a un CENTRO DE TOXICOLOGĺA/médico/…",
+      "en_part1": null,
+      "es_part1": "Llamar a un CENTRO DE TOXICOLOGÍA/médico/…",
+      "ko": "의료기관/의사/…의 진찰을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "es: official text contains U+013A 'ĺ' where 'Í' is expected (TOXICOLOGĺA); kept verbatim",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P312",
+      "en": "Call a POISON CENTRE/doctor/… if you feel unwell.",
+      "es": "Llamar a un CENTRO DE TOXICOLOGÍA/médico/… si la persona se encuentra mal.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "불편함을 느끼면 의료기관/의사/…의 진찰을 받으시오.",
+      "ja": null,
+      "notes": [
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P313",
+      "en": "Get medical advice/attention.",
+      "es": "Consultar a un médico.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "의학적인 조치/조언을 받으시오.",
+      "ja": null,
+      "notes": [
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P314",
+      "en": "Get medical advice/attention if you feel unwell.",
+      "es": "Consultar a un médico en caso de malestar.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "불편함을 느끼면 의학적인 조치/조언을 받으시오.",
+      "ja": null,
+      "notes": [
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P315",
+      "en": "Get immediate medical advice/attention.",
+      "es": "Consultar a un médico inmediatamente.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "즉시 의학적인 조치/조언을 받으시오.",
+      "ja": null,
+      "notes": [
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P316",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "すぐに救急の医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P317",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P318",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "ばく露またはその懸念がある場合は、医学的助言を求めること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P319",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "気分が悪い時は、医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P320",
+      "en": "Specific treatment is urgent (see … on this label).",
+      "es": "Se necesita urgentemente un tratamiento específico (ver … en esta etiqueta).",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "긴급히 …처치를 하시오.",
+      "ja": "特別な処置が緊急に必要である（このラベルの…を見よ）。",
+      "notes": null
+    },
+    {
+      "code": "P321",
+      "en": "Specific treatment (see … on this label).",
+      "es": "Se necesita un tratamiento específico (ver … en esta etiqueta).",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "…처치를 하시오.",
+      "ja": "特別な処置が必要である（このラベルの…を見よ）。",
+      "notes": null
+    },
+    {
+      "code": "P330",
+      "en": "Rinse mouth.",
+      "es": "Enjuagarse la boca.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "입을 씻어내시오.",
+      "ja": "口をすすぐこと。",
+      "notes": null
+    },
+    {
+      "code": "P331",
+      "en": "Do NOT induce vomiting.",
+      "es": "NO provocar el vómito.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "토하게 하지 마시오.",
+      "ja": "無理に吐かせないこと。",
+      "notes": null
+    },
+    {
+      "code": "P332",
+      "en": "If skin irritation occurs:",
+      "es": "En caso de irritación cutánea:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부 자극이 나타나면:",
+      "ja": "皮膚刺激が生じた場合：",
+      "notes": null
+    },
+    {
+      "code": "P332+P313",
+      "en": "If skin irritation occurs: Get medical advice/attention.",
+      "es": "En caso de irritación cutánea: Consultar a un médico.",
+      "en_part1": null,
+      "es_part1": "En caso de irritación cutánea: consultar a un médico.",
+      "ko": "피부 자극이 나타나면: 의학적인 조치/조언을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P332+P317",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "皮膚刺激が生じた場合：医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P333",
+      "en": "If skin irritation or rash occurs:",
+      "es": "En caso de irritación o erupción cutánea:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부 자극 또는 홍반이 나타나면:",
+      "ja": "皮膚刺激または発疹が生じた場合：",
+      "notes": null
+    },
+    {
+      "code": "P333+P313",
+      "en": "If skin irritation or rash occurs: Get medical advice/attention.",
+      "es": "En caso de irritación o erupción cutánea: Consultar a un médico.",
+      "en_part1": null,
+      "es_part1": "En caso de irritación o erupción cutánea: consultar a un médico.",
+      "ko": "피부 자극 또는 홍반이 나타나면: 의학적인 조치/조언을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P333+P317",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "皮膚刺激または発疹が生じた場合：医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P334",
+      "en": "Immerse in cool water [or wrap in wet bandages].",
+      "es": "Sumergir en agua fría [o envolver en vendas húmedas].",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "차가운 물에 담그시오[또는 젖은 붕대로 감싸시오].",
+      "ja": "冷たい水に浸すこと【または湿った包帯で覆うこと】。",
+      "notes": null
+    },
+    {
+      "code": "P335",
+      "en": "Brush off loose particles from skin.",
+      "es": "Sacudir las partículas que se hayan depositado en la piel.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부에 묻은 물질을 털어내시오.",
+      "ja": "固着していない粒子を皮膚から払いのけること。",
+      "notes": null
+    },
+    {
+      "code": "P336",
+      "en": "Thaw frosted parts with lukewarm water. Do no rub affected area.",
+      "es": "Descongelar las partes heladas con agua tibia. No frotar la zona afectada.",
+      "en_part1": "Thaw frosted parts with lukewarm water. Do not rub affected area.",
+      "es_part1": null,
+      "ko": "미지근한 물로 언 부분을 녹이시오. 손상된 부위를 문지르지 마시오.",
+      "ja": "凍った部分をすぐにぬるま湯でとかすこと。受傷部はこすらないこと。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P336+P315",
+      "en": "Thaw frosted parts with lukewarm water. Do not rub affected area. Get immediate medical advice/attention.",
+      "es": "Descongelar las partes congeladas con agua tibia. No frotar la parte afectada. Buscar asistencia médica inmediata.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "미지근한 물로 언 부분을 녹이시오. 손상된 부위를 문지르지 마시오. 즉시 의학적인 조치/조언을 받으시오.",
+      "ja": null,
+      "notes": [
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P336+P317",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "凍った部分をすぐにぬるま湯でとかすこと。受傷部はこすらないこと。医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P337",
+      "en": "If eye irritation persists:",
+      "es": "Si persiste la irritación ocular:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "눈에 자극이 지속되면:",
+      "ja": "眼の刺激が続く場合：",
+      "notes": null
+    },
+    {
+      "code": "P337+P313",
+      "en": "If eye irritation persists: Get medical advice/attention.",
+      "es": "Si persiste la irritación ocular: Consultar a un médico.",
+      "en_part1": null,
+      "es_part1": "Si persiste la irritación ocular: consultar a un médico.",
+      "ko": "눈에 자극이 지속되면: 의학적인 조치/조언을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P337+P317",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "眼の刺激が続く場合：医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P338",
+      "en": "Remove contact lenses, if present and easy to do. Continue rinsing.",
+      "es": "Quitar las lentes de contacto, si lleva y resulta fácil. Seguir aclarando.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "가능하면 콘택트렌즈를 제거하시오. 계속 씻으시오.",
+      "ja": "コンタクトレンズを着用していて容易に外せる場合は外すこと。その後も洗浄を続けること。",
+      "notes": null
+    },
+    {
+      "code": "P340",
+      "en": "Remove person to fresh air and keep comfortable for breathing.",
+      "es": "Transportar a la persona al aire libre y mantenerla en una posición que le facilite la respiración.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "신선한 공기가 있는 곳으로 옮기고 호흡하기 쉬운 자세로 안정을 취하시오.",
+      "ja": "空気の新鮮な場所に移し、呼吸しやすい姿勢で休息させること。",
+      "notes": null
+    },
+    {
+      "code": "P342",
+      "en": "If experiencing respiratory symptoms:",
+      "es": "En caso de síntomas respiratorios:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "호흡기 증상이 나타나면:",
+      "ja": "呼吸に関する症状が出た場合：",
+      "notes": null
+    },
+    {
+      "code": "P342+P311",
+      "en": "If experiencing respiratory symptoms: Call a POISON CENTER/doctor/…",
+      "es": "En caso de síntomas respiratorios: Llamar a un CENTRO DE TOXICOLOGĺA/médico/…",
+      "en_part1": null,
+      "es_part1": "En caso de síntomas respiratorios: Llamar a un CENTRO DE TOXICOLOGÍA/médico/…",
+      "ko": "호흡기 증상이 나타나면: 의료기관/의사/…의 진찰을 받으시오.",
+      "ja": null,
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1",
+        "es: official text contains U+013A 'ĺ' where 'Í' is expected (TOXICOLOGĺA); kept verbatim",
+        "ja: code not in GHS Rev.9 JA Annex 3 tables"
+      ]
+    },
+    {
+      "code": "P342+P316",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "呼吸に関する症状が出た場合：すぐに救急の医療処置を受けること。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P351",
+      "en": "Rinse cautiously with water for several minutes.",
+      "es": "Aclarar cuidadosamente con agua durante varios minutos.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "몇 분간 물로 조심해서 씻으시오.",
+      "ja": "水で数分間注意深く洗うこと。",
+      "notes": null
+    },
+    {
+      "code": "P352",
+      "en": "Wash with plenty of water/…",
+      "es": "Lavar con abundante agua/…",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "다량의 물/…(으)로 씻으시오.",
+      "ja": "多量の水/…で洗うこと",
+      "notes": null
+    },
+    {
+      "code": "P353",
+      "en": "Rinse skin with water [or shower].",
+      "es": "Enjuagar la piel con agua [o ducharse].",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "피부를 물로 씻으시오[또는 샤워하시오].",
+      "ja": "接触部位を水【またはシャワー】で洗うこと。",
+      "notes": null
+    },
+    {
+      "code": "P354",
+      "en": null,
+      "es": null,
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "すぐに水で数分間洗うこと。",
+      "notes": [
+        "not in EU CLP Annex IV",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    },
+    {
+      "code": "P360",
+      "en": "Rinse immediately contaminated clothing and skin with plenty of water before removing clothes.",
+      "es": "Aclarar inmediatamente con agua abundante las prendas y la piel contaminadas antes de quitarse la ropa.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "의류를 벗기 전에 오염된 의류 및 피부를 다량의 물로 즉시 씻어내시오.",
+      "ja": "服を脱ぐ前に、直ちに汚染された衣類及び皮膚を多量の水で洗うこと。",
+      "notes": null
+    },
+    {
+      "code": "P361",
+      "en": "Take off immediately all contaminated clothing.",
+      "es": "Quitar inmediatamente todas las prendas contaminadas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "오염된 모든 의류를 즉시 벗으시오.",
+      "ja": "汚染された衣類を直ちにすべて脱ぐこと。",
+      "notes": null
+    },
+    {
+      "code": "P361+P364",
+      "en": "Take off immediately all contaminated clothing and wash it before reuse.",
+      "es": "Quitar inmediatamente todas las prendas contaminadas y lavarlas antes de volver a usarlas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "오염된 모든 의류를 즉시 벗고 다시 사용 전 세척하시오.",
+      "ja": "汚染された衣類を直ちにすべて脱ぎ、再使用する場合には洗濯をすること。",
+      "notes": null
+    },
+    {
+      "code": "P362",
+      "en": "Take off contaminated clothing.",
+      "es": "Quitar las prendas contaminadas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "오염된 의류를 벗으시오.",
+      "ja": "汚染された衣類を脱ぐこと。",
+      "notes": null
+    },
+    {
+      "code": "P362+P364",
+      "en": "Take off contaminated clothing and wash it before reuse.",
+      "es": "Quitar las prendas contaminadas y lavarlas antes de volver a usarlas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "오염된 의류를 벗고 다시 사용 전 세척하시오.",
+      "ja": "汚染された衣類を脱ぎ、再使用する場合には洗濯をすること。",
+      "notes": null
+    },
+    {
+      "code": "P363",
+      "en": "Wash contaminated clothing before reuse.",
+      "es": "Lavar las prendas contaminadas antes de volver a usarlas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "다시 사용 전 오염된 의류를 세척하시오.",
+      "ja": "汚染された衣類を再使用する場合には洗濯をすること。",
+      "notes": null
+    },
+    {
+      "code": "P364",
+      "en": "And wash it before reuse.",
+      "es": "Y lavarlas antes de volver a usarlas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "다시 사용 전 세척하시오.",
+      "ja": "そして再使用する場合には洗濯をすること。",
+      "notes": null
+    },
+    {
+      "code": "P370",
+      "en": "In case of fire:",
+      "es": "En caso de incendio:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "화재 시:",
+      "ja": "火災の場合：",
+      "notes": null
+    },
+    {
+      "code": "P370+P376",
+      "en": "In case of fire: Stop leak if safe to do so.",
+      "es": "En caso de incendio: Detener la fuga, si no hay peligro en hacerlo.",
+      "en_part1": null,
+      "es_part1": "En caso de incendio: detener la fuga, si no hay peligro en hacerlo.",
+      "ko": "화재 시: 안전하게 처리하는 것이 가능하면 누출을 막으시오.",
+      "ja": "火災の場合：安全に対処できるならば漏洩を止めること。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P370+P378",
+      "en": "In case of fire: Use… to extinguish.",
+      "es": "En caso de incendio: Utilizar… para la extinción.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "화재 시: 불을 끄기 위해 …을(를) 사용하시오.",
+      "ja": "火災の場合：消火するために…を使用すること。",
+      "notes": null
+    },
+    {
+      "code": "P370+P380+P375",
+      "en": "In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion.",
+      "es": "En caso de incendio: Evacuar la zona. Luchar contra el incendio a distancia, dado el riesgo de explosión.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "화재 시: 주변 지역의 사람을 대피시키시오. 폭발의 위험이 있으므로 거리를 유지하면서 불을 끄시오.",
+      "ja": "火災の場合：区域より退避させ、爆発の危険性があるため、離れた距離から消火すること。",
+      "notes": null
+    },
+    {
+      "code": "P370+P372+P380+P373",
+      "en": "In case of fire: Explosion risk. Evacuate area. DO NOT fight fire when fire reaches explosives.",
+      "es": "En caso de incendio: Riesgo de explosión. Evacuar la zona. NO combatir el incendio cuando este afecte a la carga.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "화재 시: 폭발 위험성이 있음. 주변 지역의 사람을 대피시키시오. 화염이 폭발성 물질에 도달하면 불을 끄려하지 마시오.",
+      "ja": "火災の場合：爆発する危険性あり。区域より退避させること。炎が爆発物に届いたら消火活動をしないこと。",
+      "notes": null
+    },
+    {
+      "code": "P370+P380+P375+[P378]",
+      "en": "In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion. [Use … to extinguish].",
+      "es": "En caso de incendio: Evacuar la zona. Combatir el incendio a distancia, debido al riesgo de explosión. [Utilizar … en la extinción].",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "화재 시: 주변 지역의 사람을 대피시키시오. 폭발의 위험이 있으므로 거리를 유지하면서 불을 끄시오. [불을 끄기 위해 …을(를) 사용하시오.]",
+      "ja": "火災の場合：区域より退避させ、爆発の危険性があるため、離れた距離から消火すること。【消火するために…を使用すること。】",
+      "notes": null
+    },
+    {
+      "code": "P371",
+      "en": "In case of major fire and large quantities:",
+      "es": "En caso de incendio importante y en grandes cantidades:",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "대형 화재 시:",
+      "ja": "大火災の場合で大量にある場合：",
+      "notes": null
+    },
+    {
+      "code": "P371+P380+P375",
+      "en": "In case of major fire and large quantities: Evacuate area. Fight fire remotely due to the risk of explosion.",
+      "es": "En caso de incendio importante y en grandes cantidades: Evacuar la zona. Luchar contra el incendio a distancia, dado el riesgo de explosión.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "대형 화재 시: 주변 지역의 사람을 대피시키시오. 폭발의 위험이 있으므로 거리를 유지하면서 불을 끄시오.",
+      "ja": "大火災の場合で大量にある場合：区域より退避させ、爆発の危険性があるため、離れた距離から消火すること。",
+      "notes": null
+    },
+    {
+      "code": "P372",
+      "en": "Explosion risk.",
+      "es": "Riesgo de explosión.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "폭발 위험성이 있음",
+      "ja": "爆発する危険性あり。",
+      "notes": null
+    },
+    {
+      "code": "P373",
+      "en": "DO NOT fight fire when fire reaches explosives.",
+      "es": "NO luchar contra el incendio cuando el fuego llega a los explosivos.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "화염이 폭발성 물질에 도달하면 불을 끄려 하지 마시오.",
+      "ja": "炎が爆発物に届いたら消火活動をしないこと。",
+      "notes": null
+    },
+    {
+      "code": "P375",
+      "en": "Fight fire remotely due to the risk of explosion.",
+      "es": "Luchar contra el incendio a distancia, dado el riesgo de explosión.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "폭발의 위험이 있으므로 거리를 유지하면서 불을 끄시오.",
+      "ja": "爆発の危険性があるため、離れた距離から消火すること。",
+      "notes": null
+    },
+    {
+      "code": "P376",
+      "en": "Stop leak if safe to do so.",
+      "es": "Detener la fuga, si no hay peligro en hacerlo.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "안전하게 처리하는 것이 가능하면 누출을 막으시오.",
+      "ja": "安全に対処できるならば漏洩を止めること。",
+      "notes": null
+    },
+    {
+      "code": "P377",
+      "en": "Leaking gas fire: Do not extinguish, unless leak can be stopped safely.",
+      "es": "Fuga de gas en llamas: No apagar, salvo si la fuga puede detenerse sin peligro.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "가스 누출 화재; 누출을 안전하게 막을 수 없다면, 불을 끄려하지 마시오.",
+      "ja": "漏洩ガス火災の場合：漏えいが安全に停止されない限り消火しないこと。",
+      "notes": null
+    },
+    {
+      "code": "P378",
+      "en": "Use… to extinguish.",
+      "es": "Utilizar… para la extinción.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "불을 끄기 위해 …을(를) 사용하시오.",
+      "ja": "消火するために…を使用すること。",
+      "notes": null
+    },
+    {
+      "code": "P380",
+      "en": "Evacuate area.",
+      "es": "Evacuar la zona.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "주변 지역의 사람을 대피시키시오.",
+      "ja": "区域より退避させること。",
+      "notes": null
+    },
+    {
+      "code": "P381",
+      "en": "In case of leakage, eliminate all ignition sources.",
+      "es": "En caso de fuga, eliminar todas las fuentes de ignición.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "누출 시 모든 점화원을 제거하시오.",
+      "ja": "漏えいした場合、着火源を除去すること。",
+      "notes": null
+    },
+    {
+      "code": "P390",
+      "en": "Absorb spillage to prevent material damage.",
+      "es": "Absorber el vertido para que no dañe otros materiales.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "물질손상을 방지하기 위해 누출물을 흡수시키시오.",
+      "ja": "物的被害を防止するために流出したものを吸収すること",
+      "notes": null
+    },
+    {
+      "code": "P391",
+      "en": "Collect spillage.",
+      "es": "Recoger el vertido.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "누출물을 모으시오.",
+      "ja": "漏出物を回収すること。",
+      "notes": null
+    },
+    {
+      "code": "P401",
+      "en": "Store in accordance with… .",
+      "es": "Almacenar conforme a … .",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "관련 법규에 명시된 내용에 따라 보관하시오.",
+      "ja": "…にしたがって保管すること。",
+      "notes": null
+    },
+    {
+      "code": "P402",
+      "en": "Store in a dry place.",
+      "es": "Almacenar en un lugar seco.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "건조한 장소에 보관하시오.",
+      "ja": "乾燥した場所に保管すること。",
+      "notes": null
+    },
+    {
+      "code": "P402+P404",
+      "en": "Store in a dry place. Store in a closed container.",
+      "es": "Almacenar en un lugar seco. Almacenar en un recipiente cerrado.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "건조한 장소에 보관하시오. 밀폐된 용기에 보관하시오.",
+      "ja": "乾燥した場所または密閉容器に保管すること。",
+      "notes": null
+    },
+    {
+      "code": "P403",
+      "en": "Store in a well-ventilated place.",
+      "es": "Almacenar en un lugar bien ventilado.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "환기가 잘 되는 곳에 보관하시오.",
+      "ja": "換気の良い場所で保管すること。",
+      "notes": null
+    },
+    {
+      "code": "P403+P233",
+      "en": "Store in a well-ventilated place. Keep container tightly closed.",
+      "es": "Almacenar en un lugar bien ventilado. Mantener el recipiente cerrado herméticamente.",
+      "en_part1": null,
+      "es_part1": "Almacenar en un lugar bien ventilado. Mantener el recipiente herméticamente cerrado.",
+      "ko": "환기가 잘 되는 곳에 보관하시오. 용기를 단단히 밀폐하시오.",
+      "ja": "換気の良い場所で保管すること。容器を密閉しておくこと。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P403+P235",
+      "en": "Store in a well-ventilated place. Keep cool.",
+      "es": "Almacenar en un lugar bien ventilado. Mantener en lugar fresco.",
+      "en_part1": null,
+      "es_part1": "Almacenar en un lugar bien ventilado. Mantener fresco.",
+      "ko": "환기가 잘 되는 곳에 보관하시오. 저온으로 유지하시오.",
+      "ja": "換気の良い場所で保管すること。涼しいところに置くこと。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P404",
+      "en": "Store in a closed container.",
+      "es": "Almacenar en un recipiente cerrado.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "밀폐된 용기에 보관하시오.",
+      "ja": "密閉容器に保管すること。",
+      "notes": null
+    },
+    {
+      "code": "P405",
+      "en": "Store locked up.",
+      "es": "Guardar bajo llave.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "잠금장치를 하여 저장하시오.",
+      "ja": "施錠して保管すること。",
+      "notes": null
+    },
+    {
+      "code": "P406",
+      "en": "Store in a corrosion-resistant/… container with a resistant inner liner.",
+      "es": "Almacenar en un recipiente resistente a la corrosión /… en un recipiente con revestimiento interior resistente.",
+      "en_part1": null,
+      "es_part1": "Almacenar en un recipiente resistente a la corrosión/en un recipiente … con revestimiento interior resistente.",
+      "ko": "금속부식성 물질이므로 제조자 또는 행정관청에서 정한 내부식성 용기 등에 보관하시오.",
+      "ja": "耐腐食性/耐腐食性内張りのある…容器に保管すること。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P407",
+      "en": "Maintain air gap between stacks or pallets.",
+      "es": "Dejar un espacio de aire entre las pilas o bandejas.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "적재물 또는 팔레트 사이의 간격을 유지하시오.",
+      "ja": "積荷またはパレット間にすきまをあけること。",
+      "notes": null
+    },
+    {
+      "code": "P410",
+      "en": "Protect from sunlight.",
+      "es": "Proteger de la luz del sol.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "직사광선을 피하시오.",
+      "ja": "日光から遮断すること。",
+      "notes": null
+    },
+    {
+      "code": "P410+P403",
+      "en": "Protect from sunlight. Store in a well-ventilated place.",
+      "es": "Proteger de la luz del sol. Almacenar en un lugar bien ventilado.",
+      "en_part1": null,
+      "es_part1": "Proteger de la luz solar. Almacenar en un lugar bien ventilado.",
+      "ko": "직사광선을 피하시오. 환기가 잘 되는 곳에 보관하시오.",
+      "ja": "日光から遮断し、換気の良い場所で保管すること。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P410+P412",
+      "en": "Protect from sunlight. Do no expose to temperatures exceeding 50 oC/122oF.",
+      "es": "Proteger de la luz del sol. No exponer a temperaturas superiores a 50 oC/122oF.",
+      "en_part1": "Protect from sunlight. Do not expose to temperatures exceeding 50 °C/122 °F.",
+      "es_part1": "Proteger de la luz solar. No exponer a una temperatura superior a 50 °C/122 °F.",
+      "ko": "직사광선을 피하시오. 50℃ 이상의 온도에 노출시키지 마시오.",
+      "ja": "日光から遮断し、50０C 以上の温度にばく露しないこと。",
+      "notes": [
+        "ja: source prints the degree sign as a raised small '０' glyph (5.6 pt) before 'C'; kept verbatim",
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P411",
+      "en": "Store at temperatures not exceeding … oC/…oF.",
+      "es": "Almacenar a temperaturas no superiores a … oC/…oF.",
+      "en_part1": "Store at temperatures not exceeding … °C/… °F.",
+      "es_part1": "Almacenar a una temperatura que no exceda de … °C/…°F.",
+      "ko": "반응성이 높은 물질이므로 보관 시 …℃를 넘지 않도록 유의하시오.",
+      "ja": "…０C 以下の温度で保管すること。",
+      "notes": [
+        "ja: source prints the degree sign as a raised small '０' glyph (5.6 pt) before 'C'; kept verbatim",
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P412",
+      "en": "Do not expose to temperatures exceeding 50 oC/122oF.",
+      "es": "No exponer a temperaturas superiores a 50 oC/122oF.",
+      "en_part1": "Do not expose to temperatures exceeding 50 °C/ 122 °F.",
+      "es_part1": "No exponer a una temperatura superior a 50 °C/122 °F.",
+      "ko": "50℃ 이상의 온도에 노출시키지 마시오.",
+      "ja": "50０C 以上の温度にばく露しないこと。",
+      "notes": [
+        "ja: source prints the degree sign as a raised small '０' glyph (5.6 pt) before 'C'; kept verbatim",
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P413",
+      "en": "Store bulk masses greater than … kg/… lbs at temperatures not exceeding … oC/…oF.",
+      "es": "Almacenar las cantidades a granel superiores a … kg/… lbs a temperaturas no superiores a … oC/…oF.",
+      "en_part1": "Store bulk masses greater than … kg/… lbs at temperatures not exceeding … °C/… °F.",
+      "es_part1": "Almacenar las cantidades a granel de más de … kg/… lbs a una temperatura que no exceda de … °C/… °F.",
+      "ko": "반응성이 높은 물질이므로 …㎏ 이상으로 보관 시 …℃를 넘지 않도록 하시오.",
+      "ja": "…kg 以上の大量品は、…０C 以下の温度で保管すること。",
+      "notes": [
+        "ja: source prints the degree sign as a raised small '０' glyph (5.6 pt) before 'C'; kept verbatim",
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P420",
+      "en": "Store separately.",
+      "es": "Almacenar separadamente.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "격리하여 보관하시오.",
+      "ja": "隔離して保管すること。",
+      "notes": null
+    },
+    {
+      "code": "P501",
+      "en": "Dispose of contents/container to …",
+      "es": "Eliminar el contenido/el recipiente en …",
+      "en_part1": null,
+      "es_part1": "Eliminar el contenido o el recipiente en …",
+      "ko": "폐기물 관련 법령에 따라 내용물/용기를 폐기하시오",
+      "ja": "内容物/容器を…に廃棄すること。",
+      "notes": [
+        "en/es: Annex IV Part 1 wording differs from Part 2; Part 1 given in *_part1"
+      ]
+    },
+    {
+      "code": "P502",
+      "en": "Refer to manufacturer or supplier for information on recovery or recycling.",
+      "es": "Pedir información al fabricante o proveedor sobre la recuperación o el reciclado.",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": "제조자 또는 공급자가 제공한 재생 또는 재활용에 대한 정보를 참조하시오",
+      "ja": "回収またはリサイクルに関する情報について製造者または供給者に問い合わせる。",
+      "notes": null
+    },
+    {
+      "code": "P503",
+      "en": "Refer to manufacturer/ supplier/… for information on disposal/recovery/ recycling",
+      "es": "Pedir información al fabricante/proveedor/… sobre su eliminación/recuperación/reciclado",
+      "en_part1": null,
+      "es_part1": null,
+      "ko": null,
+      "ja": "廃棄/回収/リサイクルに関する情報について製造者/供給者/…に問い合わせる。",
+      "notes": [
+        "en/es: Annex IV Part 2 has no table for this code; text taken from Part 1",
+        "ko: code not listed in 고시 별표 2 제2장"
+      ]
+    }
+  ]
+}

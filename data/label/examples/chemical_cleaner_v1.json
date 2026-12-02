@@ -1,0 +1,10 @@
+{
+  "id": "example-chemical-cleaner",
+  "domain": "chemical_product",
+  "note": "Illustrative record; brand is fictitious. Signal word from the GHS fixed vocabulary.",
+  "face": {"width_mm": 60, "height_mm": 40},
+  "brand": {"ko": "맑음", "en": "Malgeum", "es": "Malgeum", "ja": "マルグム"},
+  "product_type": {"ko": "세정제", "en": "Cleaner", "es": "Limpiador", "ja": "洗浄剤"},
+  "signal_word": "danger",
+  "hazard_statements": {"en": ["H314"], "es": ["H314"]}
+}

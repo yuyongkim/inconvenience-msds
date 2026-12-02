@@ -1,0 +1,11 @@
+{
+  "id": "example-food-snack",
+  "domain": "food",
+  "note": "Illustrative record; brand is fictitious.",
+  "face": {"width_mm": 80, "height_mm": 40},
+  "brand": {"ko": "바다", "en": "Bada", "es": "Bada", "ja": "バダ"},
+  "product_type": {"ko": "과자", "en": "Snack", "es": "Aperitivo", "ja": "菓子"},
+  "contains_allergens": true,
+  "expiry": {"ko": "2027.03.15", "en": "2027-03-15", "es": "15/03/2027", "ja": "2027.03.15"},
+  "allergens": {"ko": ["밀", "대두"], "en": ["Wheat", "Soybeans"]}
+}

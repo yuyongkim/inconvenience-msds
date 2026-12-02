@@ -1,0 +1,117 @@
+{
+  "record": {
+    "id": "example-cosmetic-toner",
+    "domain": "cosmetics",
+    "note": "Illustrative record; brand is fictitious.",
+    "face": {
+      "width_mm": 40,
+      "height_mm": 30
+    },
+    "brand": {
+      "ko": "소라",
+      "en": "Sora",
+      "es": "Sora",
+      "ja": "ソラ"
+    },
+    "product_type": {
+      "ko": "토너",
+      "en": "Toner",
+      "es": "Tónico",
+      "ja": "化粧水"
+    },
+    "ingredients": {
+      "ko": [
+        "정제수",
+        "글리세린",
+        "부틸렌글라이콜",
+        "나이아신아마이드",
+        "1,2-헥산다이올"
+      ],
+      "en": [
+        "Water",
+        "Glycerin",
+        "Butylene Glycol",
+        "Niacinamide",
+        "1,2-Hexanediol"
+      ]
+    }
+  },
+  "spec": "marburg_medium",
+  "fields": [
+    {
+      "record_id": "example-cosmetic-toner",
+      "lang": "ko",
+      "text": "소라 토너",
+      "braille": "⠠⠥⠐⠣⠀⠓⠥⠉⠎",
+      "cells": 9,
+      "lines": [
+        "⠠⠥⠐⠣",
+        "⠓⠥⠉⠎"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "소라 토너",
+      "rule_violations": {},
+      "flags": []
+    },
+    {
+      "record_id": "example-cosmetic-toner",
+      "lang": "en",
+      "text": "Sora Toner",
+      "braille": "⠠⠎⠕⠗⠁⠀⠠⠞⠕⠝⠑⠗",
+      "cells": 12,
+      "lines": [
+        "⠠⠎⠕⠗⠁",
+        "⠠⠞⠕⠝⠑",
+        "⠗"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "decoded": "Sora Toner",
+      "rule_violations": {},
+      "flags": [
+        "word_split:2",
+        "too_many_lines:3>2"
+      ]
+    },
+    {
+      "record_id": "example-cosmetic-toner",
+      "lang": "es",
+      "text": "Tónico Sora",
+      "braille": "⠨⠞⠬⠝⠊⠉⠕⠀⠨⠎⠕⠗⠁",
+      "cells": 13,
+      "lines": [
+        "⠨⠞⠬⠝⠊",
+        "⠉⠕",
+        "⠨⠎⠕⠗⠁"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "decoded": "Tónico Sora",
+      "rule_violations": {},
+      "flags": [
+        "word_split:2",
+        "too_many_lines:3>2"
+      ]
+    },
+    {
+      "record_id": "example-cosmetic-toner",
+      "lang": "ja",
+      "text": "ソラ 化粧水",
+      "braille": "⠺⠑⠀⠫⠈⠺⠒⠹⠃",
+      "cells": 9,
+      "lines": [
+        "⠺⠑",
+        "⠫⠈⠺⠒⠹⠃"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "decoded": "そら けしょーすい",
+      "rule_violations": {},
+      "flags": [
+        "kanji_reading_unverified:化粧水=けしょーすい",
+        "overflow:6>5"
+      ]
+    }
+  ]
+}

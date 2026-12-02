@@ -1,0 +1,38 @@
+{
+  "notes": "How a label's on-pack braille field (tier 1) is composed from structured fields, per domain and language. Placeholders are filled from the record; an empty placeholder and the space before it are dropped. Tier 2 (the full list) is never put on the pack in braille here: it goes to the marker/QR route of Paper 4. Fixed words below are official vocabulary only (GHS signal words); anything else comes from the record.",
+  "basis": {
+    "es": "Spain draft royal decree TRIS 2026/0295/ES Art. 3.2: 'Tipo de producto y marca comercial'; allergens marked 'a/i'; food adds the date.",
+    "ko": "MFDS 「화장품의 점자 표시 등에 대한 가이드라인」 (2026-10-20): 제품명, 일부만 표시 가능.",
+    "eu_drug": "Directive 2001/83/EC Art. 56a: name of the medicinal product in braille (strength where relevant, per Commission guidance)."
+  },
+  "domains": {
+    "cosmetics": {
+      "tier1": {"ko": "{brand} {product_type}", "en": "{brand} {product_type}", "es": "{product_type} {brand}", "ja": "{brand} {product_type}"},
+      "tier2_field": "ingredients"
+    },
+    "food": {
+      "tier1": {"ko": "{product_type} {brand} {expiry}", "en": "{product_type} {brand} {expiry}", "es": "{product_type} {brand}{allergen_mark} {expiry}", "ja": "{product_type} {brand} {expiry}"},
+      "tier2_field": "allergens"
+    },
+    "chemical_product": {
+      "tier1": {"ko": "{product_type} {brand} {signal_word}", "en": "{product_type} {brand} {signal_word}", "es": "{product_type} {brand} {signal_word}", "ja": "{product_type} {brand} {signal_word}"},
+      "tier2_field": "hazard_statements",
+      "tactile_warning": "CLP Annex II 3.2 / ISO 11683 tactile triangle applies to consumer products with the listed hazard classes; it is a raised triangle, not braille."
+    },
+    "drug": {
+      "tier1": {"ko": "{name} {strength}", "en": "{name} {strength}", "es": "{name} {strength}", "ja": "{name} {strength}"},
+      "tier2_field": "ingredients"
+    },
+    "packaging": {
+      "tier1": {"ko": "{material}", "en": "{material}", "es": "{material}", "ja": "{material}"},
+      "tier2_field": null
+    }
+  },
+  "fixed": {
+    "allergen_mark": {"es": " a/i"},
+    "signal_word": {
+      "danger": {"ko": "위험", "en": "Danger", "es": "Peligro", "ja": "危険"},
+      "warning": {"ko": "경고", "en": "Warning", "es": "Atención", "ja": "警告"}
+    }
+  }
+}

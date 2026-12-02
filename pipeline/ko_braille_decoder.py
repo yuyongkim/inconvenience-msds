@@ -19,6 +19,7 @@ from pipeline.ko_braille import (
     KO_NUMBER_INDICATOR,
     KO_DIGIT_BRAILLE,
     KO_PUNCT_BRAILLE,
+    KO_THOUSANDS_SEPARATOR,
     CHOSUNG_LIST,
     JUNGSUNG_LIST,
     JONGSUNG_LIST,
@@ -75,7 +76,10 @@ _QUESTION_CELL = KO_PUNCT_BRAILLE["?"]
 _IMPOSSIBLE_SYLLABLES = {("ㄹ", "ㅢ")}
 # 로마자 구간 안의 부호. 같은 점형을 여럿이 나눠 쓸 때(⠦ = 물음표·큰따옴표)는
 # 로마자 사이에 실제로 나오는 쪽을 고른다.
-_ROMAN_PUNCT = {KO_PUNCT_BRAILLE[ch]: ch for ch in ("'", "?", ".", ",", ":", ";", "-")}
+_ROMAN_PUNCT = {KO_PUNCT_BRAILLE[ch]: ch for ch in ("'", "?", ".", ",", ":", ";", "-", "/")}
+# 제51항 빗금은 앞뒤를 붙여 쓴다. 온점·물음표 바로 뒤에 빗금이 붙는 일은 없으므로,
+# ⠲⠸⠌ 의 ⠲는 '잎/줄기'의 종성 ㅍ이다.
+_SLASH = KO_PUNCT_BRAILLE["/"]
 # 종성 ㅌ(⠦)은 물음표·큰따옴표와, 종성 ㅍ(⠲)과 겹받침 ㄿ(⠂⠲)의 끝 칸은 온점과
 # 같은 칸이다. 국어에서 그 받침을 쓰는 음절은 아래가 사실상 전부다.
 _JONG_P_SYLLABLES = frozenset("갚겊깊높늪덮릎섶숲앞엎옆잎짚") | {"읊"}
@@ -171,6 +175,8 @@ def _jong_reading_preferred(chars: list[str], start: int, punct: str, length: in
     if punct not in _SPACE_AFTER_PUNCT:
         return False
     after = start + length
+    if "".join(chars[after:after + len(_SLASH)]) == _SLASH:
+        return True
     if _at_boundary(chars, after):
         # 뒤가 비어 있으면 문장을 끝낸 부호로 읽는다. "앞 뒤"의 ⠲과 "…금지."의
         # ⠲은 여기서 갈리지 않지만, MSDS 문장은 압도적으로 부호 쪽이다.
@@ -757,10 +763,16 @@ def _decode_number(chars: list[str], start: int, *, paren_depth: int = 0) -> tup
             i += 1
             continue
 
+        # 제47항 [다만] 자릿점 ⠂ — 숫자 사이에서만 쉼표로 읽는다.
+        if ch == KO_THOUSANDS_SEPARATOR and i + 1 < len(chars) and chars[i + 1] in _BRAILLE_TO_DIGIT:
+            out.append(",")
+            i += 1
+            continue
+
         punct_choice = _prefer_punctuation(chars, i, paren_depth=paren_depth)
         if punct_choice is not None:
             punct, punct_len = punct_choice
-            if punct in {".", ",", "-", ":", ";", "/"}:
+            if punct in {".", ",", "-", ":", ";", "/", "·"}:
                 out.append(punct)
                 i += punct_len
                 continue

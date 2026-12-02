@@ -1,0 +1,117 @@
+{
+  "record": {
+    "id": "example-food-snack",
+    "domain": "food",
+    "note": "Illustrative record; brand is fictitious.",
+    "face": {
+      "width_mm": 80,
+      "height_mm": 40
+    },
+    "brand": {
+      "ko": "바다",
+      "en": "Bada",
+      "es": "Bada",
+      "ja": "バダ"
+    },
+    "product_type": {
+      "ko": "과자",
+      "en": "Snack",
+      "es": "Aperitivo",
+      "ja": "菓子"
+    },
+    "contains_allergens": true,
+    "expiry": {
+      "ko": "2027.03.15",
+      "en": "2027-03-15",
+      "es": "15/03/2027",
+      "ja": "2027.03.15"
+    },
+    "allergens": {
+      "ko": [
+        "밀",
+        "대두"
+      ],
+      "en": [
+        "Wheat",
+        "Soybeans"
+      ]
+    }
+  },
+  "spec": "marburg_medium",
+  "fields": [
+    {
+      "record_id": "example-food-snack",
+      "lang": "ko",
+      "text": "과자 바다 2027.03.15",
+      "braille": "⠈⠧⠨⠀⠘⠊⠀⠼⠃⠚⠃⠛⠲⠚⠉⠲⠁⠑",
+      "cells": 18,
+      "lines": [
+        "⠈⠧⠨⠀⠘⠊",
+        "⠼⠃⠚⠃⠛⠲⠚⠉⠲⠁⠑"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "과자 바다 2027.03.15",
+      "rule_violations": {},
+      "flags": []
+    },
+    {
+      "record_id": "example-food-snack",
+      "lang": "en",
+      "text": "Snack Bada 2027-03-15",
+      "braille": "⠠⠎⠝⠁⠉⠅⠀⠠⠃⠁⠙⠁⠀⠼⠃⠚⠃⠛⠤⠼⠚⠉⠤⠼⠁⠑",
+      "cells": 26,
+      "lines": [
+        "⠠⠎⠝⠁⠉⠅⠀⠠⠃⠁⠙⠁",
+        "⠼⠃⠚⠃⠛⠤⠼⠚⠉⠤",
+        "⠼⠁⠑"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "Snack Bada 2027-03-15",
+      "rule_violations": {},
+      "flags": [
+        "word_split:2"
+      ]
+    },
+    {
+      "record_id": "example-food-snack",
+      "lang": "es",
+      "text": "Aperitivo Bada a/i 15/03/2027",
+      "braille": "⠨⠁⠏⠑⠗⠊⠞⠊⠧⠕⠀⠨⠃⠁⠙⠁⠀⠁⠠⠂⠊⠀⠼⠁⠑⠠⠂⠼⠚⠉⠠⠂⠼⠃⠚⠃⠛",
+      "cells": 37,
+      "lines": [
+        "⠨⠁⠏⠑⠗⠊⠞⠊⠧⠕",
+        "⠨⠃⠁⠙⠁⠀⠁⠠⠂⠊",
+        "⠼⠁⠑⠠⠂⠼⠚⠉⠠⠂",
+        "⠼⠃⠚⠃⠛"
+      ],
+      "fits": false,
+      "roundtrip_ok": true,
+      "decoded": "Aperitivo Bada a/i 15/03/2027",
+      "rule_violations": {},
+      "flags": [
+        "word_split:2",
+        "too_many_lines:4>3"
+      ]
+    },
+    {
+      "record_id": "example-food-snack",
+      "lang": "ja",
+      "text": "菓子 バダ 2027.03.15",
+      "braille": "⠡⠳⠀⠐⠥⠐⠕⠀⠼⠃⠚⠃⠛⠂⠚⠉⠂⠁⠑",
+      "cells": 19,
+      "lines": [
+        "⠡⠳⠀⠐⠥⠐⠕",
+        "⠼⠃⠚⠃⠛⠂⠚⠉⠂⠁⠑"
+      ],
+      "fits": true,
+      "roundtrip_ok": true,
+      "decoded": "かし ばだ 2027.03.15",
+      "rule_violations": {},
+      "flags": [
+        "kanji_reading_unverified:菓子=かし"
+      ]
+    }
+  ]
+}
