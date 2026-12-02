@@ -1,6 +1,6 @@
-"""Fig. 1: the label pipeline (compose, encode, layout, validate, export) and the benchmark path.
+"""The label pipeline (compose, encode, layout, validate, export) and the benchmark path.
 
-    python paper6_DRAT/figures/src/fig1_pipeline.py
+    python paper6_DRAT/figures/src/fig_pipeline.py
 """
 
 from __future__ import annotations
@@ -77,7 +77,7 @@ def main() -> None:
             fontsize=style.FONT_SIZE, ha="left", va="top")
     arrow(ax, (bx0 + bw / 2, ty + th), (xs[2] + w / 2, y))
     arrow(ax, (bx0 + 2.5 * bw + 3, ty + th), (xs[4] + w / 2, y))
-    style.save(fig, "Fig1_pipeline")
+    style.save(fig, "pipeline")
 
 
 if __name__ == "__main__":

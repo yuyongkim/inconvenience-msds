@@ -3,12 +3,14 @@
     PYTHONIOENCODING=utf-8 python paper6_DRAT/figures/src/build_all.py
 """
 
-import fig1_pipeline
-import fig2_face_example
-import fig3_fit_rates
-import fig4_failure_buckets
+import fig_face_example
+import fig_failure_buckets
+import fig_fit_rates
+import fig_pipeline
+import fig_policy
+import fig_term_lengths
 
-FIGURES = [fig1_pipeline, fig2_face_example, fig3_fit_rates, fig4_failure_buckets]
+FIGURES = [fig_policy, fig_pipeline, fig_face_example, fig_term_lengths, fig_fit_rates, fig_failure_buckets]
 
 if __name__ == "__main__":
     for module in FIGURES:

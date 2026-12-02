@@ -1,0 +1,18 @@
+{
+  "note": "Fig. 1 data: Table 1 of the manuscript coded by instrument. Rows and columns follow Table 1 (src/draft_en_src_v7.md); fig_policy.py stops if the jurisdictions differ. level: mandatory > on_request > encouraged > voluntary > none. flags: draft = proposal not adopted; directed = a statute directs regulators to require it; tactile = a tactile mark, not braille; eu = through the EU rule; states = five US states, pharmacy labels.",
+  "columns": ["Medicines", "Cosmetics", "Food", "Household chemicals"],
+  "rows": [
+    {"jurisdiction": "Korea",                  "cells": [["mandatory", []], ["voluntary", []], ["voluntary", []], ["none", []]]},
+    {"jurisdiction": "EU",                     "cells": [["mandatory", []], ["none", []], ["none", []], ["mandatory", ["tactile"]]]},
+    {"jurisdiction": "Spain",                  "cells": [["mandatory", ["eu"]], ["on_request", ["draft"]], ["on_request", ["draft"]], ["on_request", ["draft"]]]},
+    {"jurisdiction": "United Kingdom",         "cells": [["mandatory", []], ["none", []], ["none", []], ["none", []]]},
+    {"jurisdiction": "France",                 "cells": [["mandatory", ["eu"]], ["none", []], ["none", []], ["mandatory", ["tactile", "eu"]]]},
+    {"jurisdiction": "United States",          "cells": [["on_request", ["states"]], ["none", []], ["none", []], ["none", []]]},
+    {"jurisdiction": "Canada",                 "cells": [["none", []], ["none", []], ["none", []], ["none", []]]},
+    {"jurisdiction": "Australia, New Zealand", "cells": [["none", []], ["none", []], ["none", []], ["none", []]]},
+    {"jurisdiction": "Japan",                  "cells": [["none", []], ["voluntary", ["tactile"]], ["voluntary", ["tactile"]], ["voluntary", []]]},
+    {"jurisdiction": "China",                  "cells": [["mandatory", ["directed"]], ["encouraged", []], ["encouraged", []], ["encouraged", []]]},
+    {"jurisdiction": "Brazil",                 "cells": [["mandatory", []], ["on_request", []], ["on_request", []], ["on_request", []]]},
+    {"jurisdiction": "India",                  "cells": [["voluntary", ["draft"]], ["none", []], ["none", []], ["none", []]]}
+  ]
+}

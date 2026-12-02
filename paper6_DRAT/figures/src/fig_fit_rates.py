@@ -1,10 +1,10 @@
-"""Fig. 3: share of terms that fit each reference face, by domain and language.
+"""Share of terms that fit each reference face, by domain and language.
 
 Dot plot, one row per measured domain x language pair, one marker shape per
 face (shape carries identity, so the figure reads in greyscale). Values are
 `vocabulary.<domain>.<lang>.fit_rate` in the results file in paper6_DRAT/version.json.
 
-    python paper6_DRAT/figures/src/fig3_fit_rates.py
+    python paper6_DRAT/figures/src/fig_fit_rates.py
 """
 
 from __future__ import annotations
@@ -45,7 +45,7 @@ def main() -> None:
     ax.tick_params(axis="y", length=0)
     ax.legend(loc="lower center", bbox_to_anchor=(0.35, 1.0), ncol=3, frameon=False,
               fontsize=style.FONT_SIZE_SMALL, handletextpad=0.3, columnspacing=1.2)
-    style.save(fig, "Fig3_fit_rates")
+    style.save(fig, "fit_rates")
 
 
 if __name__ == "__main__":

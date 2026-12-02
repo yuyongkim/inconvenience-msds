@@ -18,12 +18,15 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib import font_manager  # noqa: E402
 from PIL import Image  # noqa: E402
 
+from numbering import FIGURE_NUMBER  # noqa: E402
+
 PAPER_DIR = Path(__file__).resolve().parents[2]
 PROJECT_ROOT = PAPER_DIR.parent
 FIG_DIR = PAPER_DIR / "figures"
 _VERSION_FILE = json.loads((PAPER_DIR / "version.json").read_text(encoding="utf-8"))
 VERSION = _VERSION_FILE["version"]          # paper6_DRAT/version.json is the only place it is set
 PILOT = PROJECT_ROOT / _VERSION_FILE["pilot"]
+CELL_LENGTHS = PROJECT_ROOT / _VERSION_FILE["cell_lengths"]   # from v7
 
 DPI = 1200
 MM = 1 / 25.4                     # inches per millimetre
@@ -62,8 +65,9 @@ def setup() -> None:
     })
 
 
-def save(fig, stem: str) -> list[Path]:
-    """Write <stem>_<VERSION>.png and .tif at DPI; return the paths."""
+def save(fig, name: str) -> list[Path]:
+    """Write Fig<N>_<name>_<VERSION>.png and .tif at DPI, N from numbering.py; return the paths."""
+    stem = f"Fig{FIGURE_NUMBER[name]}_{name}"
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     png = FIG_DIR / f"{stem}_{VERSION}.png"
     tif = FIG_DIR / f"{stem}_{VERSION}.tif"

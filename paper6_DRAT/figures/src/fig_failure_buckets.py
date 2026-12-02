@@ -1,10 +1,10 @@
-"""Fig. 4: round-trip failures by cause, for every domain x language pair that has any.
+"""Round-trip failures by cause, for every domain x language pair that has any.
 
 Values are `vocabulary.<domain>.<lang>.failure_buckets` in
 the results file in paper6_DRAT/version.json. One grey for all bars: the row label names the
 cause, so colour carries nothing.
 
-    python paper6_DRAT/figures/src/fig4_failure_buckets.py
+    python paper6_DRAT/figures/src/fig_failure_buckets.py
 """
 
 from __future__ import annotations
@@ -46,7 +46,7 @@ def main() -> None:
     ax.set_xlabel("Terms that failed validation (round trip or a character outside the braille block)")
     for side in ("top", "right", "left"):
         ax.spines[side].set_visible(False)
-    style.save(fig, "Fig4_failure_buckets")
+    style.save(fig, "failure_buckets")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,7 @@
 {
-  "note": "Single source for the paper version and the results file every Paper 6 script reads. v6 drops the unpublished self-citations (Paper 3, Paper 4) and the 'Paper 4' label in Fig. 1; it reads the same results as v3-v5. Never rebuild an older version's files in place.",
-  "version": "v6",
+  "note": "Single source for the paper version and the results file every Paper 6 script reads. v7 adds two figures (policy matrix from Table 1, term lengths against face capacity) and renumbers the figures; it reads the same results as v3-v6, plus the length histogram results/label/cell_lengths_v3.json. Never rebuild an older version's files in place.",
+  "version": "v7",
   "pilot": "results/label/pilot_v3.json",
-  "pilot_terms": "results/label/pilot_terms_v3.jsonl"
+  "pilot_terms": "results/label/pilot_terms_v3.jsonl",
+  "cell_lengths": "results/label/cell_lengths_v3.json"
 }

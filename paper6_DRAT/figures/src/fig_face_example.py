@@ -1,12 +1,12 @@
-"""Fig. 2: one record's four tier-1 fields on a 35 x 25 mm face, drawn at true scale.
+"""One record's four tier-1 fields on a 35 x 25 mm face, drawn at true scale.
 
 The braille, the line breaks and the fit verdict come from pipeline.label
 (transcribe_text with the MFDS cosmetics grid), and the dot positions from
 pipeline.label.render_svg, so the figure cannot drift from the code that
 writes the print files. Printed at 170 mm wide, 1 mm in the figure is 1 mm on
-the pack. The computed fields are also written to fig2_record_<version>.json.
+the pack. The computed fields are also written to face_example_record_<version>.json.
 
-    python paper6_DRAT/figures/src/fig2_face_example.py
+    python paper6_DRAT/figures/src/fig_face_example.py
 """
 
 from __future__ import annotations
@@ -98,7 +98,7 @@ def main() -> None:
     sx, sy = width - 12.0, 2.0
     ax.plot([sx, sx + 10], [sy, sy], color=style.INK, linewidth=0.8)
     ax.text(sx + 5, sy + 0.8, "10 mm", ha="center", va="bottom", fontsize=style.FONT_SIZE_SMALL)
-    style.save(fig, "Fig2_face_example")
+    style.save(fig, "face_example")
 
     sidecar = {
         "record": str(RECORD.relative_to(style.PROJECT_ROOT)).replace("\\", "/"),
@@ -107,7 +107,7 @@ def main() -> None:
                     "lines": r.lines, "fits": r.fits, "roundtrip_ok": r.roundtrip_ok, "flags": r.flags}
                    for r in results],
     }
-    out = style.FIG_DIR / f"fig2_record_{style.VERSION}.json"
+    out = style.FIG_DIR / f"face_example_record_{style.VERSION}.json"
     out.write_text(json.dumps(sidecar, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
