@@ -1,0 +1,14 @@
+{
+  "source_export": "obf_products_2026-12-05.csv.gz",
+  "filter": {
+    "min_tags": 3,
+    "min_en_share": 0.8
+  },
+  "counts": {
+    "rows": 81800,
+    "with_text": 24618,
+    "inci_like": 13572,
+    "unique": 12928
+  },
+  "output": "obf_inci_corpus_v1.jsonl.gz"
+}

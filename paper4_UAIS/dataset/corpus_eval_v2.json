@@ -1,0 +1,87 @@
+{
+  "corpus": "obf_inci_corpus_v1.jsonl.gz",
+  "summariser": "current",
+  "products": 12928,
+  "allergen_recall": {
+    "reference_mentions": 19859,
+    "flagged_by_summariser": 18703,
+    "recall_pct": 94.2,
+    "flags_not_in_reference": 1,
+    "misses_by_cause": {
+      "other words in the item, no separator": 810,
+      "number or percentage": 135,
+      "parenthetical note": 126,
+      "joined to a neighbour by a full stop": 69,
+      "not inside one parsed item": 9,
+      "list separated by a mark other than a comma": 7
+    }
+  },
+  "prevalence": {
+    "products_with_any_pct": 42.9,
+    "products_with_any": 5550,
+    "top10": [
+      [
+        "linalool",
+        3389,
+        26.2
+      ],
+      [
+        "limonene",
+        3364,
+        26.0
+      ],
+      [
+        "benzyl alcohol",
+        2156,
+        16.7
+      ],
+      [
+        "citronellol",
+        1726,
+        13.4
+      ],
+      [
+        "hexyl cinnamal",
+        1685,
+        13.0
+      ],
+      [
+        "geraniol",
+        1359,
+        10.5
+      ],
+      [
+        "benzyl salicylate",
+        1132,
+        8.8
+      ],
+      [
+        "coumarin",
+        1015,
+        7.9
+      ],
+      [
+        "alpha-isomethyl ionone",
+        878,
+        6.8
+      ],
+      [
+        "citral",
+        739,
+        5.7
+      ]
+    ]
+  },
+  "spoken_load": {
+    "median_full": 20.0,
+    "median_read": 11.0,
+    "p90_full": 35,
+    "p90_read": 16,
+    "lists_with_unannounced_omission": 0
+  },
+  "root_coverage": {
+    "distinct_names": 45337,
+    "with_root": 11624,
+    "pct": 25.6
+  }
+}

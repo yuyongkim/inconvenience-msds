@@ -1,0 +1,271 @@
+[
+  {
+    "item": 1,
+    "authors": [
+      "Ender Tekin",
+      "James M. Coughlan"
+    ],
+    "year": 2010,
+    "title": "A Mobile Phone Application Enabling Visually Impaired Users to Find and Read Product Barcodes",
+    "venue": "Computers Helping People with Special Needs (ICCHP 2010), Lecture Notes in Computer Science, Springer, Berlin, Heidelberg; eds. Miesenberger K, Klaus J, Zagler W, Karshmer A",
+    "volume_issue": "LNCS vol. 6180",
+    "pages": "290-295",
+    "doi": "10.1007/978-3-642-14100-3_43",
+    "verified_via": "https://api.crossref.org/works/10.1007/978-3-642-14100-3_43 (authors, title, LNCS, pp. 290-295, 2010); https://link.springer.com/chapter/10.1007/978-3-642-14100-3_43 ('Cite this paper' block, vol 6180); PMC4777613 full text via NCBI efetch (abstract and body)",
+    "check_quote": "Abstract: 'We describe a mobile phone application that guides a visually impaired user to the barcode on a package in real-time ... Once the barcode is located by the system, the user is prompted with audio signals to bring the camera closer to the barcode until it can be resolved by the camera, which is then decoded'. Body: 'use a portable computer vision-based system to find a barcode, direct the user with audio feedback to this barcode until it is well-centered in the camera frame, and then decode the barcode.'",
+    "status": "verified",
+    "notes": "Find-before-decode with audio guidance is supported. The word 'prerequisite' does NOT appear in this paper; it comes from the BLaDE paper (item 2). Evaluation here was 'Experiments with a blind volunteer' (n=1, proof of concept). PMC4777613 is THIS paper, not the BLaDE evaluation."
+  },
+  {
+    "item": 2,
+    "authors": [
+      "Ender Tekin",
+      "David Vásquez",
+      "James M. Coughlan"
+    ],
+    "year": 2013,
+    "title": "S-K Smartphone Barcode Reader for the Blind",
+    "venue": "Journal on Technology and Persons with Disabilities (Annual International Technology and Persons with Disabilities Conference, CSUN)",
+    "volume_issue": "28",
+    "pages": "230-239",
+    "doi": "UNVERIFIED (no DOI found in PMC/PubMed record or Crossref search); PMCID PMC4288446; PMID 25602592",
+    "verified_via": "NCBI esummary + efetch for PMC4288446 (title, authors, journal, 2013, vol 28, pp. 230-239, full text); Crossref bibliographic search returned no DOI",
+    "check_quote": "Abstract: 'BLaDE provides real-time audio feedback to help visually impaired users locate a barcode, which is a prerequisite to being able to read it. We describe experiments performed with five blind/visually impaired volunteer participants demonstrating that BLaDE is usable and that the audio feedback is key to its usability.'",
+    "status": "verified",
+    "notes": "n = 5 in the controlled experiment ('five additional blind/visually impaired participants'), after 'Preliminary experiments with two blind volunteer participants'. Caution: the feedback-on vs feedback-off comparison was 82% (41/50) vs 65% (26/40), 'p=0.056', which the authors call 'just below the level of statistical significance'; 0.056 is above 0.05, so cite 'key to its usability' as the authors' conclusion, not as a significant effect."
+  },
+  {
+    "item": 3,
+    "authors": [
+      "Roberto Manduchi",
+      "James M. Coughlan"
+    ],
+    "year": 2014,
+    "title": "The Last Meter: Blind Visual Guidance to a Target",
+    "venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '14), Toronto, ACM",
+    "volume_issue": "n/a",
+    "pages": "3113-3122",
+    "doi": "10.1145/2556288.2557328",
+    "verified_via": "https://api.crossref.org/works/10.1145/2556288.2557328 (authors, CHI '14, pp. 3113-3122, 2014; Crossref title field is truncated to 'The last meter'); PMC4241272 full text via NCBI efetch (full title and abstract)",
+    "check_quote": "Abstract: 'We investigate the effects of two fundamental constraints of object recognition - frame rate and camera field of view - on a blind person's ability to use an object recognition smartphone app. The app was used by 18 blind participants ... our experimental results show that in many cases increasing the field of view does not help, and may even hurt, performance.'",
+    "status": "verified",
+    "notes": "The venue is CHI 2014, not ASSETS. The correct PMCID is PMC4241272. PMC4777605 is a different paper: Manduchi R, Coughlan J, Ivanchenko V, 'Search Strategies of Visually Impaired Persons Using a Camera Phone Wayfinding System', ICCHP 2008, LNCS 5105, pp. 1135-1140, doi:10.1007/978-3-540-70540-6_170. The finding is hedged: 'in many cases', not always."
+  },
+  {
+    "item": 4,
+    "authors": [
+      "James Coughlan",
+      "Roberto Manduchi"
+    ],
+    "year": 2007,
+    "title": "Color Targets: Fiducials to Help Visually Impaired People Find Their Way by Camera Phone",
+    "venue": "EURASIP Journal on Image and Video Processing",
+    "volume_issue": "2007",
+    "pages": "article number 096357",
+    "doi": "10.1155/2007/96357",
+    "verified_via": "https://jivp-eurasipjournals.springeropen.com/articles/10.1155/2007/96357 ('Volume 2007, article number 096357', published 28 August 2007, DOI 10.1155/2007/96357); open-access PDF from the same site (full text); https://api.crossref.org/works/10.1155/2007/96357",
+    "check_quote": "Abstract: 'detected and located in fractions of a second on the cell phone CPU, even at a distance of several meters.' Body: 'The detection is invariant to a range of scales (from about 0.5 m to as far as 10 m)'. Table 3 'Maximum distances (in meters) for color target detection': 12 cm target at 1152x864, 11.1 m without post-processing and 9.3 m with it (8.5 m and 6.4 m in poor light); 6 cm target at 640x480, 3.5 m and 2.7 m.",
+    "status": "verified",
+    "notes": "The distances describe the system with the phone held still ('conducted while holding the cell phone still in the user's hand'). They are not blind users' search distances; the blind-subject trials were described as 'preliminary'. Crossref also lists a duplicate DOI, 10.1186/1687-5281-2007-096357, for the same article; the publisher page uses 10.1155/2007/96357. Peer-reviewed alternative with blind and visually impaired user experiments: Coughlan J, Manduchi R. Functional assessment of a camera phone-based wayfinding system operated by blind and visually impaired users. Int J Artif Intell Tools 2009;18(3):379-397, doi:10.1142/S0218213009000196 (Crossref; no metre figure checked)."
+  },
+  {
+    "item": 5,
+    "authors": [
+      "Juan Manuel Sáez",
+      "Miguel Angel Lozano",
+      "Francisco Escolano",
+      "Javier Pita Lozano"
+    ],
+    "year": 2020,
+    "title": "An efficient, dense and long-range marker system for the guidance of the visually impaired",
+    "venue": "Machine Vision and Applications",
+    "volume_issue": "31(7-8) per Crossref; Springer page shows Volume 31",
+    "pages": "article number 57",
+    "doi": "10.1007/s00138-020-01097-y",
+    "verified_via": "https://api.crossref.org/works/10.1007/s00138-020-01097-y ; https://link.springer.com/article/10.1007/s00138-020-01097-y (abstract, acknowledgements, affiliations; published 18 August 2020); https://patents.google.com/patent/EP3561729A1/en ; https://www.navilens.com/en/legal/legal-notice ; https://accessible-eu-centre.ec.europa.eu/navilens-smart-signage-system-inclusive-way-finding-spain_en",
+    "check_quote": "Abstract: 'we carefully design a novel visual marker that is both dense and readable from large distances ... the proposed bundle marker-vision algorithm outperforms the alternatives in terms of distance and angle'. Acknowledgements: 'The methods presented in this paper are protected by the patent P201631625.' Affiliations: Sáez, Lozano and Escolano at 'Mobile Vision Research Laboratory, University of Alicante'; Pita Lozano at 'Nuevos Sistemas Tecnológicos S.L., Calle Central, 10, 30100, Espinardo, Murcia, Spain'.",
+    "status": "partly verified",
+    "notes": "Google Patents lists EP3561729A1, 'Method for detecting and recognising long-range high-density visual markers', with 'Current Assignee University of Alicante' and 'Original Assignee University of Alicante', and priority ES201631625A of 2016-12-20, which matches the paper's P201631625. Inventors are the four paper authors. Google Patents does NOT list Neosistec as assignee, which contradicts the assumption in the request. The NaviLens link is indirect: navilens.com names the site owner 'NaviLens Tech SL, with registered office at CALLE CENTRAL Nº 10, ... 30100 ESPINARDO (MURCIA)', the same address as Pita Lozano's affiliation, and AccessibleEU says 'Developed by the Spanish company Neosistec with the University of Alicante, NaviLens is a high-density, colour QR-style code'. The open part of the paper page does not name NaviLens; it names 'VisualTags'. The full text is paywalled, so no metre figure was checked. Safe wording: 'a long-range colour marker from the University of Alicante group that co-developed NaviLens'."
+  },
+  {
+    "item": 6,
+    "authors": [
+      "Danna Gurari",
+      "Qing Li",
+      "Abigale J. Stangl",
+      "Anhong Guo",
+      "Chi Lin",
+      "Kristen Grauman",
+      "Jiebo Luo",
+      "Jeffrey P. Bigham"
+    ],
+    "year": 2018,
+    "title": "VizWiz Grand Challenge: Answering Visual Questions from Blind People",
+    "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Salt Lake City",
+    "volume_issue": "n/a",
+    "pages": "3608-3617",
+    "doi": "10.1109/CVPR.2018.00380",
+    "verified_via": "https://api.crossref.org/works/10.1109/CVPR.2018.00380 ; CVF open-access HTML abstract and paper PDF",
+    "check_quote": "Abstract: 'images are captured by blind photographers and so are often poor quality'. Body: 'images are often poor quality, including due to poor lighting, focus, and framing of the content of interest' and 'significant amounts of image blur, poor lighting, and poor framing of image content.'",
+    "status": "verified",
+    "notes": ""
+  },
+  {
+    "item": 7,
+    "authors": [
+      "Tai-Yin Chiu",
+      "Yinan Zhao",
+      "Danna Gurari"
+    ],
+    "year": 2020,
+    "title": "Assessing Image Quality Issues for Real-World Problems",
+    "venue": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Seattle",
+    "volume_issue": "n/a",
+    "pages": "3643-3653",
+    "doi": "10.1109/CVPR42600.2020.00370",
+    "verified_via": "https://api.crossref.org/works/10.1109/CVPR42600.2020.00370 ; CVF open-access HTML abstract and paper PDF",
+    "check_quote": "'framing (are parts of necessary items missing from the image?)'; 'the most common reasons are image blur (i.e., 41.0%) and inadequate framing (i.e., 55.6%)'; dataset of '39,181 images taken by people who are blind'.",
+    "status": "verified",
+    "notes": "The DOI ends in .00370. The guessed .00353 resolves to a different CVPR 2020 paper (Zhang et al., RGB-D saliency)."
+  },
+  {
+    "item": 8,
+    "authors": [
+      "Catherine M. Baker",
+      "Lauren R. Milne",
+      "Jeffrey Scofield",
+      "Cynthia L. Bennett",
+      "Richard E. Ladner"
+    ],
+    "year": 2014,
+    "title": "Tactile graphics with a voice: using QR codes to access text in tactile graphics",
+    "venue": "Proceedings of the 16th International ACM SIGACCESS Conference on Computers & Accessibility (ASSETS '14), Rochester, NY, ACM",
+    "volume_issue": "n/a",
+    "pages": "75-82",
+    "doi": "10.1145/2661334.2661366",
+    "verified_via": "https://api.crossref.org/works/10.1145/2661334.2661366 (authors, ASSETS '14, pp. 75-82; Crossref title truncated to 'Tactile graphics with a voice'); Semantic Scholar API (full title); abstract from OpenAlex (https://api.openalex.org/works/doi:10.1145/2661334.2661366). ACM DL returned 403.",
+    "check_quote": "Abstract (OpenAlex): 'Tactile Graphics with a Voice (TGV) allows text within tactile graphics to be accessible by using a talking QR code reader app on a smartphone. To evaluate TGV, we performed a longitudinal study where ten blind and low vision participants were asked to complete tasks using three alternative picture taking guidance techniques: 1) no guidance, 2) verbal guidance, and 3) finger pointing guidance.'",
+    "status": "partly verified",
+    "notes": "n = 10 blind and low vision participants, not all blind. The abstract comes from a secondary index because the publisher page returned 403. Also: 'guidance preferences varied with each of the guidance techniques being preferred by at least one participant.'"
+  },
+  {
+    "item": 9,
+    "authors": [
+      "Edwin Olson"
+    ],
+    "year": 2011,
+    "title": "AprilTag: A robust and flexible visual fiducial system",
+    "venue": "2011 IEEE International Conference on Robotics and Automation (ICRA), Shanghai",
+    "volume_issue": "n/a",
+    "pages": "3400-3407",
+    "doi": "10.1109/ICRA.2011.5979561",
+    "verified_via": "https://api.crossref.org/works/10.1109/ICRA.2011.5979561 ; author PDF https://april.eecs.umich.edu/media/pdfs/olson2011tags.pdf",
+    "check_quote": "'designed to be automatically detected and localized even when it is at very low resolution, unevenly lit, oddly rotated, or tucked away in the corner of an otherwise cluttered image. Aiding their detection at long ranges, visual fiducials are comprised of many fewer data cells'. Fig. 9 evaluation: 'it can detect tags over a larger range of φ' (angle between tag normal and camera).",
+    "status": "partly verified",
+    "notes": "Detection at range and angle is supported. 'Designed for robotics' is not stated as such. The abstract describes uses in 'creating controllable experiments, ground truthing, and in simplifying the development of systems where perception is not the central objective', and the introduction cites robot and AR uses. Write 'a fiducial system from robotics' (ICRA venue) rather than 'designed for robotics'."
+  },
+  {
+    "item": 10,
+    "authors": [
+      "Shaoan Wang",
+      "Mingzhu Zhu",
+      "Yaoqing Hu",
+      "Dongyue Li",
+      "Fusong Yuan",
+      "Junzhi Yu"
+    ],
+    "year": 2024,
+    "title": "CylinderTag: An Accurate and Flexible Marker for Cylinder-Shape Objects Pose Estimation Based on Projective Invariants",
+    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "volume_issue": "30(12)",
+    "pages": "7486-7499",
+    "doi": "10.1109/TVCG.2024.3350901",
+    "verified_via": "arXiv API for 2310.13320 (journal_ref 'IEEE Transactions on Visualization and Computer Graphics, 2024', DOI 10.1109/TVCG.2024.3350901); https://api.crossref.org/works/10.1109/TVCG.2024.3350901 (vol 30, issue 12, pp. 7486-7499, Dec 2024)",
+    "check_quote": "Abstract: 'the suitability of traditional flat markers on curved objects is limited due to the diverse shapes of curved surfaces ... this paper proposes a novel visual marker called CylinderTag, which is designed for developable curved surfaces such as cylindrical surfaces.'",
+    "status": "verified",
+    "notes": "Peer-reviewed in IEEE TVCG. The abstract says 'traditional flat markers', not 'square markers', and calls their suitability 'limited' rather than saying they 'degrade'."
+  },
+  {
+    "item": 11,
+    "authors": [
+      "Ravi Kumar Thakur",
+      "Matouš Vrba",
+      "Martin Saska"
+    ],
+    "year": 2026,
+    "title": "Spacecraft Fiducial Marker for Autonomous Rendezvous, Proximity Operations, and Docking",
+    "venue": "arXiv preprint arXiv:2606.27566 [cs.RO], v1 submitted 25 June 2026 (not peer-reviewed; no journal_ref or DOI)",
+    "volume_issue": "n/a",
+    "pages": "6 pp. (PDF)",
+    "doi": "none (arXiv:2606.27566)",
+    "verified_via": "arXiv API for 2606.27566 and PDF https://arxiv.org/pdf/2606.27566v1",
+    "check_quote": "Curved cylindrical mockup: 'AprilTag sustains 100% detection up to 60° but drops to 56% at 70°. At 80°, all three markers fail'. 'Fractal ArUco averages only 21.9%, with detection limited to 50 cm and below.' Flat surface: 'Compared to 21.9% on the curved surface, Fractal ArUco recovers to a mean detection rate of 99.3% on the flat surface over multiple distances.'",
+    "status": "verified",
+    "notes": "The paper says '100% ... up to 60°', which is stronger than 'near-perfect'. Caveat: AprilTag was printed larger (166.6 x 166.6 mm, 2.76x the area of the 100 x 100 mm AstraTag and Fractal ArUco). The curved target is a cylindrical module mockup (BAS-01); the flat target is an Aditya-L1 mockup. The proposed marker is called AstraTag. This is a preprint and should be cited as one."
+  },
+  {
+    "item": 12,
+    "authors": [
+      "Greeshma Benny Thadikaran",
+      "Sandeep Kumar Singh"
+    ],
+    "year": 2026,
+    "title": "Navigating the need for accessible labelling through the narratives of consumers with visual impairment in India",
+    "venue": "British Journal of Visual Impairment (SAGE)",
+    "volume_issue": "44(2)",
+    "pages": "287-298",
+    "doi": "10.1177/02646196241285276",
+    "verified_via": "https://api.crossref.org/works/10.1177/02646196241285276 (authors, vol 44, issue 2, pp. 287-298, print May 2026, online 8 Oct 2024, abstract)",
+    "check_quote": "Abstract: 'The sample size of this study was 12.' 'The study reported a high preference for accessible labelling in braille and quick response (QR) codes. Implementing a combination of braille labels and QR codes on product packages was the most beneficial strategy for CWV.'",
+    "status": "verified",
+    "notes": "n = 12 is confirmed. The abstract calls the braille + QR combination 'the most beneficial strategy', not 'most preferred'; reword. It was published online in 2024 (OnlineFirst) and in print in the May 2026 issue, so 2026;44(2):287-298 is correct for the issue citation."
+  },
+  {
+    "item": 13,
+    "authors": [
+      "European Commission"
+    ],
+    "year": 2023,
+    "title": "Commission Regulation (EU) 2023/1545 of 26 July 2023 amending Regulation (EC) No 1223/2009 of the European Parliament and of the Council as regards labelling of fragrance allergens in cosmetic products (Text with EEA relevance)",
+    "venue": "Official Journal of the European Union",
+    "volume_issue": "OJ L 188, 27.7.2023",
+    "pages": "1-23",
+    "doi": "n/a (ELI http://data.europa.eu/eli/reg/2023/1545/oj; CELEX 32023R1545)",
+    "verified_via": "Official PDF from the EU Publications Office via http://publications.europa.eu/resource/celex/32023R1545 (eur-lex.europa.eu returned an AWS WAF JavaScript challenge, HTTP 202); Commission page https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en",
+    "check_quote": "Recital 5: 'Currently, 24 fragrance allergens listed in entries 45 and 67 to 92 of Annex III to Regulation (EC) No 1223/2009 are to be mentioned in the list of ingredients (individually labelled).' Recital 6: 'it identified 56 additional fragrance allergens'. Recital 7: 'when their concentration exceeds 0,001 % in leave-on products and 0,01 % in rinse-off products.' Annex footnote: 'Cosmetic products containing that substance that do not comply with the restrictions may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.' Commission page: 'It introduces individual labelling requirements for 56 additional fragrance allergens.'",
+    "status": "verified",
+    "notes": "Before: 24, not 26. Entries 45 and 67-92 make 27 entry numbers, but the Regulation says 24. Added: 56. The Regulation and the Commission page give NO total; 24 + 56 = 80 is the reader's arithmetic, and the Regulation also groups and updates existing entries, so do not present 80 as a quoted figure. The Commission page wording: 'Since 31 July 2026, cosmetic products that do not comply ... may no longer be placed on the EU market' and 'may continue to be made available on the EU market until 31 July 2028.'"
+  },
+  {
+    "item": 14,
+    "authors": [
+      "Zappar Ltd (vendor)"
+    ],
+    "year": "n/a (pages viewed 2026-12-03)",
+    "title": "Zapvision / Accessible QR (AQR) codes, vendor web pages",
+    "venue": "Vendor website (not peer-reviewed)",
+    "volume_issue": "n/a",
+    "pages": "n/a",
+    "doi": "n/a",
+    "verified_via": "https://www.zappar.com/zapvision/ ; https://www.zappar.com/zapvision/accessible-qr-codes/ ; https://www.zappar.com/zapvision/customers/ ; https://www.zappar.com/zapvision/aqr-for-brands/ ; https://www.zappar.com/zapvision/accessible-packaging/ . GS1 UK pages (gs1uk.org) returned an Incapsula bot block and could not be read.",
+    "check_quote": "'Accessible QR codes work by placing a simple Dot-Dot-Dash pattern (D3), around one of the corners of a standard QR code. Placing the D3 pattern around the corner of a 15mm standard QR code means that Accessible QRs can be scanned at a distance of 1.10 metres (over 7x that of normal QR scanning) and deliver crucial product information related to that specific SKU at around 60cm'. 'At 115cm the app will announce the category of the product and its physical distance from the user through text-to-speech.' Brands: 'Join companies like Unilever, Bayer and Nestlé'; customers page lists KitKat, Ketel One, Comfort, Knorr, Dove, Colman's, Persil, Canescool, Berocca. 'AQRs are GS1 approved and align with their Sunrise 2027 shift to 2D barcodes'.",
+    "status": "partly verified",
+    "notes": "The distinctive pattern, distance detection and spoken distance cue are supported by vendor claims only. The vendor pages are inconsistent: one says '1.5x the distance of a standard QR code', another '1.10 metres (over 7x)'. P&G is NOT named on any vendor page read, so drop it. 'GS1 approved' and 'Partnered with GS1' are vendor statements only; no GS1 document was read, so GS1 endorsement is UNVERIFIED. No peer-reviewed or standards-body documentation was found."
+  },
+  {
+    "item": 15,
+    "authors": [
+      "MTA (Metropolitan Transportation Authority) press release; NaviLens vendor case studies"
+    ],
+    "year": "2020 (MTA press release); case studies viewed 2026-12-03",
+    "title": "MTA Pilots Smartphone App to Help Blind and Low-Vision Bus Riders (MTA press release, 26 Oct 2020); NaviLens case studies 'Kellogg's x RNIB' and 'MTA Jay Street'",
+    "venue": "Press release / vendor web pages (not peer-reviewed)",
+    "volume_issue": "n/a",
+    "pages": "n/a",
+    "doi": "n/a",
+    "verified_via": "MTA press release read from the Wayback Machine copy https://web.archive.org/web/20211013111522/https://new.mta.info/press-release/mta-pilots-smartphone-app-to-help-blind-and-low-vision-bus-riders (live mta.info returned 403); https://www.navilens.com/en/case-studies/kelloggs-rnib-cereales-accesibles ; https://www.navilens.com/en/case-studies/mta-jay-street ; https://www.navilens.com/en/case-studies/mta-subway-stations",
+    "check_quote": "MTA (Updated October 26, 2020): 'signs along the M23 SBS bus route display decals that allow for use of a new app. The NaviLens app ...'; 'unique seven-inch-tall codes are installed on bus stop poles that the app can detect from up to 40 feet away and at an angle of up to 160 degrees. The code does not have to be in focus'. NaviLens (MTA): 'What began in 2019 as a pilot in a single Brooklyn station is now a NaviLens deployment across 59 subway stations, 133 bus stops, 4 bus lines'. NaviLens (Kellogg's): '8 Oct 2020 World-first pilot with RNIB · Coco Pops · UK Special edition of Coco Pops with NaviLens, braille, large print and simplified design. Available in ~60 Co-op stores in the UK.'",
+    "status": "partly verified",
+    "notes": "MTA deployment is confirmed by an official MTA press release, read via an archived copy. The 2019 Jay Street subway pilot and the 59-station figure come from the vendor only. The Kellogg's UK 2020 trial is confirmed only by the NaviLens case study. Its links to RNIB and Kellogg press releases were not opened, so no Kellogg/RNIB primary source was read."
+  }
+]

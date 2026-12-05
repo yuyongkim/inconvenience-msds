@@ -65,7 +65,68 @@ ALLERGEN_KO = {
 # Korean register is expected rather than a gap to fill.
 ALLERGENS_WITHOUT_KOREAN_NAME = {"hydroxyisohexyl 3-cyclohexene carboxaldehyde"}
 
-_SPLIT = re.compile(r"[,、/]|\s{2,}")
+# A slash joins the parts of one INCI name (Caprylic/Capric Triglyceride), so it
+# is not a separator. Labels in the wild separate names with commas, the
+# ideographic comma, semicolons, middle dots, bullets, bars, line breaks, a
+# spaced dash ("Aqua - Glycerin"), wide gaps, and a full stop followed by a
+# name ("Limonene. Linalool"). A hyphen with no space around it stays inside
+# the name (PEG-40), and a full stop before a digit stays too (C.I. 77891).
+# A spaced dash after alpha, beta or gamma is a loosely printed prefix
+# ("Alpha - Isomethyl Ionone"), not a separator.
+_SPLIT = re.compile(
+    r"[,、;·•●|\n]|(?<!alpha)(?<!beta)(?<!gamma)\s[-–—]\s|\s{2,}|\.\s+(?=[^\W\d_])",
+    re.I,
+)
+
+# A footnote mark before or after a name ("Linalool*", "*Limonene") is not part
+# of it, and the text after a spaced mark inside an item is the footnote's own
+# definition ("Linalool* *Natural component of essential oils"). A definition
+# standing alone ("*organic ingredient") stays an item: telling it apart from
+# an ingredient printed with a leading mark would need a vocabulary.
+_FOOTNOTE_MARKS = "*°†‡#¹²³"
+_FOOTNOTE_TAIL = re.compile(r"\s+[" + re.escape(_FOOTNOTE_MARKS) + r"]+\s*[^\W\d_].*$")
+_FOOTNOTE_STRIP = re.compile(r"[" + re.escape(_FOOTNOTE_MARKS) + r"]+")
+
+# For the allergen lookup only: a parenthetical note, a CAS number or a
+# percentage does not change which substance the name is, and neither does a
+# hyphen written for a space (Methyl-2-Octynoate).
+_PAREN_NOTE = re.compile(r"\([^()]*\)|\[[^\[\]]*\]")
+_NUMBER_NOTE = re.compile(r"\b\d{2,7}-\d{2}-\d\b|\d+(?:[.,]\d+)?\s*%")
+
+
+def _lookup_key(name: str) -> str:
+    key = _PAREN_NOTE.sub(" ", name.lower())
+    key = _NUMBER_NOTE.sub(" ", key)
+    key = re.sub(r"[\s\-]+", " ", key).strip(" .")
+    # Annex III's limonene is the d-isomer, often printed as D-Limonene.
+    key = re.sub(r"^dl? (?=limonene$)", "", key)
+    # Annex III lists the two lichens as extracts; INCI writes "... Extract".
+    return re.sub(r" extract$", "", key)
+
+
+_ALLERGEN_KEYS = {_lookup_key(a): a for a in EU_LABELLED_ALLERGENS}
+
+
+def _match_allergen(name: str) -> str | None:
+    """Look the name up whole; failing that, look up each stretch between
+    brackets. A comma inside brackets ("Parfum (Hexyl Cinnamal, Citronellol)")
+    leaves each piece with an unpaired bracket, and OCR mismatches them
+    ("COUMARIN (PI02111]"), so the allergen is one of the stretches."""
+    hit = _ALLERGEN_KEYS.get(_lookup_key(name))
+    if hit is None and re.search(r"[()\[\]]", name):
+        for piece in re.split(r"[()\[\]]", name):
+            hit = _ALLERGEN_KEYS.get(_lookup_key(piece))
+            if hit:
+                break
+    return hit
+
+
+def _clean_part(part: str) -> str | None:
+    part = part.strip(" .;")
+    part = _FOOTNOTE_TAIL.sub("", part)
+    part = _FOOTNOTE_STRIP.sub("", part)
+    part = re.sub(r"\s+", " ", part).strip(" .;")
+    return part or None
 
 
 @dataclass
@@ -90,18 +151,14 @@ class Ingredient:
 
 
 def parse_list(text: str) -> list[Ingredient]:
-    parts = [p.strip(" .;") for p in _SPLIT.split(text or "")]
-    parts = [p for p in parts if p]
+    pairs = [(p.strip(), c) for p in _SPLIT.split(text or "") if (c := _clean_part(p))]
     lex = load_lexicon()
 
     out: list[Ingredient] = []
-    for i, part in enumerate(parts):
-        name = re.sub(r"\s+", " ", part).strip()
+    for i, (part, name) in enumerate(pairs):
         low = name.lower()
-        allergen = None
-        if low in EU_LABELLED_ALLERGENS:
-            allergen = low
-        else:
+        allergen = _match_allergen(name)
+        if allergen is None:
             key = re.sub(r"\s+", "", name)
             if key in ALLERGEN_KO:
                 allergen = ALLERGEN_KO[key]
@@ -116,11 +173,32 @@ def parse_list(text: str) -> list[Ingredient]:
             )[:4]
         out.append(
             Ingredient(
-                raw=part, name=name, position=i, total=len(parts),
+                raw=part, name=name, position=i, total=len(pairs),
                 labelled_allergen=allergen, roots=roots,
             )
         )
     return out
+
+
+@dataclass
+class SummaryPlan:
+    """Which names the spoken summary reads, in which part, and what it skips."""
+    items: list[Ingredient]
+    head: list[Ingredient]
+    flagged: list[Ingredient]
+    rest: list[Ingredient]
+    remaining: int
+
+
+def plan_summary(items: list[Ingredient], *, max_spoken: int = 8) -> SummaryPlan:
+    # At most four of the high-share names are read first. Any further ones go
+    # back into the pool below, so they are read or counted, never dropped.
+    head = [i for i in items if i.share_band in ("most", "high")][:4]
+    flagged = [i for i in items if i.labelled_allergen]
+    spoken = {id(i) for i in head} | {id(i) for i in flagged}
+    rest = [i for i in items if id(i) not in spoken][:max_spoken]
+    remaining = len(items) - len(spoken) - len(rest)
+    return SummaryPlan(items, head, flagged, rest, remaining)
 
 
 def summarize(text: str, *, max_spoken: int = 8) -> str:
@@ -128,31 +206,26 @@ def summarize(text: str, *, max_spoken: int = 8) -> str:
     items = parse_list(text)
     if not items:
         return "성분 목록을 읽지 못했습니다."
+    plan = plan_summary(items, max_spoken=max_spoken)
 
     lines: list[str] = [f"성분 {len(items)}가지."]
+    if plan.head:
+        lines.append("함량이 많은 순서로 " + ", ".join(i.name for i in plan.head) + ".")
 
-    head = [i for i in items if i.share_band in ("most", "high")]
-    if head:
-        lines.append("함량이 많은 순서로 " + ", ".join(i.name for i in head[:4]) + ".")
-
-    flagged = [i for i in items if i.labelled_allergen]
-    if flagged:
+    if plan.flagged:
         lines.append(
             "표시 대상 향료 성분이 "
-            + ", ".join(i.name for i in flagged)
+            + ", ".join(i.name for i in plan.flagged)
             + ". 유럽 화장품 규정이 이름을 적도록 정한 성분입니다. "
             "위험하다는 뜻이 아니라, 알레르기가 있는 사람이 확인할 수 있게 한 것입니다."
         )
     else:
         lines.append("표시 대상 향료 성분은 없습니다.")
 
-    spoken = {id(i) for i in head} | {id(i) for i in flagged}
-    rest = [i for i in items if id(i) not in spoken][:max_spoken]
-    if rest:
-        lines.append("그 밖에 " + ", ".join(i.name for i in rest) + ".")
-    remaining = len(items) - len(spoken) - len(rest)
-    if remaining > 0:
-        lines.append(f"나머지 {remaining}가지는 생략했습니다.")
+    if plan.rest:
+        lines.append("그 밖에 " + ", ".join(i.name for i in plan.rest) + ".")
+    if plan.remaining > 0:
+        lines.append(f"나머지 {plan.remaining}가지는 생략했습니다.")
 
     lines.append("성분이 피부에 어떻게 작용하는지는 이 요약이 판단하지 않습니다.")
     return " ".join(lines)
